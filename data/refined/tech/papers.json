@@ -2,6 +2,315 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Joint User Association and Beamforming in Multicast MmWave MIMO Networks: An RL-Based Approach",
+    "url": "https://arxiv.org/abs/2611.41868v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "In this paper, the problem of maximizing the sum rate of multicast groups in a multi-base station (BS) cooperative millimeter wave (mmWave) multicast communication system is studied. In the considered model, due to the real-time mobility of users, the users being served by a given BS and the hybrid beamforming matrices of BSs and users are dynamic. Multiple BSs must cooperate to serve dynamic requests of multiple mobile users. This problem is posed as an optimization framework whose goal is to m",
+    "authors": [
+      "Songling Zhang",
+      "Nuocheng Yang",
+      "Zhaohui Yang",
+      "Danpu Liu",
+      "Zhilong Zhang",
+      "Zhaoyang Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
+    "url": "https://arxiv.org/abs/2611.41866v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nyström kernel approximations. Existing FPGA implementations of Nyst",
+    "authors": [
+      "Jebacyril Arockiaraj",
+      "Dhruv Parikh",
+      "Viktor Prasanna"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "A Programmable SoC for Heterogeneous Neural Acquisition",
+    "url": "https://arxiv.org/abs/2611.41651v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Neural interfaces are used across a wide range of applications, each with different requirements for signal bandwidth, information content, processing, and communication. However, implantable electronics are severely constrained in power and area, making a one-size-fits-all acquisition approach inefficient when only reduced-bandwidth signals, features, or sparse events are needed. This work explores heterogeneous acquisition with a shared programmable infrastructure. HEEPokranios, a 65-nm system",
+    "authors": [
+      "Juan Sapriza",
+      "Natalia Martínez",
+      "Tommaso Terzano",
+      "David Mallasén",
+      "Davide Schiavone",
+      "Berkay Özbek",
+      "Timothy G. Constandinou",
+      "David Atienza"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis",
+    "url": "https://arxiv.org/abs/2611.41613v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Visualisation, modification and analysis of crystal and molecular structures is essential in materials science, physics, and chemistry. We present CrysViz (crysviz.org), a lightweight, open-source (AGPL-3.0-or-later, https://github.com/CrysViz/crysviz) crystal structure visualisation and analysis tool that runs entirely on the user's device in a standard web browser, requiring neither a backend server nor an installation step. Structures are read as CIF files or from input/output files of popula",
+    "authors": [
+      "Abhijith S. Parackal",
+      "Oscar Bulancea-Lindvall",
+      "Henricus R. A. ten Eikelder",
+      "Rickard Armiento",
+      "Florian Trybel"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Training of scattering neural networks based on coupled electromagnetic dipoles",
+    "url": "https://arxiv.org/abs/2611.41432v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Physical neural networks are dynamical systems with adjustable weights that leverage the complexity of nature in order to perform efficient analog computation, aiming to demonstrate alternatives to power-hungry digital AI architectures. Finding the optimal platform for such computation\\textemdash one that pairs dedicated hardware with a tailored training algorithm\\textemdash remains an open challenge. Here, we explore wave-based neural networks built from $N$ resonant scatterers coupled by elect",
+    "authors": [
+      "Tim Tuuva",
+      "Romain Fleury"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "The Fe-S-O ternary phase diagram and inner-core formation in Mars",
+    "url": "https://arxiv.org/abs/2611.41206v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "The composition and structure of a possible solid inner core in Mars remain uncertain. Here we combine free energies calculated using a machine-learning interatomic potential with experimental constraints to construct a ternary Fe-S-O phase diagram under Martian core conditions. The phase diagram predicts that B1-structured FeO crystallizes first across the proposed Martian core compositions, with higher sulfur contents lowering the oxygen threshold for its crystallization. The modeled phase bou",
+    "authors": [
+      "Xiaowei Wang",
+      "Zepeng Wu",
+      "Chen Gao",
+      "Liangrui Wei",
+      "Tianqi Wan",
+      "Zhen Zhang",
+      "Renata M. Wentzcovitch",
+      "Yang Sun"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Lattice: Alleviating the Shared-Channel Bottleneck in Solid-State Drives to Enable Scalable In-Flash Processing",
+    "url": "https://arxiv.org/abs/2611.41132v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Data-intensive applications spend significant time and energy moving large volumes of data between storage, memory, and processing units. In-flash processing (IFP) reduces these costs by computing inside NAND flash chips, where datasets reside. Prior IFP techniques distribute computation across chips and aggregate partial results. However, two bottlenecks limit IFP's scalability in solid-state drives (SSDs). First, shared channels serialize transfers. While adding chips increases compute paralle",
+    "authors": [
+      "Rakesh Nadig",
+      "Manos Frouzakis",
+      "Nika Mansouri Ghiasi",
+      "Yonggon Park",
+      "Mayank Kabra",
+      "Sahand Divsalar",
+      "Harshita Gupta",
+      "Andreas Kosmas Kakolyris",
+      "Jisung Park",
+      "Mohammad Sadrosadati",
+      "Onur Mutlu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "AoA-Based Physical-Layer Authentication for CF-mMIMO Systems",
+    "url": "https://arxiv.org/abs/2611.41085v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Cell-free massive multiple-input multiple-output (CF-mMIMO) systems are vulnerable to pilot spoofing attacks, in which an illegitimate user equipment (UE) attempts to reuse pilot sequences to masquerade as a genuine UE. To address this vulnerability, we propose an angle-of-arrival (AoA)-based physical-layer authentication (PLA) framework that exploits the distributed architecture of CF-mMIMO to construct a spatial fingerprint for each UE. To mitigate the pilot contamination introduced by the att",
+    "authors": [
+      "Isabella W. G. da Silva",
+      "Zahra Mobini",
+      "Hien Ngo",
+      "Michail Matthaiou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Prototype and Real-Time Over-The-Air Evaluation of Millimeter Wave Integrated Sensing and Communication Transceiver at Edge",
+    "url": "https://arxiv.org/abs/2611.40974v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "This paper presents the design and experimental validation of an end-to-end millimeter-wave integrated sensing and communications testbed at 28 GHz for next-generation vehicular networks. The prototype uses the Xilinx radio frequency system-on-chip 4x2 as the digital frontend and the Sivers EVK02004 and EVK02001 as the analog frontends for the base station and mobile user, respectively. Radar and communication signal processing is implemented entirely in real time on the edge via a hardware-soft",
+    "authors": [
+      "Jai Mangal",
+      "Antriksh Choudhary",
+      "Ahilan R",
+      "Sumit Darak",
+      "Utkarsh Tripathi",
+      "Shobha Sundar Ram"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "MIMO Multifunction Radar-Communication System: Waveform and Filter Joint Design",
+    "url": "https://arxiv.org/abs/2611.40874v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "This paper studies a novel multiple-input-multiple-output multifunction radar-communication (MIMO MRC) system that simultaneously performs downlink communications, electronic jamming and target detection in the presence of signal-dependent interference sources. \nWe formulate a joint transmit waveform and receive filter design optimization problem under total energy (TE) and TE plus peak-to-average power ratio (TE+PAPR) constraints, respectively. Specifically, a jamming functionality constraint i",
+    "authors": [
+      "Zhou Yu",
+      "Zhou Zhengchun",
+      "Shi Qiao",
+      "Liu Zilong",
+      "Fan Pingzhi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Rogue: A Streaming CGRA With Versatile ISA for Integer Approximation of Activation Functions",
+    "url": "https://arxiv.org/abs/2611.40809v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "The growing deployment of Transformer models on edge platforms has exposed non-linear activation functions as a critical performance and energy bottleneck. Although integer approximation strategies have emerged to reduce reliance on floating-point computation, existing accelerators target fixed activations or single approximation families, sacrificing the flexibility these evolving strategies demand. We propose Rogue, a streaming DMA-coupled CGRA implementing a dedicated ISA that captures recurr",
+    "authors": [
+      "Alessio Naclerio",
+      "David Mallasén",
+      "Davide Schiavone",
+      "Mariagrazia Graziano",
+      "David Atienza"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+    "url": "https://arxiv.org/abs/2611.40808v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers. Conventional GPU$\\unicode{x2013}$HBM architectures face a GPU shoreline bottleneck limiting aggregate memory bandwidth scaling with more HBM stacks. While 3D-stacked near-memory architectures can overcome this bottleneck by vertically integrating compute logic with DRAM, existing designs often incur prohibitive area, power, and packa",
+    "authors": [
+      "Daegun Yoon",
+      "Yunki Han",
+      "Jinlin Wu",
+      "Soohong Ahn",
+      "Jiwan Kim",
+      "Nameun Kang",
+      "Myunghyun Rhee",
+      "Donghyeon Yi",
+      "Mingoo Kang",
+      "Joohyung Kim",
+      "Ieryung Park",
+      "Minxuan Zhou",
+      "Youngpyo Joo",
+      "Hoshik Kim",
+      "Joonseop Sim"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Gauge-Invariant Bilinear Deep Unfolding for Cross-Domain Specific Emitter Identification: dentifiability, Cramér-Rao Bounds, and Linear Convergence",
+    "url": "https://arxiv.org/abs/2611.40740v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Specific emitter identification (SEI) authenticates wireless transmitters via microscopic RF impairments. Despite high in-domain accuracy, black-box networks collapse across days, rooms, and receivers because multipath channels ($\\sim 0$ dB) overwhelm intrinsic nonlinearities ($\\sim -30$ dB). Unlike linear deep unfolding with known operators, cross-domain SEI poses a bilinear inverse problem: jointly separating packet multipath channels and shared wideband RF kernels from preambles under unobser",
+    "authors": [
+      "Fengchong Yao",
+      "Jianbing Li",
+      "Qing Liu",
+      "Kefeng Song",
+      "Haitao Li",
+      "Song Wang",
+      "Kunpeng Wang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Robust Nonlinear Functional Link Minimum Total Error Entropy Adaptive Filtering Algorithm for Nonlinear Active Noise Control",
+    "url": "https://arxiv.org/abs/2611.40658v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Considering the distortions introduced in signal transmission channels under the Errors-in-Variables (EIV) model, the Total Least Squares (TLS) method has been widely adopted due to its ability to minimize the squared total error. However, TLS tends to underperform in non-Gaussian noise environments, as it fails to fully exploit the statistical characteristics of the noise. To address this limitation, a novel Minimum Total Error Entropy (MTEE) criterion is proposed by combining the strengths of ",
+    "authors": [
+      "Yuan Gao",
+      "Haiquan Zhao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation",
+    "url": "https://arxiv.org/abs/2611.40639v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "In electron microscopy for materials research, general-purpose multimodal models struggle with atomic-scale STEM tasks, while many specialized models address only isolated tasks or narrow workflows. We introduce a six-task benchmark spanning understanding and generation across common STEM materials-analysis needs, including defect detection, crystal-structure and conductivity prediction, differential phase contrast (DPC) field reconstruction, and denoising. Different output objectives can cause ",
+    "authors": [
+      "Linghao Kong",
+      "Yunfan Yang",
+      "Hanling Zhang",
+      "Zixuan Hu",
+      "Guanyu Chen",
+      "Ben Fei",
+      "Shixiang Tang",
+      "Xiaopeng Hong",
+      "Wangmeng Zuo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "EdgeWizard: Motion-Resilient EEG Wearable with On-Device Processing",
+    "url": "https://arxiv.org/abs/2611.40625v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Existing EEG systems struggle with degraded signal fidelity under motion and limited responsiveness due to latency and power constraints of tethered processing - limiting their use in real-world Brain-Computer Interface (BCI) applications. We present EdgeWizard, a fully integrated, motion-resilient EEG wearable that combines spring-loaded dry electrodes, a six-layer flexible PCB with a dedicated noise electrode layer, and a low-power SoC with a coarse-grained reconfigurable accelerator (CGRA).\n ",
+    "authors": [
+      "Teck Lun Goh",
+      "Rohan Juneja",
+      "Vishruti Ranjan",
+      "Tulika Mitra",
+      "Li-Shiuan Peh"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Safe Two-Component Gaussian Mixture Reduction for Linear Error Propagation",
+    "url": "https://arxiv.org/abs/2611.40612v1",
+    "published_date": "2026-11-30",
+    "source": "arXiv",
+    "summary": "Protection-level (PL) computation must remain conservative when measurement errors are heavier-tailed than a nominal Gaussian. A finite zero-mean Gaussian scale mixture can represent a concentrated core and a broader tail more flexibly, but explicit propagation retains all mode combinations and rapidly increases the cost of posterior and quantile calculations. This paper develops a calculable two-component reduction for centered finite Gaussian mixtures. The construction fixes the largest input ",
+    "authors": [
+      "Penggao Yan",
+      "Baoshan Song",
+      "Yuan Li",
+      "Li-Ta Hsu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "physics.flu-dyn",
     "title": "Remote and Noncontact Acceleration and Suppression of Heat Convection on Object Surfaces using Intensity-Adjusted Acoustic Streaming",
     "url": "https://arxiv.org/abs/2611.33752v1",
