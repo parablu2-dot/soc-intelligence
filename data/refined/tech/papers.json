@@ -2,6 +2,406 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Fabrication-constrained design of beam-riding nanophotonic lightsails",
+    "url": "https://arxiv.org/abs/2612.04340v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Nanophotonic lightsails must reflect the propulsion beam efficiently and stay on it during an acceleration of minutes to days, despite fabrication errors. We search silicon-nitride and silicon gratings for an interstellar mission to 0.05c-0.1c and a Solar-System mission to 50 km/s under feature-size and thickness constraints motivated by demonstrated fabrication. A screen on the transverse growth accumulated over the flight retains 186 and 455 designs, respectively, in a reference model evaluate",
+    "authors": [
+      "Alexander Itin"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation",
+    "url": "https://arxiv.org/abs/2612.04296v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Neuromorphic computing algorithms and hardware exploit temporal sparsity of neural computation to reduce energy and latency relative to conventional neural networks. The co-design gap between neuromorphic hardware and software platforms remains a significant barrier to progress in the field. The Neuromorphic Intermediate Representation (NIR) addresses this by formalising computations as platform-independent graphs of dynamical systems, representing neuromorphic computations as a composition of `",
+    "authors": [
+      "Michail Rontionov",
+      "Francisco Ayala Le Brun",
+      "Nassim Beladel",
+      "David Thomas",
+      "Charlotte Frenkel",
+      "Jens Egholm Pedersen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+    "url": "https://arxiv.org/abs/2612.04273v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates. The aggregated outage counts are zero-inflated and bursty, and on this task recurrent baselines and autoregressive baselines with weather inputs are often outperformed by a trivial predictor that returns zero on every time step. We propose PRiCE (",
+    "authors": [
+      "Shourya Bose",
+      "Tomas Kaljevic",
+      "Yu Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Crowdsourced Multi-Jammer Tracking in Urban Canyons with Learned Detection and Random Finite Set Filtering",
+    "url": "https://arxiv.org/abs/2612.04249v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "This paper addresses localization and tracking of an unknown number of moving jammers in urban areas from crowdsourced received signal strength (RSS) measurements, with focus on global navigation satellite system (GNSS) jammers. The problem combines four challenges: superposition of jammer signals at each sensor, signal propagation dominated by street canyons and building shadowing, sparse sensing, and an unknown number of jammers to estimate and associate over time. The proposed track-after-det",
+    "authors": [
+      "Mariona Jaramillo-Civill",
+      "Luis González-Gudiño",
+      "Tales Imbiriba",
+      "Pau Closas"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "quant-ph",
+    "title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment",
+    "url": "https://arxiv.org/abs/2612.04207v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "As efforts to realize large-scale fault-tolerant universal quantum computers continue, significant challenges are emerging pertaining to low temperature cryogenic infrastructure. In particular, the precooling of 3He/4He dilution refrigerators to liquid helium temperatures using present cryocooler technology appears increasingly unattractive at future superconducting qubit-based quantum data center scales. These limitations are examined here, and the use of widely demonstrated and commercially av",
+    "authors": [
+      "Grzegorz Lukasz Tatkowski",
+      "Matthew Dubiel",
+      "Matthew Ian Hollister",
+      "David Kendellen",
+      "Benjamin Alldritt",
+      "Yao Lu",
+      "Yannis Pandiscas",
+      "Benjamin Hansen",
+      "Akshay Murthy",
+      "Richard Stanek",
+      "Anna Grassellino",
+      "Sam Posen",
+      "Mark Fredric Rosa"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+    "url": "https://arxiv.org/abs/2612.04175v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "LLM inference is dominated by GeMV and softmax computations during attention. These computations impose substantial compute and memory bandwidth demands. Prior works have demonstrated that HBM-based PIM architectures effectively accelerate GeMV. However, softmax remains a critical bottleneck due to frequent data movement. In this work, we make the case for computing softmax operations in memory and integrate them with in-memory GeMV operations to provide a comprehensive in-memory LLM accelerator",
+    "authors": [
+      "Taewoon Kang",
+      "Namhun Kim",
+      "Jihun Lee",
+      "Murali Annavaram",
+      "Gunjae Koo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SparsePIM+: Accelerating SpMV on HBM-based PIM via logic-die accumulators with opportunistic TSV utilization",
+    "url": "https://arxiv.org/abs/2612.04170v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Sparse matrix-vector multiplication (SpMV) is a fundamental kernel in many applications, yet its performance is severely limited by irregular memory accesses and the accumulation of partial results on conventional architectures. While processing-in-memory (PIM) architectures mitigate data-movement overhead using high internal bandwidth, efficiently handling sparse data layouts and reducing partial results across distributed memory banks remain key challenges. This paper proposes SparsePIM+, an H",
+    "authors": [
+      "Taewoon Kang",
+      "Namhun Kim",
+      "Geonwoo Choi",
+      "Taeweon Suh",
+      "Gunjae Koo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.NI",
+    "title": "In-Network PTP: Offloading IEEE-1588 to SmartNIC for Heterogeneous Cloud Environments",
+    "url": "https://arxiv.org/abs/2612.04149v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Precise time synchronization is critical for dis- tributed cloud systems and data center applications, yet re- mains challenging in heterogeneous environments. Existing IEEE 1588 Precision Time Protocol (PTP) implementations rely on a hybrid architecture that combines hardware timestamping with software-based control loops, introducing non-deterministic delays between when timestamps are generated, offsets computed, and then clock is corrected. These delays can span thousands of clock cycles, ca",
+    "authors": [
+      "Sounak",
+      "Ghosh",
+      "Pavani Kuppili",
+      "Miriam Leeser",
+      "Michael Zink"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Spin-orbit-induced magnetism and crystal-symmetry design of anomalous Hall effect in altermagnets",
+    "url": "https://arxiv.org/abs/2612.04072v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "The anomalous Hall effect(AHE) serves as a versatile electrical probe of magnetic order parameters in magnets, governed by the interplay between spin-orbit coupling (SOC) and magnetic order. In altermagnets, a finite magnetic moment and anomalous Hall conductivity(AHC) are in principle symmetry-allowed. However, unlike ferromagnets, the AHE in altermagnets depends on two magnetic order parameters: the Neel vector and the SOC-induced net magnetic moment. Moreover, the AHC is symmetry-forced to va",
+    "authors": [
+      "Jiahao Shentu",
+      "Jianting Dong",
+      "Yizhuo Song",
+      "Qing Zhang",
+      "Chen Wang",
+      "Jia Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "On Multi-Band Fusion Strategies for Extended Target Sensing in ISAC",
+    "url": "https://arxiv.org/abs/2612.04038v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Multi-band sensing is a promising approach for integrated sensing and communication (ISAC) systems, as it leverages frequency diversity to improve target reconstruction. However, prior work mainly considers single-point targets with identical interaction points across bands, whereas extended targets - such as vehicles - exhibit frequency-dependent scattering that complicates multi-band fusion. In this paper, we investigate multi-band fusion strategies for extended target sensing in a bistatic MI",
+    "authors": [
+      "Lorenzo Bezzetto",
+      "Mario H. Castaneda Garcia",
+      "Richard A. Stirling-Gallacher",
+      "Giuseppe Caire"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Coherent Control in Phase Space: Steering Dynamics with Protocols Designed via Optimal Transport",
+    "url": "https://arxiv.org/abs/2612.04004v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "We demonstrate that differentiable gradient-based optimization approaches can derive optimal time-dependent electric fields in periodically-driven and dissipative classical systems. Our approach minimizes a Monte Carlo approximation of the sliced 2-Wasserstein distance between a target phase-space distribution and the distribution generated by the simulated dynamics, while optimizing a Fourier representation of the time-dependent drive. For periodically driven systems, target distributions can b",
+    "authors": [
+      "Jithin D. George",
+      "Sraddha Agrawal",
+      "Stephen K. Gray",
+      "Emil Constantinescu",
+      "Pierre Darancet"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Vacancy and trimer reconstructions on polar CuI (111): stability, surface states, and work function",
+    "url": "https://arxiv.org/abs/2612.03934v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Copper iodide (CuI) is a promising p-type transparent semiconductor for optoelectronic applications, yet the atomic and electronic structure of its polar (111) surface, the dominant orientation in epitaxial thin films, remains poorly understood. Using density functional theory, we investigate Cu-terminated and I-terminated CuI (111) surfaces with vacancy and trimer reconstruction models. Our structural analysis reveals that Cu-terminated surfaces with Cu vacancies and I-terminated surfaces with ",
+    "authors": [
+      "Preeti Sharma",
+      "Tomas Rauch",
+      "Silvana Botti"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "An Efficient Prediction-Based Optimization Framework for EMF-Aware BS Deployment in Real-World Urban Scenarios",
+    "url": "https://arxiv.org/abs/2612.03872v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Future wireless communication networks are expected to provide ubiquitous connectivity for massive user equipments (UEs), necessitating a substantial increase in the deployment of base stations (BSs) to enhance network capacity and coverage. However, denser BS deployments elevate radio-frequency electromagnetic field (EMF) exposure, which has to be carefully considered to mitigate potential health risks. Meeting such growing demand for EMF-aware BS deployment necessitates breakthroughs in two ke",
+    "authors": [
+      "Xueyun Long",
+      "Yueheng Li",
+      "Mario Pauli",
+      "Martin Marcks",
+      "Thomas Zwick"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Electronic crossovers in configuration coordinate diagrams for nonradiative capture: four point defects in sp-bonded semiconductors",
+    "url": "https://arxiv.org/abs/2612.03865v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "First-principles calculations of nonradiative carrier capture commonly rely on one-dimensional configuration coordinate diagrams (CCDs), built from the potential energy surfaces (PESs) of the initial, free-carrier configuration and the final, carrier-trapped configuration. At the crossing of the two PESs the two configurations have the same energy and, ideally, the Kohn-Sham (KS) level of the trapped carrier reaches the band edge. Near this point the carrier can move to a band-edge state, or to ",
+    "authors": [
+      "Thi Ngoc Huyen Vu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.DC",
+    "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+    "url": "https://arxiv.org/abs/2612.03838v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Serving dense (27.48 GiB 8-bit 27B) and sparse Mixture-of-Experts (19.03 GiB 4-bit 35B-A3B) models interactively across 7x16 GiB Apple M4 Mac minis exposes three hardware and software walls that break datacenter parallelism: (1) a dual-speed Thunderbolt 4 (TB4) cliff, where macOS L3 forwarding collapses 11.01 Gbps 1-hop links 25.9x-59.1x to 424-186 Mbps -- slower than Gigabit Ethernet (915 Mbps); (2) an M4 two-stage GPU DVFS collapse after 6-7 ms of pipeline idleness (1,577 to 799 MHz at 7 ms in",
+    "authors": [
+      "YinChing Zhao",
+      "YangKuang Ou",
+      "Kenny Gao",
+      "Yuanjie Wu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.comp-ph",
+    "title": "MTP-GPU: Accelerating moment tensor potential evaluation and training on graphics processors",
+    "url": "https://arxiv.org/abs/2612.03837v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Universal machine-learning potentials can describe almost any chemistry, but their cost restricts them to modest system sizes and time scales. For large-scale molecular dynamics (MD), compact system-specific potentials such as moment tensor potentials (MTPs) remain the practical choice, but their speed advantage shrinks at high model levels. We present MTP-GPU, a CUDA implementation of MTP evaluation in LAMMPS and potential fitting in MLIP-3, which reaches 0.55 $μ$s/day for a 1000-atom system wi",
+    "authors": [
+      "Pavel Maslov",
+      "Mikhail Logunov",
+      "Alexander Shapeev",
+      "Nikita Orekhov"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Effective Gate Voltage as a Framework for Modeling Transient Charge Transport in Electrolyte-Gated Transistors",
+    "url": "https://arxiv.org/abs/2612.03772v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Understanding the interplay between ionic dynamics and electronic transport is essential for controlling device operation and reproducibility. This work introduces an effective gate voltage (VG,eff) as a phenomenological quantity describing transient coupling in electrolyte-gated transistors (EGTs). This interfacial coupling is characterized by relaxation times. Derived from the charging and/or discharging dynamics of an equivalent RC circuit, VG,eff accounts for finite ionic response times and ",
+    "authors": [
+      "Keli Fabiana Seidel",
+      "Jéssica Nayara Patrzyk",
+      "Wesley Astudillo de Oliveira",
+      "José Pedro Mansueto Serbena"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "No Lease, No Function: ECC-Embedded Hardware Runtime Authorization for Shared IPs",
+    "url": "https://arxiv.org/abs/2612.03752v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Chiplet-based and multi-tenant systems share accelerators and other hardware IP blocks among mutually distrustful software contexts. Today, access to a shared IP is policed upstream, by an IOMMU or interconnect firewall. If that check is misconfigured or bypassed, the request reaches a fully functional IP and is served like any other.\n  We propose \\emph{functional leasing}: the IP itself stays locked, and it performs its intended function only for a request that carries a valid, time-limited lea",
+    "authors": [
+      "Mohammed Nabeel",
+      "Akashdeep Saha",
+      "Armin Darjani",
+      "Buddhi Perera",
+      "Akash Kumar",
+      "Michail Maniatakos",
+      "Ramesh Karri",
+      "Ozgur Sinanoglu",
+      "Paul Gratz",
+      "Johann Knechtel"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving",
+    "url": "https://arxiv.org/abs/2612.03685v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "As model sizes and context lengths grow, high-bandwidth flash (HBF) offers a promising solution to the capacity demands of large language model (LLM) serving. Compared with HBM, HBF offers comparable bandwidth at a lower cost per bit. However, the extent to which these storage cost advantages translate into inference cost savings remains unclear. Evaluating the economic benefits of HBF necessitates a cross-layer analysis of its impact on serving. Existing studies give limited attention to cost-e",
+    "authors": [
+      "Taixin Li",
+      "Yuhan Que",
+      "Tianyu Liao",
+      "Zekai Chen",
+      "Xiangqi Dong",
+      "Yu Wang",
+      "Huazhong Yang",
+      "Xueqing Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.chem-ph",
+    "title": "Quantum Boltzmann Equation for Static Correlation in Crystalline Solids",
+    "url": "https://arxiv.org/abs/2612.03652v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Mean-field approximations for crystalline solids are unstable at metallic and Dirac crossings and fail in strongly correlated regimes, whereas periodic wavefunction methods incur steep scaling. Here we generalize dissipative phase-space electronic kinetics to periodic Bloch space, introducing a stationary quantum Boltzmann transport framework closed autonomously by a non-idempotent cumulant kernel. Coupling damped Bloch relaxation with global Brillouin-zone chemical-potential equilibration and a",
+    "authors": [
+      "Romit Chakraborty"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+    "url": "https://arxiv.org/abs/2612.03602v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Building fully autonomous vehicles requires integrating two main systems that have traditionally been designed separately, namely wireless communication and sensing. The Integrated Sensing and Communication (ISAC) paradigm addresses this challenge by enabling both functions to share the spectrum, the waveform, and the hardware of a single system, thereby converting their mutual interference into a cooperative advantage. For Connected Autonomous Vehicles (CAVs), ISAC reduces the redundancy of onb",
+    "authors": [
+      "Mohamed Ababsa",
+      "Soheyb Ribouh",
+      "Yassin El Hillali",
+      "Atika Rivenq"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.NE",
+    "title": "Tiny Spiking Network for Adaptive sEMG Gesture Recognition",
+    "url": "https://arxiv.org/abs/2612.03573v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Surface electromyography (sEMG) is a noise-like signal that drifts between donnings, so a wearable decoder must be small, extract what distinguishes gestures as the signal streams, and adapt to a new day cheaply. In this work, we present a spiking decoder in which neuron dynamics both encode and classify sEMG signals, without an input window, convolution, or vote. Resonators extract the amplitude of each electrode in three learned frequency bands; a fast and a slow leaky stage (10 and 400,ms) ho",
+    "authors": [
+      "Alessio Caviglia",
+      "Filippo Marostica",
+      "Alessandro Savino",
+      "Stefano Di Carlo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "A projector method for nonlinear harmonic generation in solids",
+    "url": "https://arxiv.org/abs/2612.03470v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "We derive a length-gauge expression for the harmonic polarization of an insulator in terms of the time-dependent projector onto the occupied states. The method reduces the order of the density response needed for the $n$th harmonic from $n$ to $n-1$ for $n\\geq2$. Because the occupied projector is idempotent, the method avoids division by small or vanishing energy splittings when two occupied bands or two unoccupied bands approach or cross. Second-harmonic generation (SHG) thus requires the first",
+    "authors": [
+      "YingXing Cheng",
+      "Congwei Xie",
+      "Zhihua Yang",
+      "Shilie Pan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Multi-domain Local Learning in Physical Networks from Excess Entropy Production",
+    "url": "https://arxiv.org/abs/2612.03459v1",
+    "published_date": "2026-12-02",
+    "source": "arXiv",
+    "summary": "Physical networks can learn through local adjustments of their constituent elements. Existing contrastive learning schemes exploit the variational structure of physical systems through quantities such as elastic energy or dissipated power. Many physical systems, however, support coupled transport across distinct domains, as in thermoelectric, electrokinetic, and thermodiffusive processes. Here, we establish a common thermodynamic formulation of local learning based on Prigogine's principle of mi",
+    "authors": [
+      "Sagi Senderovich",
+      "Anna Zigelman",
+      "Amir Gat"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.mtrl-sci",
     "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
     "url": "https://arxiv.org/abs/2612.02384v1",

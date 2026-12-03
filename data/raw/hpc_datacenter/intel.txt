@@ -36,20 +36,54 @@
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": "Intel Newsroom | News and Information",
-            "url": "http://www.intel.com/content/www/us/en/newsroom/home.html",
-            "headline": "Intel Newsroom delivers the latest news, announcements, and updates. Stay informed on Intel innovations.",
-            "inLanguage": "en-US",
-            "speakable": {
-                "@type": "SpeakableSpecification",
-                "xpath": [
-                    "/html/head/title",
-                    "/html/head/meta[@name='description']/@content"
-                ]
-            }
+            "@graph": [
+                {
+                    "@type": "NewsArticle",
+                    "@id": "http://www.intel.com/content/www/us/en/newsroom/home.html#article",
+                    "url": "http://www.intel.com/content/www/us/en/newsroom/home.html",
+                    "mainEntityOfPage": {
+                        "@id": "http://www.intel.com/content/www/us/en/newsroom/home.html#webpage"
+                    },
+                    "headline": "Intel Newsroom | News and Information",
+                    "image": {
+                        "@type": "ImageObject",
+                        "@id": "http://www.intel.com/content/www/us/en/newsroom/home.html#primaryimage",
+                        "url": "https://www.intel.com/etc.clientlibs/settings/wcm/designs/intel/us/en/images/resources/printlogo.png",
+                        "width": 1200,
+                        "height": 675
+                    },
+                    "inLanguage": "en-US",
+                    "isAccessibleForFree": true
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://www.intel.com/#website",
+                    "url": "http://www.intel.com/content/www/us/en/newsroom/home.html",
+                    "name": "Intel Newsroom | News and Information",
+                    "publisher": {
+                        "@id": "https://www.intel.com/#organization"
+                    }
+                },
+                {
+                    "@type": "Organization",
+                    "@id": "https://www.intel.com/#organization",
+                    "name": "Intel Corporation",
+                    "alternateName": "Intel",
+                    "url": "http://www.intel.com/content/www/us/en/newsroom/home.html",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://www.intel.com/content/dam/logos/logo-energyblue-1x1.png",
+                        "width": 600,
+                        "height": 600
+                    },
+                    "tickerSymbol": "INTC",
+                    "sameAs": ["https://www.facebook.com/Intel","https://twitter.com/intel","https://www.linkedin.com/company/intel-corporation","https://www.instagram.com/intel/","https://www.youtube.com/user/channelintel?sub_confirmation=1"]
+                }
+            ]
         }
     </script>
+    
+    
 
     
     <link rel="preconnect" href="//intelcorp.scene7.com/">
@@ -157,7 +191,7 @@
         wa_reference_design: "",
         wa_codename: "",
         wa_created_date: "1788179558516",
-        wa_modified_date: "1795625470412",
+        wa_modified_date: "1796317567126",
         wa_off_time: "1924992000000",
         wa_ownedby: "",
         wa_managedby: "",
@@ -325,7 +359,7 @@
         
             <meta name="intelkeywords" content="intel newsroom, intel news, intel announcements, intel innovation">
         
-            <meta name="lastModifieddate" content="2026-11-25T16:51:10.412Z">
+            <meta name="lastModifieddate" content="2026-12-03T17:06:07.126Z">
         
             <meta name="thumbnailurl" content="https://www.intel.com/content/dam/www/central-libraries/us/en/images/intel-new-logo-16x9.jpg">
         
@@ -367,7 +401,7 @@
     <link rel="alternate" hreflang="x-default" href="https://www.intel.com/content/www/us/en/newsroom/home.html">
 
 
-<script src="/etc.clientlibs/intelsites/clientlibs/external/scrolltrigger/v1/clientlib-scrolltrigger.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/external/gsap/v1/clientlib-gsap.min.js" defer></script><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-button.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-teaser.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/core/wcm/components/image/v3/image/clientlibs/site.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-separator.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-brightcove.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/core/wcm/components/tabs/v1/tabs/clientlibs/site.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-embed.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser-news-video.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-cardgrid.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-spotlight-foreground.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-utility-hero.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-product-detail-tabbar.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-dropdown-menu.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-title-longform.26111911.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-pagination.26111911.min.css" type="text/css"></head>
+<script src="/etc.clientlibs/intelsites/clientlibs/external/scrolltrigger/v1/clientlib-scrolltrigger.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/external/gsap/v1/clientlib-gsap.min.js" defer></script><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-button.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-teaser.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/core/wcm/components/image/v3/image/clientlibs/site.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-separator.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-brightcove.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/core/wcm/components/tabs/v1/tabs/clientlibs/site.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-embed.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser-news-video.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-cardgrid.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-spotlight-foreground.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-utility-hero.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-product-detail-tabbar.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-dropdown-menu.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-title-longform.26120313.min.css" type="text/css"><link rel="stylesheet" href="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-pagination.26120313.min.css" type="text/css"></head>
 <body class="page basicpage ighf-h-v1__body" id="page-c2a8c1cfe9" data-cmp-link-accessibility-enabled data-cmp-link-accessibility-text="opens in a new tab" data-cmp-data-layer-name="adobeDataLayer">
 
 <script type="text/javascript">
@@ -1992,7 +2026,7 @@
         
         <!-- Default Title (original behavior) -->
         
-            <h3 class="cmp-teaser__title">Viettel turns complex telecom data into real-time operational insights</h3>
+            <h3 class="cmp-teaser__title">Inventing and Building the Future in America</h3>
         
     
 
@@ -2011,22 +2045,25 @@
                     <!-- Inline video : default inline video play button -->
                     
 
-                    <!-- Media Link: anchor button — navigates to URL (unchecked) or triggers file download (checked) -->
+                    <!-- Media Link / News Media - Reduced (non video modal): anchor button — navigates to URL (unchecked) or triggers file download (checked) -->
                     
 
                         <!-- Combined: 'download' attribute present only when isDownload; data-hyperlink-type present only when !isDownload -->
-                        <a href="/content/www/us/en/newsroom/news/artificial-intelligence/viettel-real-time-operational-insights.html" target="_self" aria-label="See the details" class="cmp-button cmp-teaser__action-link cmp-action__videolink" data-hyperlink-type="internal">
+                        <a href="/content/www/us/en/newsroom/opinion/inventing-next-semiconductors-america.html" target="_self" aria-label="See the details" class="cmp-button cmp-teaser__action-link cmp-action__videolink" data-hyperlink-type="internal">
                             <span class="cmp-button__link">See the details</span>
                         </a>
+                    
+
+                    <!-- News Media - Reduced with video modal target: opens the authored video Experience Fragment in a modal -->
                     
                 </div>
             
         </div>
         
     <div class="cmp-teaser__image">
-<div data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=%7B.width%7D&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="40ab2e2f-f46c-4b1e-a650-a2a0027289ab" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-adobestock-432104404.jpg" id="teaser-254ff9bd40-image" data-cmp-hook-image="imageV3" class="cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+<div data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=%7B.width%7D&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="4c2c346a-9790-43c4-b917-e011b36c1314" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2024-12/adobestock-483004683.jpg" id="teaser-254ff9bd40-image" data-cmp-hook-image="imageV3" class="cmp-image" itemscope itemtype="http://schema.org/ImageObject">
     
-        <img src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off" srcset="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=375&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off 375w,https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=768&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off 768w,https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=1024&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off 1024w,https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=1440&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off 1440w,https://intelcorp.scene7.com/is/image/intelcorp/newsroom-adobestock-432104404?qlt=80&amp;wid=1650&amp;ts=1795449013656&amp;&amp;fmt=png8-alpha&amp;dpr=off 1650w" loading="lazy" class="cmp-image__image" itemprop="contentUrl" width="1920" height="1080" alt>
+        <img src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off" srcset="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=375&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off 375w,https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=768&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off 768w,https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=1024&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off 1024w,https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=1440&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off 1440w,https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683?qlt=80&amp;wid=1650&amp;ts=1796317567117&amp;&amp;fmt=png8-alpha&amp;dpr=off 1650w" loading="lazy" class="cmp-image__image" itemprop="contentUrl" width="4096" height="2160" alt>
     
     
     
@@ -2118,17 +2155,40 @@
         
         <!-- Access WAP properties from the tab resource -->
         
-          <li role="tab" id="manufacturing-at-intel" class="cmp-tabs__tab" aria-controls="manufacturing-at-intel-tabpanel" tabindex="-1" data-cmp-hook-tabs="tab" data-wap data-wap_ref="Manufacturing">Manufacturing</li>
-    
-        
-        <!-- Access WAP properties from the tab resource -->
-        
           <li role="tab" id="wireless" class="cmp-tabs__tab" aria-controls="wireless-tabpanel" tabindex="-1" data-cmp-hook-tabs="tab" data-wap data-wap_ref="Wireless">Wireless</li>
     </ol>
     
         
             <div id="all-tabpanel" role="tabpanel" aria-labelledby="all" tabindex="0" class="cmp-tabs__tabpanel cmp-tabs__tabpanel--active" data-cmp-hook-tabs="tabpanel" data-cmp-data-layer="{&quot;tabs-e4add6585d-item-4991386295&quot;:{&quot;@type&quot;:&quot;intelsites/components/core-components/tabs/item&quot;,&quot;repo:modifyDate&quot;:&quot;2026-11-25T16:51:10Z&quot;,&quot;dc:title&quot;:&quot;All&quot;}}"><div class="dynamiccardgrid ui-vs-top--bs"><div class="cmp-cardgrid-tracker cmp-cardgrid cmp-cardgrid--imagecard cmp-cardgrid--4-column component" id="dynamiccardgrid-4991386295" data-component-id="1" data-component="card-grid">
     <div class="cmp-cardgrid__container">
+        
+            <div class="cmp-cardgrid__container-item">
+                <div class="teaser">
+                    
+                    
+                    
+    
+    
+    <div id="news-card-3908804766" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/clientcomputing">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html" target="_self" aria-label="Intel Launches New Intel® Arc™ Pro B65 ">
+            <div class="cmp-teaser__content">
+                <p class="cmp-teaser__pretitle">Client Computing</p>
+                <h2 class="cmp-teaser__title">Intel Launches New Intel® Arc™ Pro B65 </h2>
+                <div class="cmp-teaser__description">
+                    <p>December 03, 2026</p>
+                </div>
+            </div>
+            <div class="cmp-teaser__image">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-arc-pro-b65super-logo%3A1080-1080?ts=1795626280274&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b7643dbd-a4b4-4b3b-8cfd-55fe600ec13f" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-arc-pro-b65super-logo.png" id="news-card-3908804766-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-arc-pro-b65super-logo:1080-1080?ts=1795626280274&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel Arc Pro B65 Super logo on a black background." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    
+                </div>
+            </div>
+        </a>
+    </div>
+
+                </div>
+            </div>
         
             <div class="cmp-cardgrid__container-item">
                 <div class="teaser">
@@ -2147,9 +2207,9 @@
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/intel-card-fallback%3A1080-1080?ts=1787947959693&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="922a3f68-465c-44a3-8468-8938f01f9c4d" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/intel-card-fallback.jpg" id="news-card-1412646172-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/intel-card-fallback:1080-1080?ts=1787947959693&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel logo on a blue background" loading="lazy" itemprop="contentUrl" width="600" height="338">
-                    <meta itemprop="caption" content="Card Fallback">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/ces27-newsroom%3A1080-1080?ts=1796228515460&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="e8b00256-bd26-4d6e-90c3-b928a7684819" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-12/ces27-newsroom.jpg" id="news-card-1412646172-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/ces27-newsroom:1080-1080?ts=1796228515460&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel logo on a blue background" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="CES 2027 Newsroom">
                 </div>
             </div>
         </a>
@@ -2221,19 +2281,19 @@
                     
     
     
-    <div id="news-card-1401914342" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/aiartificialintelligence">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/client-computing/supercomputing-2026.html" target="_self" aria-label="Supercomputing 2026">
+    <div id="news-card-1400849746" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="Information Technology (IT) / Data Center,emtsubject:intelsecurity">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/opinion/post-quantum-cryptography-performance.html" target="_self" aria-label="Post-Quantum Cryptography Performance">
             <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Artificial Intelligence (AI)</p>
-                <h2 class="cmp-teaser__title">Supercomputing 2026</h2>
+                <p class="cmp-teaser__pretitle">Information Technology (IT) / Data Center</p>
+                <h2 class="cmp-teaser__title">Post-Quantum Cryptography Performance</h2>
                 <div class="cmp-teaser__description">
                     <p>November 20, 2026</p>
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-supercomputing-2026-2%3A1080-1080?ts=1795182194612&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b284dccc-9873-4d26-b1ca-f2762414fd96" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-supercomputing-2026-2.jpg" id="news-card-1401914342-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-supercomputing-2026-2:1080-1080?ts=1795182194612&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel Computex 2026 keynote stage in Taipei, Taiwan." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    <meta itemprop="caption" content="Intel Diamond Rapids Supercomputing 2026">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/pqc-blog%3A1080-1080?ts=1795037969015&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="ee07efb6-3fe3-41c6-9dca-3e9056383ee1" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/pqc-blog.jpg" id="news-card-1400849746-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/pqc-blog:1080-1080?ts=1795037969015&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="Post-Quantum Cryptography ">
                 </div>
             </div>
         </a>
@@ -2249,19 +2309,19 @@
                     
     
     
-    <div id="news-card-1400849746" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="Information Technology (IT) / Data Center,emtsubject:intelsecurity">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/opinion/post-quantum-cryptography-performance.html" target="_self" aria-label="Post-Quantum Cryptography Performance">
+    <div id="news-card-1401914342" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/aiartificialintelligence">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/client-computing/supercomputing-2026.html" target="_self" aria-label="Supercomputing 2026">
             <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Information Technology (IT) / Data Center</p>
-                <h2 class="cmp-teaser__title">Post-Quantum Cryptography Performance</h2>
+                <p class="cmp-teaser__pretitle">Artificial Intelligence (AI)</p>
+                <h2 class="cmp-teaser__title">Supercomputing 2026</h2>
                 <div class="cmp-teaser__description">
                     <p>November 20, 2026</p>
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/pqc-blog%3A1080-1080?ts=1795037969015&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="ee07efb6-3fe3-41c6-9dca-3e9056383ee1" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/pqc-blog.jpg" id="news-card-1400849746-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/pqc-blog:1080-1080?ts=1795037969015&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    <meta itemprop="caption" content="Post-Quantum Cryptography ">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-supercomputing-2026-2%3A1080-1080?ts=1795182194612&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b284dccc-9873-4d26-b1ca-f2762414fd96" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-supercomputing-2026-2.jpg" id="news-card-1401914342-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-supercomputing-2026-2:1080-1080?ts=1795182194612&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel Computex 2026 keynote stage in Taipei, Taiwan." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="Intel Diamond Rapids Supercomputing 2026">
                 </div>
             </div>
         </a>
@@ -2641,19 +2701,19 @@
                     
     
     
-    <div id="news-card-489947017" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/datacenter">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/data-center/agentic-ai-moving-fast-enterprise-infrastructure-needs-move-with-it.html" target="_self" aria-label="Enterprise infrastructure must move fast for agent">
+    <div id="news-card-741535158" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/corporate/intel-oracle-collaborate-on-enterprise-and-agentic-ai.html" target="_self" aria-label="Intel &amp; Oracle boost enterprise AI on OCI.">
             <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Data Center</p>
-                <h2 class="cmp-teaser__title">Enterprise infrastructure must move fast for agent</h2>
+                <p class="cmp-teaser__pretitle">Corporate Information</p>
+                <h2 class="cmp-teaser__title">Intel &amp; Oracle boost enterprise AI on OCI.</h2>
                 <div class="cmp-teaser__description">
                     <p>October 27, 2026</p>
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-2156890209%3A1080-1080?ts=1792414238623&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="cbf4b3d3-1442-4984-99cc-38afe3b135e2" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-10/adobestock-2156890209.jpeg" id="news-card-489947017-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-2156890209:1080-1080?ts=1792414238623&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="7680" height="4050">
-                    <meta itemprop="caption" content="Caucasian Male Network Engineer Operating Tablet Computer at Server Rack">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-oracle-intel%3A1080-1080?ts=1793117231379&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="147a332e-3e6e-4499-be4e-93eb2fb7dbfd" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-10/newsroom-oracle-intel.jpg" id="news-card-741535158-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-oracle-intel:1080-1080?ts=1793117231379&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="Oracle Intel">
                 </div>
             </div>
         </a>
@@ -2669,19 +2729,19 @@
                     
     
     
-    <div id="news-card-741535158" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/corporate/intel-oracle-collaborate-on-enterprise-and-agentic-ai.html" target="_self" aria-label="Intel &amp; Oracle boost enterprise AI on OCI.">
+    <div id="news-card-489947017" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/datacenter">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/data-center/agentic-ai-moving-fast-enterprise-infrastructure-needs-move-with-it.html" target="_self" aria-label="Enterprise infrastructure must move fast for agent">
             <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Corporate Information</p>
-                <h2 class="cmp-teaser__title">Intel &amp; Oracle boost enterprise AI on OCI.</h2>
+                <p class="cmp-teaser__pretitle">Data Center</p>
+                <h2 class="cmp-teaser__title">Enterprise infrastructure must move fast for agent</h2>
                 <div class="cmp-teaser__description">
                     <p>October 27, 2026</p>
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-oracle-intel%3A1080-1080?ts=1793117231379&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="147a332e-3e6e-4499-be4e-93eb2fb7dbfd" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-10/newsroom-oracle-intel.jpg" id="news-card-741535158-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-oracle-intel:1080-1080?ts=1793117231379&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    <meta itemprop="caption" content="Oracle Intel">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-2156890209%3A1080-1080?ts=1792414238623&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="cbf4b3d3-1442-4984-99cc-38afe3b135e2" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-10/adobestock-2156890209.jpeg" id="news-card-489947017-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-2156890209:1080-1080?ts=1792414238623&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="7680" height="4050">
+                    <meta itemprop="caption" content="Caucasian Male Network Engineer Operating Tablet Computer at Server Rack">
                 </div>
             </div>
         </a>
@@ -3155,8 +3215,8 @@
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1%3A1080-1080?ts=1790089255728&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b951812d-68eb-4edc-86a1-73d2147a1fc7" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/image-module3-optimization-v1.jpg" id="news-card-4048458480-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1:1080-1080?ts=1790089255728&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="667" height="378">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1%3A1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="37fd023c-a7a6-44a7-bcda-91c88cd29d15" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/image-module3-optimization-v1.jpg" id="news-card-4048458480-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1:1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="667" height="378">
                     <meta itemprop="caption" content="Intel vPro® Performance Optimization — Layout Variation 1 (Standard)">
                 </div>
             </div>
@@ -3214,34 +3274,6 @@
                  <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-ai-infra-lbt-fireside-46-v1%3A1080-1080?ts=1790010178980&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="2e8015e1-c186-406d-9cdb-2d08710105c2" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/newsroom-ai-infra-lbt-fireside-46-v1.jpg" id="news-card-1454262-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
                     <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-ai-infra-lbt-fireside-46-v1:1080-1080?ts=1790010178980&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
                     <meta itemprop="caption" content="Ed Nelson, LBT, fireside chat">
-                </div>
-            </div>
-        </a>
-    </div>
-
-                </div>
-            </div>
-        
-            <div class="cmp-cardgrid__container-item">
-                <div class="teaser">
-                    
-                    
-                    
-    
-    
-    <div id="news-card-3330723663" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/clientcomputing">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/client-computing/googlebook-launches-with-intel-core-ultra-series-3-processors.html" target="_self" aria-label="Googlebook with Intel Core Ultra Series 3">
-            <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Client Computing</p>
-                <h2 class="cmp-teaser__title">Googlebook with Intel Core Ultra Series 3</h2>
-                <div class="cmp-teaser__description">
-                    <p>September 21, 2026</p>
-                </div>
-            </div>
-            <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-intel-googlebook-black%3A1080-1080?ts=1789983355799&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="f6facf39-ec59-4c5b-86e9-f52f4cbce24f" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/newsroom-intel-googlebook-black.png" id="news-card-3330723663-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-intel-googlebook-black:1080-1080?ts=1789983355799&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    <meta itemprop="caption" content="Googlebook, Intel black background">
                 </div>
             </div>
         </a>
@@ -4465,6 +4497,34 @@
                     
     
     
+    <div id="news-card-3908804766" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/clientcomputing">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html" target="_self" aria-label="Intel Launches New Intel® Arc™ Pro B65 ">
+            <div class="cmp-teaser__content">
+                <p class="cmp-teaser__pretitle">Client Computing</p>
+                <h2 class="cmp-teaser__title">Intel Launches New Intel® Arc™ Pro B65 </h2>
+                <div class="cmp-teaser__description">
+                    <p>December 03, 2026</p>
+                </div>
+            </div>
+            <div class="cmp-teaser__image">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-arc-pro-b65super-logo%3A1080-1080?ts=1795626280274&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b7643dbd-a4b4-4b3b-8cfd-55fe600ec13f" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-11/newsroom-arc-pro-b65super-logo.png" id="news-card-3908804766-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/newsroom-arc-pro-b65super-logo:1080-1080?ts=1795626280274&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel Arc Pro B65 Super logo on a black background." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    
+                </div>
+            </div>
+        </a>
+    </div>
+
+                </div>
+            </div>
+        
+            <div class="cmp-cardgrid__container-item">
+                <div class="teaser">
+                    
+                    
+                    
+    
+    
     <div id="news-card-4048458480" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:itinformationtechnology/clientcomputing">
         <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/opinion/best-employee-experiences-start-with-technology-that-works-together.html" target="_self" aria-label="Best Experiences Start with Technology That Works">
             <div class="cmp-teaser__content">
@@ -4475,8 +4535,8 @@
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1%3A1080-1080?ts=1790089255728&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="b951812d-68eb-4edc-86a1-73d2147a1fc7" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/image-module3-optimization-v1.jpg" id="news-card-4048458480-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1:1080-1080?ts=1790089255728&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="667" height="378">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1%3A1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="37fd023c-a7a6-44a7-bcda-91c88cd29d15" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-09/image-module3-optimization-v1.jpg" id="news-card-4048458480-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/image-module3-optimization-v1:1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=on,1.5" loading="lazy" itemprop="contentUrl" width="667" height="378">
                     <meta itemprop="caption" content="Intel vPro® Performance Optimization — Layout Variation 1 (Standard)">
                 </div>
             </div>
@@ -5324,9 +5384,9 @@
                 </div>
             </div>
             <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/intel-card-fallback%3A1080-1080?ts=1787947959693&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="922a3f68-465c-44a3-8468-8938f01f9c4d" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/intel-card-fallback.jpg" id="news-card-1412646172-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/intel-card-fallback:1080-1080?ts=1787947959693&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel logo on a blue background" loading="lazy" itemprop="contentUrl" width="600" height="338">
-                    <meta itemprop="caption" content="Card Fallback">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/ces27-newsroom%3A1080-1080?ts=1796228515460&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="e8b00256-bd26-4d6e-90c3-b928a7684819" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-12/ces27-newsroom.jpg" id="news-card-1412646172-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/ces27-newsroom:1080-1080?ts=1796228515460&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel logo on a blue background" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="CES 2027 Newsroom">
                 </div>
             </div>
         </a>
@@ -7406,6 +7466,34 @@
                     
     
     
+    <div id="news-card-1336985844" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/intelfoundry">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/opinion/inventing-next-semiconductors-america.html" target="_self" aria-label="Inventing and Building the Future in America">
+            <div class="cmp-teaser__content">
+                <p class="cmp-teaser__pretitle">Intel Foundry</p>
+                <h2 class="cmp-teaser__title">Inventing and Building the Future in America</h2>
+                <div class="cmp-teaser__description">
+                    <p>December 03, 2026</p>
+                </div>
+            </div>
+            <div class="cmp-teaser__image">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683%3A1080-1080?ts=1796228394307&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="4c2c346a-9790-43c4-b917-e011b36c1314" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2024-12/adobestock-483004683.jpg" id="news-card-1336985844-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/adobestock-483004683:1080-1080?ts=1796228394307&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="A technician testing a semiconductor wafer." loading="lazy" itemprop="contentUrl" width="4096" height="2160">
+                    <meta itemprop="caption" content="Technician with wafer">
+                </div>
+            </div>
+        </a>
+    </div>
+
+                </div>
+            </div>
+        
+            <div class="cmp-cardgrid__container-item">
+                <div class="teaser">
+                    
+                    
+                    
+    
+    
     <div id="news-card-309686936" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/intelfoundry">
         <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html" target="_self" aria-label="What Is the Intel 14A PDK 0.9, and Why it matters">
             <div class="cmp-teaser__content">
@@ -7854,6 +7942,34 @@
                     
     
     
+    <div id="news-card-1887385060" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/intelfoundry">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/tech101/manufacturing/understanding-moores-law.html" target="_self" aria-label="Understanding Moore's Law">
+            <div class="cmp-teaser__content">
+                <p class="cmp-teaser__pretitle">Intel Foundry</p>
+                <h2 class="cmp-teaser__title">Understanding Moore's Law</h2>
+                <div class="cmp-teaser__description">
+                    <p>April 09, 2025</p>
+                </div>
+            </div>
+            <div class="cmp-teaser__image">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-moore-robot-arms%3A1080-1080?ts=1786005996194&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="d02a1985-2a8a-4e1f-bd08-1ec74bf0da75" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/tech101-moore-robot-arms.jpg" id="news-card-1887385060-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-moore-robot-arms:1080-1080?ts=1786005996194&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Illustration of robotic arms stacking components while a person works at a computer." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="Tech101 Moore Robot Arms">
+                </div>
+            </div>
+        </a>
+    </div>
+
+                </div>
+            </div>
+        
+            <div class="cmp-cardgrid__container-item">
+                <div class="teaser">
+                    
+                    
+                    
+    
+    
     <div id="news-card-2592097948" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/intelfoundry">
         <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/news/corporate/intel-ceo-lip-bu-tan-headline-intel-foundry-direct-connect.html" target="_self" aria-label="Intel CEO Lip-Bu Tan to Headline Intel Foundry Direct Connect">
             <div class="cmp-teaser__content">
@@ -7867,6 +7983,34 @@
                  <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/lip-bu-tan-intel-foundry-direct-connect%3A1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="28c803e5-5f8c-4f8e-bf43-64aa142eae36" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/lip-bu-tan-intel-foundry-direct-connect.png" id="news-card-2592097948-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
                     <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/lip-bu-tan-intel-foundry-direct-connect:1080-1080?ts=&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Intel Foundry Direct Connect. We're in. April 29, 2025. San Jose, CA." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
                     <meta itemprop="caption" content="Lip Bu Tan Foundry Direct Connect">
+                </div>
+            </div>
+        </a>
+    </div>
+
+                </div>
+            </div>
+        
+            <div class="cmp-cardgrid__container-item">
+                <div class="teaser">
+                    
+                    
+                    
+    
+    
+    <div id="news-card-32077411" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/intelfoundry">
+        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/tech101/manufacturing/how-silicon-die-become-chip-packages.html" target="_self" aria-label="How Silicon Die Become Chip Packages">
+            <div class="cmp-teaser__content">
+                <p class="cmp-teaser__pretitle">Intel Foundry</p>
+                <h2 class="cmp-teaser__title">How Silicon Die Become Chip Packages</h2>
+                <div class="cmp-teaser__description">
+                    <p>February 19, 2025</p>
+                </div>
+            </div>
+            <div class="cmp-teaser__image">
+                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-feat-atm-16x9-1%3A1080-1080?ts=1786005994403&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="bc7b5828-244e-401c-af48-22c4bc382e6b" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/tech101-feat-atm-16x9-1.jpg" id="news-card-32077411-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
+                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-feat-atm-16x9-1:1080-1080?ts=1786005994403&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Tech101 Feat Atm 1" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
+                    <meta itemprop="caption" content="Tech101 Feat Atm 1">
                 </div>
             </div>
         </a>
@@ -8016,107 +8160,7 @@
         
     
         
-            <div id="manufacturing-at-intel-tabpanel" role="tabpanel" aria-labelledby="manufacturing-at-intel" tabindex="0" class="cmp-tabs__tabpanel" data-cmp-hook-tabs="tabpanel" data-cmp-data-layer="{&quot;tabs-e4add6585d-item-27e13686e3&quot;:{&quot;@type&quot;:&quot;intelsites/components/core-components/tabs/item&quot;,&quot;repo:modifyDate&quot;:&quot;2026-10-14T15:00:12Z&quot;,&quot;dc:title&quot;:&quot;Manufacturing&quot;}}"><div class="dynamiccardgrid ui-vs-top--bs"><div class="cmp-cardgrid-tracker cmp-cardgrid cmp-cardgrid--imagecard cmp-cardgrid--4-column component" id="dynamiccardgrid-27e13686e3" data-component-id="9" data-component="card-grid">
-    <div class="cmp-cardgrid__container">
-        
-            <div class="cmp-cardgrid__container-item">
-                <div class="teaser">
-                    
-                    
-                    
-    
-    
-    <div id="news-card-1887385060" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/manufacturingatintel">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/tech101/manufacturing/understanding-moores-law.html" target="_self" aria-label="Understanding Moore's Law">
-            <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Manufacturing at Intel</p>
-                <h2 class="cmp-teaser__title">Understanding Moore's Law</h2>
-                <div class="cmp-teaser__description">
-                    <p>April 09, 2025</p>
-                </div>
-            </div>
-            <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-moore-robot-arms%3A1080-1080?ts=1786005996194&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="d02a1985-2a8a-4e1f-bd08-1ec74bf0da75" data-cmp-filereference="/content/dam/www/central-libraries/us/en/images/2026-08/tech101-moore-robot-arms.jpg" id="news-card-1887385060-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-moore-robot-arms:1080-1080?ts=1786005996194&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Illustration of robotic arms stacking components while a person works at a computer." loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    <meta itemprop="caption" content="Tech101 Moore Robot Arms">
-                </div>
-            </div>
-        </a>
-    </div>
-
-                </div>
-            </div>
-        
-            <div class="cmp-cardgrid__container-item">
-                <div class="teaser">
-                    
-                    
-                    
-    
-    
-    <div id="news-card-32077411" class="cmp-teaser cmp-teaser--newsroom" data-card-topic-tags="emtsubject:design/corporateinformation/manufacturingatintel">
-        <a class="cmp-teaser__link" href="/content/www/us/en/newsroom/tech101/manufacturing/how-silicon-die-become-chip-packages.html" target="_self" aria-label="How Silicon Die Become Chip Packages">
-            <div class="cmp-teaser__content">
-                <p class="cmp-teaser__pretitle">Manufacturing at Intel</p>
-                <h2 class="cmp-teaser__title">How Silicon Die Become Chip Packages</h2>
-                <div class="cmp-teaser__description">
-                    <p>February 19, 2025</p>
-                </div>
-            </div>
-            <div class="cmp-teaser__image">
-                 <div class="cmp-image" data-cmp-is="image" data-cmp-widths="375,768,1024,1440,1650" data-cmp-dmimage="" data-cmp-smartcroprendition="1080-1080" data-cmp-src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-feat-atm%3A1080-1080?ts=1785857700717&amp;fmt=png8-alpha&amp;dpr=off" data-asset-id="2db6729f-5fd6-4858-a3d6-12150e87779b" data-cmp-filereference="/content/dam/www/public/us/en/newsroom/Images/tech101-feat-atm.gif" id="news-card-32077411-image" data-cmp-hook-image="imageV3" itemscope itemtype="http://schema.org/ImageObject">
-                    <img class="cmp-image__image" src="https://intelcorp.scene7.com/is/image/intelcorp/tech101-feat-atm:1080-1080?ts=1785857700717&amp;fmt=png8-alpha&amp;dpr=on,1.5" alt="Tech101 Feat Atm 1" loading="lazy" itemprop="contentUrl" width="1920" height="1080">
-                    
-                </div>
-            </div>
-        </a>
-    </div>
-
-                </div>
-            </div>
-        
-    </div>
-    <div class="pagination">
-    <div class="cmp-pagination" data-items-per-page="4" data-current-page="1" data-page-label="Page" data-page-of-label="of" data-parent-component-selector="cmp-cardgrid" data-item-container-selector="cmp-cardgrid__container">
-        <div class="cmp-pagination__container">
-          <!-- previous icon -->
-            <button class="cmp-pagination__action cmp-pagination__action--previous" type="button" aria-label="Previous" title="Previous" data-wap_ref="previous">
-              <span class="cmp-pagination__action-icon"></span>
-              <span class="cmp-pagination__action-text">Previous</span>
-            </button>
-            <!-- div to contain 1 of 15 -->
-            <div class="cmp-pagination__page">
-              <div class="cmp-pagination__page__current-page">
-                <input name="currentPage" class="cmp-pagination__page__current-page__input" type="text" value="1" aria-label="Current page">
-              </div>
-              <span class="cmp-pagination__page__separator">of</span>
-              <span class="cmp-pagination__page__total-pages">2</span>
-            </div>
-            <!-- next icon -->
-            <button class="cmp-pagination__action cmp-pagination__action--next" type="button" aria-label="Next" title="Next" data-wap_ref="next">
-              <span class="cmp-pagination__action-icon"></span>
-              <span class="cmp-pagination__action-text">Next</span>
-            </button>
-
-            <div class="cmp-pagination__sr-only" role="status" aria-atomic="true" aria-live="polite"></div>
-
-        </div>
-    </div>
-
-  
-</div>
-
-</div>
-
-    
-
-
-</div>
-</div>
-        
-    
-        
-            <div id="wireless-tabpanel" role="tabpanel" aria-labelledby="wireless" tabindex="0" class="cmp-tabs__tabpanel" data-cmp-hook-tabs="tabpanel" data-cmp-data-layer="{&quot;tabs-e4add6585d-item-643ae997b1&quot;:{&quot;@type&quot;:&quot;intelsites/components/core-components/tabs/item&quot;,&quot;repo:modifyDate&quot;:&quot;2026-10-14T15:01:47Z&quot;,&quot;dc:title&quot;:&quot;Wireless&quot;}}"><div class="dynamiccardgrid ui-vs-top--bs"><div class="cmp-cardgrid-tracker cmp-cardgrid cmp-cardgrid--imagecard cmp-cardgrid--4-column component" id="dynamiccardgrid-643ae997b1" data-component-id="10" data-component="card-grid">
+            <div id="wireless-tabpanel" role="tabpanel" aria-labelledby="wireless" tabindex="0" class="cmp-tabs__tabpanel" data-cmp-hook-tabs="tabpanel" data-cmp-data-layer="{&quot;tabs-e4add6585d-item-643ae997b1&quot;:{&quot;@type&quot;:&quot;intelsites/components/core-components/tabs/item&quot;,&quot;repo:modifyDate&quot;:&quot;2026-10-14T15:01:47Z&quot;,&quot;dc:title&quot;:&quot;Wireless&quot;}}"><div class="dynamiccardgrid ui-vs-top--bs"><div class="cmp-cardgrid-tracker cmp-cardgrid cmp-cardgrid--imagecard cmp-cardgrid--4-column component" id="dynamiccardgrid-643ae997b1" data-component-id="9" data-component="card-grid">
     <div class="cmp-cardgrid__container">
         
             <div class="cmp-cardgrid__container-item">
@@ -8951,5 +8995,5 @@
 
 
 
-<script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-button.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-teaser.26111911.min.js" defer></script><script src="/etc.clientlibs/core/wcm/components/image/v3/image/clientlibs/site.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-separator.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-brightcove.26111911.min.js" defer></script><script src="/etc.clientlibs/core/wcm/components/tabs/v1/tabs/clientlibs/site.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-embed.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser-news-video.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-cardgrid.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-spotlight-foreground.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-utility-hero.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-product-detail-tabbar.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-dropdown-menu.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-title-longform.26111911.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-pagination.26111911.min.js" defer></script>
+<script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-button.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-teaser.26120313.min.js" defer></script><script src="/etc.clientlibs/core/wcm/components/image/v3/image/clientlibs/site.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-separator.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-brightcove.26120313.min.js" defer></script><script src="/etc.clientlibs/core/wcm/components/tabs/v1/tabs/clientlibs/site.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-embed.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-videoteaser-news-video.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-cardgrid.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-spotlight-foreground.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-utility-hero.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-product-detail-tabbar.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-dropdown-menu.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-title-longform.26120313.min.js" defer></script><script src="/etc.clientlibs/intelsites/clientlibs/generated/clientlib-pagination.26120313.min.js" defer></script>
 </body></html>
