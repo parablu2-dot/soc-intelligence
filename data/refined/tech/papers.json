@@ -2,6 +2,448 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
+    "url": "https://arxiv.org/abs/2612.06216v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Fluctuations in the energy lost by nuclei projectiles to electrons in matter provide insight into this paradigmatic quantum dissipation process. Here we introduce a first-principles method for propa- gating large ensembles of energetic ions through crystal channels over extended path lengths, using non-equilibrium force fields constructed from real-time time-dependent density-functional theory calculations. Applied to helium ions that traverse silicon single-crystal along (100) thin films, the m",
+    "authors": [
+      "Hongrui Zhang",
+      "Emilio Artacho"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.CR",
+    "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+    "url": "https://arxiv.org/abs/2612.06132v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often suboptimal, or even counterproductive, on another. This problem is compounded by aggressive kernel fusion, which produces diverse call shapes that favor different execution strategies. To address these challenges, we present Celeritas, a code-generation framewo",
+    "authors": [
+      "Siddharth Jayashankar",
+      "Michael B. Sullivan",
+      "Simon Langowski",
+      "Wenting Zheng",
+      "Dimitrios Skarlatos",
+      "Christos Kozyrakis"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Constant-Modulus Phased-Array Transmit Beamformer Design for Beampattern Matching",
+    "url": "https://arxiv.org/abs/2612.06126v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "We address constant-modulus transmit (Tx) beamformer design for magnitude-only beampattern matching in phased-array radar and wireless communication systems. The magnitude-only objective is motivated by the fact that the beampattern synthesis performance depends on the spatial power distribution rather than the phases of the radiated field. The constant-modulus constraint arises in most practical phased-array architectures that implement the Tx beamformer using phase shifters. Together, these fe",
+    "authors": [
+      "Berkan Kilic",
+      "Kenan Turbic",
+      "Slawomir Stanczak"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications",
+    "url": "https://arxiv.org/abs/2612.06062v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Natural disasters can severely damage terrestrial communication infrastructure, resulting in prolonged service outages. This paper investigates the upper mid-band (FR3) communication architecture in which a low Earth orbit (LEO) satellite serves ground user equipment (UEs) through unmanned aerial vehicle (UAV)-mounted reconfigurable intelligent surfaces (RISs). In the proposed architecture, the terrestrial base station is assumed to be unavailable due to the disaster, while the LEO satellite pro",
+    "authors": [
+      "Muddasir Rahim. Irfan Azam",
+      "Soumaya Cherkaoui"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists",
+    "url": "https://arxiv.org/abs/2612.06060v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Automated crystal orientation mapping indexes 4D-STEM diffraction patterns against simulated templates. We present a harmonic matcher that encodes measured Bragg peak lists and kinematic templates as azimuthal Fourier coefficients on the crystal's radial shells, evaluated at continuous peak positions. A square-root Gaussian kernel and two-sided normalization make the correlogram a normalized kernel correlation, and one inverse fast Fourier transform scores all in-plane angles of each zone axis i",
+    "authors": [
+      "Shengbo You",
+      "Jonas Metz",
+      "Johannes Boehmer",
+      "Mingjian Wu",
+      "Johannes Will",
+      "Jan Vollhüter",
+      "Steffen Neumeier",
+      "Pei-Chun Liao",
+      "Julien Bachmann",
+      "Erdmann Spiecker",
+      "Philipp M. Pelz"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Modeling and design of rotation sensors based on Sagnac interference in graphene",
+    "url": "https://arxiv.org/abs/2612.05943v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "As an alternative to optical interferometers, matter wave interferometers have been studied for many years for their potential as reliable and sensitive rotation sensors, i.e., gyroscopes. Of particular interest are those that use electron interference as the rotation sensing mechanism, as such systems may be directly integrated into chip-level systems. Here we derive a general expression describing the resolution limit of such electronic gyroscopes, and then apply this expression to quantify th",
+    "authors": [
+      "Aron W. Cummings",
+      "Grzegorz Hader",
+      "Zitao Tang",
+      "E. H. Yang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Dimensional and compositional control of coherent transport in direct-bandgap GeSn",
+    "url": "https://arxiv.org/abs/2612.05900v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "GeSn is emerging as a key group-IV semiconductor for future electronic, photonic, and quantum technologies due to its highly tunable band structure and compatibility with Si manufacturing. In heavily phosphorus-doped GeSn, quantum transport is governed by a minority population of high-mobility Γ-electrons, while conventional Hall measurements are dominated by a dense reservoir of low-mobility L-electrons. Here, we investigate the evolution of electron transport under dimensional scaling, disting",
+    "authors": [
+      "Prateek Kaul",
+      "Jiayuan Zhang",
+      "Jingxuan Sun",
+      "Jonas Buchhorn",
+      "Jan Karthein",
+      "Michael Randle",
+      "Daan Wielens",
+      "Detlev Grützmacher",
+      "Chuan Li",
+      "Thomas Schäpers",
+      "Dan Buca"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+    "url": "https://arxiv.org/abs/2612.05888v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approache",
+    "authors": [
+      "Harveen Kaur",
+      "Edgar Olehnovics",
+      "Venkat Kapil",
+      "Matteo Salvalaglio"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Cooling of the nuclear spin system in GaAs/AlGaAs semiconductor quantum dots by low-field optical pumping and adiabatic demagnetization",
+    "url": "https://arxiv.org/abs/2612.05884v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "We present the results of a study of dynamic nuclear polarization in GaAs/AlGaAs quantum dots grown by filling self-assembled nanoholes. The three-stage experiment, including optical pumping in a longitudinal magnetic field, adiabatic demagnetization to zero field and re-magnetization of nuclear spins in a transverse magnetic field, evidences establishing of the spin temperature in the nuclear spin system within quantum dots. The spin temperature as low as 15 μK is reached. Thermodynamic and kin",
+    "authors": [
+      "V. M. Litvyak",
+      "P. S. Bazhin",
+      "K. V. Kavokin",
+      "M. Morassi",
+      "A. Lemaitre",
+      "M. Vladimirova"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Bidirectional Transient Amplification in Cascaded Time Modulated Metasurfaces Toward External Wave Interference Detection",
+    "url": "https://arxiv.org/abs/2612.05867v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "In the field of radio frequency engineering, metasurfaces offer a plethora of design options and advanced applications. Particularly, time-varying metasurfaces can inject energy into surface waves, but the role of the order in which spatially separated parts are switched has not been studied. Using full-wave EM/circuit co-simulation in CST, we use a setup that switches the first four cells (A) and the last four cells (B) of an eight-cell varactor metasurface in two orders: A then B (forward, A+B",
+    "authors": [
+      "Md Rakibul Alam Bhuyan",
+      "Minhajul Amin",
+      "Tonmoy Chandra Dey",
+      "Ehatasham Haque",
+      "Jannatul Shahrin Shoshi",
+      "Mahdy Rahman Chowdhury"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Fewer Messages or Coarser Messages? An Equal-Bit Comparison Between Recurrent Modules",
+    "url": "https://arxiv.org/abs/2612.05825v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "When a network is split into modules, the link between them can cost more than the computation inside them. We study how a message between two recurrent modules should be sent under a fixed bit budget. In two-module networks trained on a working-memory task, one module, the sender, passes its output to the other, the receiver, on every frame. We compare three ways of spending one sixteenth of the full-precision payload: every frame at 2 bits; every other frame at 4 bits, at times fixed in advanc",
+    "authors": [
+      "Xuanyu Yang",
+      "Tong Guo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Spin-orbit coupling from Gaussian pseudopotentials for bulk crystals, topological surfaces and moiré superlattices",
+    "url": "https://arxiv.org/abs/2612.05795v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Predicting the electronic structure of molecules and materials containing heavy elements requires an accurate treatment of relativistic effects, most notably spin-orbit coupling (SOC). Its ability to lift degeneracies of electronic levels has long been known from the fine structure of atomic spectra; in solids, SOC can split bands by several electronvolts and strongly modify band gaps. Although SOC is routinely included in electronic-structure calculations, efficient formulations are needed for ",
+    "authors": [
+      "Bibek Samal",
+      "Jan Wilhelm"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SY",
+    "title": "An Open-Source CMOS ASIC for I/Q Based Electrode-Skin Impedance Mismatch Extraction",
+    "url": "https://arxiv.org/abs/2612.05793v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Motion-induced variations in electrode-skin impedance (ESI) introduce artifacts that overlap spectrally with physiological signals in wearable biosignal recordings. Adaptive filtering can suppress these artifacts using a suitable reference signal. This work presents a fully differential analog integrated circuit (IC) for continuous ESI mismatch extraction using a driven-right-leg (DRL) injected stimulus. The proposed signal path comprises a fully differential active-RC bandpass filter followed b",
+    "authors": [
+      "Imasha Nethmal",
+      "Lohan Atapattu",
+      "Erandee Jayathilaka",
+      "Sajitha Madugalle",
+      "Avishka Herath",
+      "Kithmin Wickremasinghe",
+      "Simon L. Kappel",
+      "Nilan Udayanga",
+      "Chamira U. S. Edussooriya"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Detection-Aware Beam Scheduling for Multi-Target Tracking in Phased-Array Radar Using Whittle-Index-Initialized Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.05786v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "A single-beam phased-array radar that tracks multiple targets must select one track to update at each dwell. A dwell may fail when the target lies in a low-gain direction, is at long range, or is poorly localized by its track, and repeated failures cause the track to be lost. We formulate dwell scheduling as a restless multi-armed bandit and derive a detection-aware Whittle index, in which the success probability of each dwell is computed from the element pattern, the radar equation, the monopul",
+    "authors": [
+      "Riajul Karim Chowdhury",
+      "Ahnaf Rashid Olee",
+      "Md. Asiful Islam"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints",
+    "url": "https://arxiv.org/abs/2612.05769v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Agentic artificial intelligence (AI) is reshaping intelligent services from single-step inference into multi-step workflows, where a high-level user intent is decomposed into a series of interdependent service requests. Since these requests differ in latency, computation, and tool-access requirements, edge--cloud cooperation is needed to combine low-latency edge execution for user interaction with cloud-side execution for stronger models and richer tools. However, as each request relies on the o",
+    "authors": [
+      "Xinbo Yu",
+      "Shuhang Zhang",
+      "Hongliang Zhang",
+      "Lingyang Song"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LO",
+    "title": "Arrayset Revisited",
+    "url": "https://arxiv.org/abs/2612.05746v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language.  We also see potential for Rust as  a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR).  In this paper, we revisit an array-backed set (technically, a",
+    "authors": [
+      "David Hardin"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+    "url": "https://arxiv.org/abs/2612.05716v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together. While such batching naturally enables joint processing of prefill and decode tokens in the model's token-wise layers, attention requires dedicated techniques to exploit prefill-decode parallelism. POD-Attention enables concurrent prefill-decode attention execution within the same GPU streaming multiprocessor (SM), b",
+    "authors": [
+      "Jianxing Xu",
+      "Yuanbo Wen",
+      "Yihan Wang",
+      "Jun Bi",
+      "Jianuo Xin",
+      "Xiyue Yu",
+      "Zidong Du",
+      "Qi Guo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+    "url": "https://arxiv.org/abs/2612.05714v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. St",
+    "authors": [
+      "Hanzhang Ma",
+      "Qianjun Zheng",
+      "Bohua Zou",
+      "Debayan Roy",
+      "Sudeep Kanav",
+      "Binqi Sun",
+      "Lin Wang",
+      "Yutao Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "3D Printing of Crystalline Silicon Nanostructures",
+    "url": "https://arxiv.org/abs/2612.05706v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Devices based on three-dimensional light-matter interaction require control of light at the nanoscale in all spatial dimensions, in a material with a high refractive-index contrast. Here, we introduce a method for 3D printing of crystalline silicon with features down to 20 nm. Individual cross-section layers are patterned in silicon-on-insulator by electron-beam lithography and assembled into 3D structures by transfer printing. We use this method to fabricate a 3D c-Si photonic crystal with an a",
+    "authors": [
+      "M. G. Mikulicz",
+      "E. Semenova"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Design and Evaluation of Mamba Inference on a Programmable CGLA",
+    "url": "https://arxiv.org/abs/2612.05664v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "As artificial intelligence (AI) applications have expanded in recent years, the computational cost and power consumption of inference have become concerns. The high memory requirements of Transformer architectures have drawn attention to state-space models such as Mamba, which require little memory during generation. Mamba carries a fixed-size recurrent state from one token to the next. A graphics processing unit (GPU) exploits parallelism in conventional AI models. However, the recurrent depend",
+    "authors": [
+      "Takuto Ando",
+      "Yasuhiko Nakashima"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Three-dimensional integration of complementary metal-oxide-semiconductor circuits by stacking flexible foils",
+    "url": "https://arxiv.org/abs/2612.05661v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Three-dimensional (3D) vertical integration of transistors and electronic devices is a promising route to increase the device count and computational power of microprocessors and memory. Traditional methods for 3D circuit integration rely on monolithic structures, in which different layers are processed sequentially, leading to long processing times and increased complexity, ultimately limiting the number of layers. Inspired by the production process of thin film electrolyte capacitors, we propo",
+    "authors": [
+      "Agata Piacentini",
+      "Dmitry K. Polyushkin",
+      "Fatemeh Khorramshahi",
+      "Burkay Uzlu",
+      "Alexander Löwen",
+      "Prabhat Kumar Dubey",
+      "Holger Kalisch",
+      "Michael Heuken",
+      "Andrei Vescan",
+      "Zhenxing Wang",
+      "Max C. Lemme",
+      "Gianluca Fiori",
+      "Tapio Mäkelä",
+      "Sanna Arpiainen",
+      "Karl-Magnus Persson",
+      "Thomas Mueller",
+      "Daniel Neumaier"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite",
+    "url": "https://arxiv.org/abs/2612.05652v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Toxic lead-based dielectrics dominate high-performance capacitors, creating urgent environmental and supply-chain challenges. We deploy multi-polar order engineering to create an industrially scalable lead-free perovskite achieving simultaneous record efficiency (η ~ 95%) and energy density (12 J cm-3). We also use phase-field simulations to guide micro-to-nano domain design to construct switchable polar nano region that delay polarization saturation. Crucially, sub-angstrom electronic state opt",
+    "authors": [
+      "Yongbo Fan",
+      "Wanbo Qu",
+      "Ke Xu",
+      "Xiyang Wang",
+      "Jie Dai",
+      "Yao Su",
+      "Yuxin Jia",
+      "Lin Lei",
+      "Shuwen Zhu",
+      "Luwei Peng",
+      "Yuxuan Yang",
+      "Saiwei Luan",
+      "Yang Zhang",
+      "Lei Zhang",
+      "Shuhui Yu",
+      "Molly Meng-Jung Li",
+      "Weijia Wang",
+      "Huiqing Fan",
+      "Haijun Wu",
+      "Houbing Huang",
+      "Haitao Huang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Ultrabroadband optical amplifiers and tuneable ultraviolet generation in gas-filled anti-resonant fibres",
+    "url": "https://arxiv.org/abs/2612.05642v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Optical parametric amplifiers provide tunable femtosecond pulses within the spectral range supported by their nonlinear crystal. Here we show that a gas-filled anti-resonant hollow-core fibre, seeded by a coherent chirped supercontinuum, operates as a high-gain parametric amplifier tuned by gas pressure and pump-seed delay across an ultrabroad bandwidth. It reaches spectral gains of 46 dB and conversion efficiencies up to 36%, with output fluctuations close to those of the pump laser and repetit",
+    "authors": [
+      "Abdelrahman Almeghari",
+      "Amir Abdolvand",
+      "Federico Belli"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+    "url": "https://arxiv.org/abs/2612.05572v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances t",
+    "authors": [
+      "Zhe Dong",
+      "Guanyu Cai",
+      "Jiliang Wang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.IT",
+    "title": "On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO",
+    "url": "https://arxiv.org/abs/2612.05518v1",
+    "published_date": "2026-12-03",
+    "source": "arXiv",
+    "summary": "We consider the closed-form characterization of reconfigurable intelligent surface (RIS) configuration maximizing capacity in single-input multiple-output (SIMO), equivalently multiple-input single-output (MISO), scenarios. Specifically, we want to check whether a closed form solution to this problem generally exists. Given the popularity of RIS as a key enabler for improving wireless communication links, we believe this is a fundamental question. Assuming direct channel blockage, we obtain a cl",
+    "authors": [
+      "Juan Vidal Alegría",
+      "Ove Edfors"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "physics.optics",
     "title": "Fabrication-constrained design of beam-riding nanophotonic lightsails",
     "url": "https://arxiv.org/abs/2612.04340v1",
