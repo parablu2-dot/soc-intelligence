@@ -1,88 +1,255 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T01:51:46.770598+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:49:53.481591+00:00",
   "sectors": {
     "mobile_ap": {
       "sector": "Mobile AP",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "item_count": 1,
-      "generated_at": "2026-12-07T01:51:46.770300+00:00",
+      "generated_at": "2026-12-08T06:49:53.481105+00:00",
       "content": {
         "ko": {
-          "executive_summary": "Qualcomm will produce Snapdragon X chips at TSMC's new Arizona manufacturing plant, extending high-performance mobile processor production to U.S. soil.",
+          "executive_summary": "MediaTek is reportedly considering skipping the Dimensity 9700 flagship processor in 2027, signaling a potential shift in its flagship product roadmap.",
           "key_facts": [
-            "Qualcomm Snapdragon X chips",
-            "TSMC Arizona plant"
+            "Dimensity 9700 flagship target year: 2027"
           ],
-          "implications": [
-            {
-              "keyword": "U.S. Manufacturing Expansion",
-              "text": "Diversifies Snapdragon X production away from Taiwan, reducing geopolitical supply chain risk for flagship mobile processors."
-            },
-            {
-              "keyword": "TSMC Arizona Utilization",
-              "text": "Secures demand anchor for TSMC's new U.S. fab, validating the investment and ensuring capacity commitments from major customers."
-            }
-          ],
-          "counterpoint": "Arizona fab capacity and yield maturity remain unproven at scale compared to established Taiwan nodes."
+          "implications": [],
+          "counterpoint": ""
         },
         "en": {
-          "executive_summary": "Qualcomm will produce Snapdragon X chips at TSMC's new Arizona manufacturing plant, extending high-performance mobile processor production to U.S. soil.",
+          "executive_summary": "MediaTek is reportedly considering skipping the Dimensity 9700 flagship processor in 2027, signaling a potential shift in its flagship product roadmap.",
           "key_facts": [
-            "Qualcomm Snapdragon X chips",
-            "TSMC Arizona plant"
+            "Dimensity 9700 flagship target year: 2027"
           ],
-          "implications": [
-            {
-              "keyword": "U.S. Manufacturing Expansion",
-              "text": "Diversifies Snapdragon X production away from Taiwan, reducing geopolitical supply chain risk for flagship mobile processors."
-            },
-            {
-              "keyword": "TSMC Arizona Utilization",
-              "text": "Secures demand anchor for TSMC's new U.S. fab, validating the investment and ensuring capacity commitments from major customers."
-            }
-          ],
-          "counterpoint": "Arizona fab capacity and yield maturity remain unproven at scale compared to established Taiwan nodes."
+          "implications": [],
+          "counterpoint": ""
         }
       }
     },
     "hpc_datacenter": {
       "sector": "HPC·Datacenter",
-      "date": "2026-12-07",
-      "item_count": 3,
-      "generated_at": "2026-12-07T01:51:46.770300+00:00",
+      "date": "2026-12-08",
+      "item_count": 4,
+      "generated_at": "2026-12-08T06:49:53.481105+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Apple's self-driving processor modules will be packaged by Korean companies paralleling Tesla's FSD chip packaging approach. The data center accelerator market is projected to reach $270.77 billion, while chip manufacturers increasingly seek alternatives to Nvidia dominance. Palomino has opened an AI chip design center in Santa Clara.",
+          "key_facts": [
+            "Apple Car self-driving processor: Korean packaging (similar to Tesla FSD)",
+            "Data Center Accelerator Market projection: USD 270.77 billion",
+            "Palomino: Santa Clara AI Chip Design Center opened"
+          ],
+          "implications": [
+            {
+              "keyword": "Korean Packaging Expansion",
+              "text": "Advanced packaging of high-complexity self-driving processors consolidates Korean suppliers' role in AI/automotive chip ecosystem"
+            },
+            {
+              "keyword": "Market Diversification",
+              "text": "Chip manufacturers exploring Nvidia alternatives indicates commoditization risk and customer drive toward custom/multi-vendor solutions"
+            },
+            {
+              "keyword": "Design Center Growth",
+              "text": "Palomino's Santa Clara entry signals acceleration in specialized AI chip design outside traditional fabless centers"
+            }
+          ],
+          "counterpoint": "Nvidia remains dominant HPC accelerator vendor despite competitive pressures."
+        },
+        "en": {
+          "executive_summary": "Apple's self-driving processor modules will be packaged by Korean companies paralleling Tesla's FSD chip packaging approach. The data center accelerator market is projected to reach $270.77 billion, while chip manufacturers increasingly seek alternatives to Nvidia dominance. Palomino has opened an AI chip design center in Santa Clara.",
+          "key_facts": [
+            "Apple Car self-driving processor: Korean packaging (similar to Tesla FSD)",
+            "Data Center Accelerator Market projection: USD 270.77 billion",
+            "Palomino: Santa Clara AI Chip Design Center opened"
+          ],
+          "implications": [
+            {
+              "keyword": "Korean Packaging Expansion",
+              "text": "Advanced packaging of high-complexity self-driving processors consolidates Korean suppliers' role in AI/automotive chip ecosystem"
+            },
+            {
+              "keyword": "Market Diversification",
+              "text": "Chip manufacturers exploring Nvidia alternatives indicates commoditization risk and customer drive toward custom/multi-vendor solutions"
+            },
+            {
+              "keyword": "Design Center Growth",
+              "text": "Palomino's Santa Clara entry signals acceleration in specialized AI chip design outside traditional fabless centers"
+            }
+          ],
+          "counterpoint": "Nvidia remains dominant HPC accelerator vendor despite competitive pressures."
+        }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-07",
-      "item_count": 2,
-      "generated_at": "2026-12-07T01:51:46.770300+00:00",
+      "date": "2026-12-08",
+      "item_count": 15,
+      "generated_at": "2026-12-08T06:49:53.481105+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Amazon targets $100 billion in custom-chip revenue by 2028 and projects Trainium chip sales of $27.2 billion by 2030. TSMC halts certain China-bound ASIC shipments and suspends advanced-node automotive projects for Chinese clients due to U.S. export curbs, risking 1Q27 wafer starts. Samsung and SK hynix gain traction as alternatives to Nvidia in HBM supply for hyperscalers, while Google's 9th-gen TPU packaging approach remains unconfirmed.",
+          "key_facts": [
+            "Amazon custom-chip revenue target by 2028: $100 billion",
+            "Amazon Trainium projected sales by 2030: $27.2 billion",
+            "TSMC halts certain China-bound ASIC shipments; 1Q27 wafer starts at risk",
+            "TSMC/Samsung suspend Chinese automotive chip projects (advanced-node)",
+            "Samsung/SK hynix expanding HBM supply beyond Nvidia"
+          ],
+          "implications": [
+            {
+              "keyword": "Amazon Custom-Chip Dominance",
+              "text": "Amazon's $100B revenue target by 2028 signals hyperscaler transition from outsourced to in-house silicon, challenging fabless design houses"
+            },
+            {
+              "keyword": "U.S. Export Controls Impact",
+              "text": "TSMC/Samsung automotive project suspensions and wafer allocation risks demonstrate tightened enforcement of foundry export curbs to China"
+            },
+            {
+              "keyword": "Memory Diversification",
+              "text": "Samsung and SK hynix gain HBM market share as hyperscalers reduce Nvidia-centric supply chains, fragmenting AI accelerator ecosystem"
+            },
+            {
+              "keyword": "Chip Design Velocity",
+              "text": "Rapid custom ASIC turnaround (Jalapeño in 9 months, Claude CPU swap in 3 days) suggests hyperscaler in-house design maturity may displace traditional chip designers"
+            }
+          ],
+          "counterpoint": "TSMC and Samsung retain foundry capacity advantage; custom-chip revenue targets depend on sustained hyperscaler capex and design maturity."
+        },
+        "en": {
+          "executive_summary": "Amazon targets $100 billion in custom-chip revenue by 2028 and projects Trainium chip sales of $27.2 billion by 2030. TSMC halts certain China-bound ASIC shipments and suspends advanced-node automotive projects for Chinese clients due to U.S. export curbs, risking 1Q27 wafer starts. Samsung and SK hynix gain traction as alternatives to Nvidia in HBM supply for hyperscalers, while Google's 9th-gen TPU packaging approach remains unconfirmed.",
+          "key_facts": [
+            "Amazon custom-chip revenue target by 2028: $100 billion",
+            "Amazon Trainium projected sales by 2030: $27.2 billion",
+            "TSMC halts certain China-bound ASIC shipments; 1Q27 wafer starts at risk",
+            "TSMC/Samsung suspend Chinese automotive chip projects (advanced-node)",
+            "Samsung/SK hynix expanding HBM supply beyond Nvidia"
+          ],
+          "implications": [
+            {
+              "keyword": "Amazon Custom-Chip Dominance",
+              "text": "Amazon's $100B revenue target by 2028 signals hyperscaler transition from outsourced to in-house silicon, challenging fabless design houses"
+            },
+            {
+              "keyword": "U.S. Export Controls Impact",
+              "text": "TSMC/Samsung automotive project suspensions and wafer allocation risks demonstrate tightened enforcement of foundry export curbs to China"
+            },
+            {
+              "keyword": "Memory Diversification",
+              "text": "Samsung and SK hynix gain HBM market share as hyperscalers reduce Nvidia-centric supply chains, fragmenting AI accelerator ecosystem"
+            },
+            {
+              "keyword": "Chip Design Velocity",
+              "text": "Rapid custom ASIC turnaround (Jalapeño in 9 months, Claude CPU swap in 3 days) suggests hyperscaler in-house design maturity may displace traditional chip designers"
+            }
+          ],
+          "counterpoint": "TSMC and Samsung retain foundry capacity advantage; custom-chip revenue targets depend on sustained hyperscaler capex and design maturity."
+        }
       }
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "item_count": 16,
-      "generated_at": "2026-12-07T01:51:46.770300+00:00",
+      "generated_at": "2026-12-08T06:49:53.481105+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "TSMC broke ground on its fifth Arizona fab as part of a $265 billion U.S. investment, with Apple committing to 100 million chips from the TSMC Arizona facility. U.S. export curbs have forced TSMC and Samsung to suspend Chinese automotive advanced-node projects. Supply constraints are evident as TSMC's C.C. Wei attributes wafer shortages to chip tool makers, while China explores export controls on 3D NAND bonding technology affecting Samsung and SK hynix YMTC patent arrangements.",
+          "key_facts": [
+            "TSMC fifth Arizona fab groundbreaking",
+            "TSMC U.S. investment: $265 billion",
+            "Apple TSMC Arizona commitment: 100 million chips",
+            "TSMC/Samsung suspend Chinese automotive projects (U.S. export curbs)",
+            "Nikon 2027 maskless lithography tool launch (advanced packaging)",
+            "China weighs 3D NAND bonding tech export curbs"
+          ],
+          "implications": [
+            {
+              "keyword": "U.S. Manufacturing Expansion",
+              "text": "TSMC's $265B Arizona investment and Apple's 100M-chip commitment anchor domestic supply chain resilience against China trade restrictions"
+            },
+            {
+              "keyword": "Chinese Market Bifurcation",
+              "text": "TSMC/Samsung automotive project suspensions and China's potential 3D NAND export curbs signal escalating foundry decoupling and regional supply fragmentation"
+            },
+            {
+              "keyword": "Equipment Bottleneck",
+              "text": "TSMC CEO attribution of wafer shortages to tool makers indicates equipment supply, not fab capacity, as primary constraint on advanced node scaling"
+            },
+            {
+              "keyword": "Advanced Packaging Acceleration",
+              "text": "Nikon's 2027 maskless lithography and Deca partnership signal chiplet-focused packaging tools becoming critical differentiator in sub-5nm ecosystem"
+            }
+          ],
+          "counterpoint": "TSMC's Arizona ramp-up and tool constraints may delay competitive cost parity with Taiwan production through 2028+."
+        },
+        "en": {
+          "executive_summary": "TSMC broke ground on its fifth Arizona fab as part of a $265 billion U.S. investment, with Apple committing to 100 million chips from the TSMC Arizona facility. U.S. export curbs have forced TSMC and Samsung to suspend Chinese automotive advanced-node projects. Supply constraints are evident as TSMC's C.C. Wei attributes wafer shortages to chip tool makers, while China explores export controls on 3D NAND bonding technology affecting Samsung and SK hynix YMTC patent arrangements.",
+          "key_facts": [
+            "TSMC fifth Arizona fab groundbreaking",
+            "TSMC U.S. investment: $265 billion",
+            "Apple TSMC Arizona commitment: 100 million chips",
+            "TSMC/Samsung suspend Chinese automotive projects (U.S. export curbs)",
+            "Nikon 2027 maskless lithography tool launch (advanced packaging)",
+            "China weighs 3D NAND bonding tech export curbs"
+          ],
+          "implications": [
+            {
+              "keyword": "U.S. Manufacturing Expansion",
+              "text": "TSMC's $265B Arizona investment and Apple's 100M-chip commitment anchor domestic supply chain resilience against China trade restrictions"
+            },
+            {
+              "keyword": "Chinese Market Bifurcation",
+              "text": "TSMC/Samsung automotive project suspensions and China's potential 3D NAND export curbs signal escalating foundry decoupling and regional supply fragmentation"
+            },
+            {
+              "keyword": "Equipment Bottleneck",
+              "text": "TSMC CEO attribution of wafer shortages to tool makers indicates equipment supply, not fab capacity, as primary constraint on advanced node scaling"
+            },
+            {
+              "keyword": "Advanced Packaging Acceleration",
+              "text": "Nikon's 2027 maskless lithography and Deca partnership signal chiplet-focused packaging tools becoming critical differentiator in sub-5nm ecosystem"
+            }
+          ],
+          "counterpoint": "TSMC's Arizona ramp-up and tool constraints may delay competitive cost parity with Taiwan production through 2028+."
+        }
       }
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-07",
-      "item_count": 6,
-      "generated_at": "2026-12-07T01:51:46.770300+00:00",
+      "date": "2026-12-08",
+      "item_count": 19,
+      "generated_at": "2026-12-08T06:49:53.481105+00:00",
       "content": {
-        "ko": {},
+        "ko": {
+          "executive_summary": "Advanced packaging is driving rapid material and equipment innovation, with Nikon planning maskless lithography tools by 2027 and Deca Technologies partnering to advance adaptive chiplet patterning. Japanese and South Korean PCB/packaging industries are entering a growth cycle fueled by AI chip and advanced substrate demand. Micross launched U.S.-based 300mm wafer bumping capability, while Qnity acquired Meridian's electronics business to expand advanced packaging and thermal management.",
+          "key_facts": [
+            "Nikon maskless lithography tools: 2027 launch target",
+            "Deca Technologies and Nikon: MoU for adaptive patterning (chiplet packaging)",
+            "Micross: U.S. 300mm wafer bumping capability launched",
+            "Qnity acquires Meridian electronics business (advanced packaging, thermal management)",
+            "Alliance Material 9M results show shift toward semiconductor materials and advanced packaging",
+            "Japan/South Korea PCB industries entering AI and advanced packaging growth cycle"
+          ],
+          "implications": [
+            {
+              "keyword": "Chiplet Ecosystem Maturation",
+              "text": "Nikon maskless lithography and Deca adaptive patterning partnerships accelerate chiplet-to-module integration, enabling cost scaling for HBM-chiplet combinations"
+            },
+            {
+              "keyword": "Materials-Packaging Convergence",
+              "text": "Merck, Alliance Material, and equipment maker focus on materials innovation reflects critical material performance bottleneck in advanced packaging (thermal, dielectric, interconnect)"
+            },
+            {
+              "keyword": "Geographic Diversification",
+              "text": "Micross U.S. 300mm bumping and Qnity/Meridian consolidation signify nearshoring of advanced packaging away from Taiwan/China concentration"
+            },
+            {
+              "keyword": "Thermal Management Criticality",
+              "text": "Qnity's acquisition of Meridian thermal capabilities and industry focus on SRAM-based decoding support indicate power/thermal management as key differentiation in AI module design"
+            }
+          ],
+          "counterpoint": "High capex for advanced packaging tools and materials limits rapid adoption by smaller players; legacy packaging still dominates volume production."
+        },
         "en": {}
       }
     }

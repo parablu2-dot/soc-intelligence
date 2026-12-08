@@ -2,6 +2,264 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators",
+    "url": "https://arxiv.org/abs/2612.10893v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Deep learning based wireless channel estimators achieve strong performance but remain too large for deployment on resource constrained vehicular on-board units. Existing compression approaches for wireless estimators address structural pruning or weight quantisation in isolation, and the post-training quantisation (PTQ) methods used in this literature offer no theoretical guarantee on the resulting distortion. We present a joint compression pipeline combining interpretability-guided structured p",
+    "authors": [
+      "Simbarashe A. Ngorima",
+      "Albert S. J. Helberg",
+      "Marelie H. Davel"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "VORTEX: VLSI Architectures for Efficient FPGA Realization of Optimized DPD Recurrent Units",
+    "url": "https://arxiv.org/abs/2612.10835v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Power amplifiers (PAs) must run near saturationto be power-efficient, but this causes nonlinear distortion that degrades signal quality and leaks energy into adjacent chan?nels. Digital predistortion (DPD) compensates for it, yet neural network-based DPD on resource-constrained hardware must balance linearization performance against computational cost. To meet this requirement, this paper presents the VORTEX framework, which maps two optimized recurrent units for DPD, the modulated recurrent uni",
+    "authors": [
+      "Xiaodong Liu",
+      "Anees Rehman",
+      "Mohd Tasleem Khan",
+      "Yuan Ding",
+      "George Goussetis",
+      "Haijun Fan",
+      "Souheil Ben Smida",
+      "João F. C. Mota"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Simultaneous multipath estimation and physical cluster identification for distributed MIMO channel characterization",
+    "url": "https://arxiv.org/abs/2612.10784v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Distributed multiple-input multiple-output (D-MIMO) is envisioned as a key paradigm for next-generation wireless systems. For D-MIMO channel characterization, existing multipath component (MPC) estimation and clustering methods have yet to jointly address physical-domain clustering, common cluster identification, and the mutual enhancement of MPC estimation and clustering. This hinders the characterization of multi-link MPCs and clusters in a physically interpretable and spatially consistent man",
+    "authors": [
+      "Yingjie Xu",
+      "Xuesong Cai",
+      "Sara Willhammar",
+      "Fredrik Tufvesson"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction",
+    "url": "https://arxiv.org/abs/2612.10687v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "According to the Hohenberg-Kohn theorem, the ground-state electron density determines all ground-state properties of materials. Computing this density with Kohn-Sham density functional theory (DFT) scales cubically with system size. Existing machine-learning models trained from scratch on Materials Project PBE densities now reach normalized mean absolute errors (NMAEs) below 0.7%, yet whether such small differences in density error translate into faster or more accurate property calculations has",
+    "authors": [
+      "Yerim Chae",
+      "Sung Eun Jerng",
+      "Jung-Hoon Lee",
+      "Yang Jeong Park"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Model-Based Iterative Decoding of Incremental Delta-Sigma Converters Using a Modulator Replica",
+    "url": "https://arxiv.org/abs/2612.10448v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "An incremental delta-sigma converter is usually decoded by a cascade of integrators, a linear filter that leaves part of the bitstream information unused. This letter keeps the decimator and reuses it: after the conversion, the same decimator filters the output of a digital replica of the modulator driven by the current estimate, and the difference to the observed output corrects the estimate. With a prefilter, the decimator output equals the input times $M^N$ plus a filtered quantization error ",
+    "authors": [
+      "Ealwan Lee"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "All Roads Lead to Radix: Boosting Address Translation Locality with Accordion Page Tables",
+    "url": "https://arxiv.org/abs/2612.10432v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "The rapid growth of datacenter memory capacity and the rise of memory-intensive workloads have amplified the cost of virtual memory translation. The need for fast address translation has pushed the research community to redesign the virtual memory subsystem across OS and hardware. Yet, the disruptive nature of these proposals has hindered their adoption in real processors. Additionally, a common idea in many optimizations is to exploit physical contiguity, through huge pages for data or through ",
+    "authors": [
+      "Nevena Stojkovic",
+      "Kaiyang Zhao",
+      "Eliot Solomon",
+      "Patrick Coppock",
+      "Dimitrios Skarlatos"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SHARE: A Stage-Aware Hybrid CAM Accelerator with Redundancy Exploitation for Hyperdimensional Computing",
+    "url": "https://arxiv.org/abs/2612.10378v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Existing hyperdimensional computing (HDC) accelerators do not fully exploit the redundancy inherent in HDC operations. To address this limitation, we present SHARE, a stage-aware hybrid content-addressable memory (CAM) accelerator for HDC. SHARE combines six-transistor (6T) CAM for flexible processing with indium-zinc-oxide (IZO) thin-film-transistor (TFT)-based four-transistor zero-capacitor (4T0C) CAM for compact, high-density storage. We propose two strategies that exploit redundancy in HDC e",
+    "authors": [
+      "Tingting Gao",
+      "Yuhan He",
+      "Hao Ding",
+      "Qifei Liu",
+      "Jiye Li",
+      "Rui Qiao",
+      "Siheng Lei",
+      "Xiantong Qiu",
+      "Li-Rong Zheng",
+      "Zhuo Zou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Prism: Agent-Collaborative Hybrid Cost Model Design for AI Accelerators",
+    "url": "https://arxiv.org/abs/2612.10324v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Design space exploration (DSE) for AI accelerators requires cost models that are both accurate and fast to query. White-box methods build analytical formulas from hardware mechanisms and extrapolate reliably across scales, yet often miss complex contention or load imbalance. Black-box methods train machine learning models from simulation samples to capture complex behaviors, yet depend heavily on input feature choice and sample coverage. Hybrid modeling combines both strengths, but existing work",
+    "authors": [
+      "Boyu Li",
+      "Qianyue Cao",
+      "Yulong Zu",
+      "Jiawei Geng",
+      "Zongwei Zhu",
+      "Xi Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+    "url": "https://arxiv.org/abs/2612.10291v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns. Both depend on the token price, which over time must at least cover the cost of producing a token. We model that cost for large language model inference.\n  Our cross-layer analytical model expresses the architecture, system, and hardware layers in one set of step-time, throughput, and cost equations, and derives cost per token from annu",
+    "authors": [
+      "Guang",
+      "Yuan",
+      "Qisheng",
+      "Yang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Quantifying microwave-heating-induced spin-control errors in boron-doped diamond devices",
+    "url": "https://arxiv.org/abs/2612.10135v1",
+    "published_date": "2026-12-07",
+    "source": "arXiv",
+    "summary": "Microwave self-heating in integrated spin-control circuits can shift spin-resonance frequencies and introduce errors in coherent quantum operations. Here, we quantify these errors in a boron-doped diamond (BDD) microwave circuit using a thermal model constrained by experimental data. Published Ramsey data acquired under 25 heating conditions constrain the effective thermal conductance of a one-node model, while new Rabi measurements reveal waiting-time-dependent changes in the driven-spin respon",
+    "authors": [
+      "Masato Koga",
+      "Jinhyeok Chang",
+      "Eikichi Kimura",
+      "Eunsang Lee",
+      "Masahiro Ohkuma",
+      "Ryo Matsumoto",
+      "Yoshihiko Takano",
+      "Junghyun Lee",
+      "Keigo Arai"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "DualSize: GPU-Batched Primal-Dual Gate Sizing and Buffering Across All Eight Public ISPD 2026 Benchmarks",
+    "url": "https://arxiv.org/abs/2612.10129v1",
+    "published_date": "2026-12-06",
+    "source": "arXiv",
+    "summary": "Post-placement buffering, gate sizing, and threshold-voltage (Vth) assignment remain slow CPU loops in physical synthesis. Across the eight public ISPD 2026 ASAP7 benchmarks (14.6K to 1.38M input instances, with soft blockages and 37 to 220 SRAM macros), OpenROAD Resizer and the top three contest binaries run for 1.59 to 4.44 hours total; single million-gate runs take up to 106 minutes. We present DualSize, a GPU-batched primal-dual Lagrangian relaxation solver paired with SDC-aware buffer inser",
+    "authors": [
+      "Kristoffer Selberg"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Towards GNN-Based Reverse Engineering of Large Gate-Level Netlists",
+    "url": "https://arxiv.org/abs/2612.10103v1",
+    "published_date": "2026-12-06",
+    "source": "arXiv",
+    "summary": "Graph neural networks (GNNs) have shown success in gate-level reverse engineering (RE), i.e. finding small adders/multipliers/comparators in gate-level netlists. In this paper, we show for the first time that these baseline methods fail to scale to large processor-scale designs with higher-level class labels. For a CPU gate-level netlist, architectural labels such as fetch, decode, execute, and load-store units depend on long-range structure that is only weakly reflected in local gate neighborho",
+    "authors": [
+      "Guangwei Zhao",
+      "Shakil Ahmed",
+      "Kaveh Shamsi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Nearly All-Angle Optical Absorption in Two-Dimensional Group-III Monochalcogenides",
+    "url": "https://arxiv.org/abs/2612.10075v1",
+    "published_date": "2026-12-06",
+    "source": "arXiv",
+    "summary": "While two-dimensional (2D) materials are a promising platform for state-of-the-art optoelectronics, the anisotropy of their optical polarization obstructs the development of angle-insensitive photonic devices such as broad-angle light-harvesting absorbers. In most 2D semiconductors, such as atomically thin transition-metal dichalcogenides (TMDs), the dominant transition dipoles are strictly confined to the in-plane ($x$--$y$) directions, leading to extremely weak absorption of obliquely incident",
+    "authors": [
+      "Vo Khuong Dien",
+      "Guan-Hao Peng",
+      "Ching-Hung Shih",
+      "Jhen-Dong Lin",
+      "Ping-yuan Lo",
+      "Wei-Hua Li",
+      "Chao-Hsin Chien",
+      "Shun-Jen Cheng"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SiliconEye: A Multi-modal Understanding Benchmark for Hardware Design",
+    "url": "https://arxiv.org/abs/2612.09904v1",
+    "published_date": "2026-12-06",
+    "source": "arXiv",
+    "summary": "Today's multi-modal models are increasingly used for assistance on a variety of hardware digital design tasks, yet they are measured almost exclusively on text-only benchmarks. Modern hardware implementation is difficult to interpret from code alone because its behavior spans modules and clock cycles. Block diagrams, waveforms, and state-transition graphs reveal complementary structural, temporal, and control-flow information. Current multi-modal hardware benchmarks inadequately measure models' ",
+    "authors": [
+      "Sriram Ranga",
+      "Mehmet Anil Korkmaz",
+      "Aneesh Bendale",
+      "Pranav Lakshminarayan",
+      "Anupam Chattopadhyay",
+      "Debjyoti Bhattacharjee"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+    "url": "https://arxiv.org/abs/2612.09817v1",
+    "published_date": "2026-12-06",
+    "source": "arXiv",
+    "summary": "We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reducing compute and data movement costs of LLM inference on multi-accelerator platforms. CMoE introduces coarse-grained structured sparsity into attention and feedforward layers of an LLM, allowing for efficient utilisation of high-speed data movement mechanisms used to move data to/from accelerators' local memories. CMoE partitions each weight matrix of a feedforward layer column-wise across E experts. A router activates",
+    "authors": [
+      "Ga-Chun Lin",
+      "Toshiyuki Ichiba",
+      "Sameer Deshmukh",
+      "Takumi Honda",
+      "Takahide Yoshikawa",
+      "Tarek S. Abdelrahman"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.mtrl-sci",
     "title": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
     "url": "https://arxiv.org/abs/2612.06216v1",
