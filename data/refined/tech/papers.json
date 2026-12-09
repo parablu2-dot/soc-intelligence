@@ -2,6 +2,251 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.AI",
+    "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
+    "url": "https://arxiv.org/abs/2612.13547v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are prone to falling into local optima. This paper proposes NeuralSkeleton, a learning-based RSMA construction method. Specifically, the RSMA skeleton is represented as a connection heatmap, and a generative model is trained to predict the heatmap given pin nets as inputs. Routing anchors are then extracted fr",
+    "authors": [
+      "Zhiping Jin",
+      "Biao Liu",
+      "Qi Xu",
+      "Xingquan Li",
+      "Bo Yuan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "From Unstructured Sparsity to Structured Execution for Sparse-Dense Matrix Multiplication on CPUs",
+    "url": "https://arxiv.org/abs/2612.13422v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "General-purpose Sparse-dense Matrix Multiplication, or SpMM, is a fundamental kernel in scientific computing and deep learning. We propose BRIK, a tuning-free approach for SpMM on CPUs. BRIK uses the Hierarchical Bitmap Indexed Tiles, or HiBIT, format to expose local sparsity structure and transform irregular sparse data into structured SIMD execution. It reorganizes the sparse matrix into two complementary execution views that favor either output reuse or dense-input reuse. Rather than executin",
+    "authors": [
+      "Habib Aouinti",
+      "Nesrine Sfar",
+      "L{é}o Pradels",
+      "Olivier Sentieys"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$",
+    "url": "https://arxiv.org/abs/2612.13319v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducibl",
+    "authors": [
+      "Khadiza Ali",
+      "Craig Polley",
+      "Balasubramanian Thiagarajan",
+      "Gerardina Carbone",
+      "Tao Wang",
+      "Paula Angulo-Portugal",
+      "Frederik Schiller",
+      "Laura Fernández",
+      "Bing Zhao",
+      "Saroj P. Dash"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "EnMem: Experience as Intuitive Encoder Memory",
+    "url": "https://arxiv.org/abs/2612.13219v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active ",
+    "authors": [
+      "Tianyi Li",
+      "Wenxuan Dong",
+      "Nan Wang",
+      "Donger Luo",
+      "Xinyun Zhang",
+      "Hao Geng"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Doping-controlled bulk photovoltaic effect in noncentrosymmetric two-dimensional semiconductors",
+    "url": "https://arxiv.org/abs/2612.13149v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Chemical substitution provides a promising route to engineer nonlinear photocurrents in noncentrosymmetric materials, yet its influence on the distinct microscopic mechanisms governing shift and injection currents remains insufficiently understood. Here, we systematically investigate the bulk photovoltaic responses of two-dimensional Cu$_{2-x}$Ag$_x$Bi$_2$S$_4$ using first-principles calculations. We demonstrate that isovalent Ag substitution substantially modifies both shift and circular inject",
+    "authors": [
+      "Xixiang Zhang",
+      "Fu Li",
+      "Shengqiao Wang",
+      "Harish K. Singh",
+      "Yuhao Fu",
+      "Hongbin Zhang",
+      "Chen Shen",
+      "Lijun Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
+    "url": "https://arxiv.org/abs/2612.13110v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "We present for the first time a direct comparison between the Hall Effect and Split C-V by performing Split C-V directly on Hall bars. Using a commercially available FD-SOI (Fully Depleted Silicon-On-Insulator) platform, we study a common, industrial, high-k/metal gate stack and confirm that the differences typically observed between the two techniques at room temperature are not related to device design but that wafer-level Split C-V performed on Hall bars reproduce the results of standard MOSF",
+    "authors": [
+      "O. Daoudi",
+      "J. Pelloux-Prayer",
+      "A. Comiti",
+      "R. Lethiecq",
+      "E. Nowak",
+      "B. Cardoso Paz",
+      "G. A. Elbaz"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Nanoconfinement and Surface Chemistry Shape the Hydrogen-Bond Network of Water in Nanoporous Titania",
+    "url": "https://arxiv.org/abs/2612.13054v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Water fills or lines the pores of nanoporous semiconductors in almost every application, from photocatalytic purification to solar fuels and energy storage. Its local structure determines its function in nanoporous systems by affecting interfacial photochemistry, molecular and charge mobility, and surface adsorption. Here we characterize the hydrogen-bond network of water confined in mesoporous TiO2 films with 3 and 7 nm pores in operando by transmission FTIR spectroscopy, to understand how wate",
+    "authors": [
+      "Gloria Davidova",
+      "Priscila Vensaus",
+      "Diana DallAglio",
+      "Hatice Altug",
+      "Giulia Tagliabue"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection",
+    "url": "https://arxiv.org/abs/2612.12989v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose arithmetic incurs high latency: carry propagation serializes addition across all bits, and multiplication consists of many additions. Our key observation is that no single number representation performs best across all PUD-offloadable loops, so ",
+    "authors": [
+      "Konstantinos Sgouras",
+      "İsmail Emir Yüksel",
+      "Harsh Songara",
+      "F. Nisa Bostancı",
+      "Konstantina Koliogeorgi",
+      "Nika Mansouri Ghiasi",
+      "Ataberk Olgun",
+      "Konstantinos Kanellopoulos",
+      "Onur Mutlu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Architecture-aware Kimi Delta Attention Inference on AMX CPUs",
+    "url": "https://arxiv.org/abs/2612.12960v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Contemporary CPUs equipped with Intel Advanced Matrix Extensions (AMX) bring substantial matrix compute to LLM inference, while Kimi Delta Attention (KDA), a delta-rule linear-attention mechanism, is rapidly gaining adoption in production models. Yet existing KDA inference kernels target GPUs exclusively, and directly porting GPU kernel designs onto AMX CPUs suffers severe latency overhead across both prefill and decode. Through analytical modeling and profiling, we identify three GPU-to-CPU arc",
+    "authors": [
+      "Yukun Zhou",
+      "Yiming Qiao",
+      "Guangxin He"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Chemical short-range order acting on dissociated dislocations: strengthening, glide-plane softening and partial spacing",
+    "url": "https://arxiv.org/abs/2612.12918v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Chemical short-range order in concentrated face-centered-cubic alloys raises the energy of the stacking fault between the two Shockley partials of a dislocation, and the first dislocation that shears an ordered plane creates a diffuse antiphase boundary, which also costs energy. The stacking-fault energy acts on both partials, the DAPB energy only on the trailing one. We carry SRO energies of CrCoNi, from first-principles calculations and from pair-interaction Monte Carlo, into a mesoscale depin",
+    "authors": [
+      "Tero J. Mäkinen",
+      "Mikko J. Alava"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "When short-range order decouples partial dislocations",
+    "url": "https://arxiv.org/abs/2612.12892v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Chemical short-range order (SRO) strengthens concentrated alloys, with Fisher's classical estimate, $γ_\\mathrm{chem}/b$, treating a dislocation as a single line that shears the order at an energy cost $γ_\\mathrm{chem}$ per unit area. In a dissociated dislocation, however, this cost is partitioned between the leading ($γ$) and trailing ($γ_\\mathrm{chem}-γ$) partials, where $γ$ is the stacking-fault energy. Using machine-learned molecular dynamics with up to 27 million atoms, we show that a simple",
+    "authors": [
+      "Yong-Chao Wu",
+      "Tero Mäkinen",
+      "Amin Esfandiarpour",
+      "Mikko Alava"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.IT",
+    "title": "Decoupled Access for Integrated Terrestrial--Non-Terrestrial Networks",
+    "url": "https://arxiv.org/abs/2612.12856v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Integrated terrestrial and non-terrestrial networks (TN-NTN) conventionally handover the uplink (UL) and downlink (DL) jointly, while existing decoupled access schemes often prescribe a fixed order, such as UL via TN and DL via NTN. However, there remains a gap in characterizing the transition region when a user moves from TN connectivity to NTN or vice versa. In this context, fixing a transition order, such as TN-UL and TN-DL, followed by TN-UL and NTN-DL, and finally NTN-UL and NTN-DL, is a co",
+    "authors": [
+      "Sourav Mukherjee",
+      "Bho Matthiesen",
+      "Dirk Wübben",
+      "Armin Dekorsy",
+      "Petar Popovski"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Robust Wideband Anti-Jamming With Movable Antennas",
+    "url": "https://arxiv.org/abs/2612.12779v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "In wideband multipath channels, frequency-dependent interference and jamming-path direction-of-arrival (DOA) errors complicate antenna position optimization for movable-antenna (MA) receivers. A geometry optimized at one frequency may provide insufficient interference suppression elsewhere in the band. We propose a robust MA-aided receiver design that jointly optimizes a common antenna geometry and frequency-specific receive combiners. The objective is to maximize the minimum output signal-to-in",
+    "authors": [
+      "Jiaqi Xiong",
+      "Jiangbo Si",
+      "Jiale Bai",
+      "Zan Li",
+      "Naofal Al-Dhahir"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "AUTOPERF: Automated Construction of Attributable Cycle-Level CPU Performance Models from RTL",
+    "url": "https://arxiv.org/abs/2612.12769v1",
+    "published_date": "2026-12-08",
+    "source": "arXiv",
+    "summary": "Cycle-level performance models must remain aligned with RTL to guide iterative processor design. Recent LLM-based approaches automate this alignment through simulator edits selected by aggregate cycle error, where no step anchors an edit to RTL before execution, and a low error afterwards does not identify the mechanisms behind residual discrepancies. We present AutoPerf, in which the agent writes instead into an RTL-linked Arch Event Graph (AEG), a closed executable representation shared by con",
+    "authors": [
+      "Ya Wang",
+      "Zeyu Han",
+      "Jiang Xu",
+      "Wei Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cs.LG",
     "title": "Joint Interpretability-Guided Pruning and Near-Optimal Weight Quantisation for Deep Vehicular Channel Estimators",
     "url": "https://arxiv.org/abs/2612.10893v1",

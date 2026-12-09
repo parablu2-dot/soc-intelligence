@@ -12,7 +12,7 @@
 	<atom:link href="https://blogs.nvidia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://blogs.nvidia.com/</link>
 	<description></description>
-	<lastBuildDate>Tue, 08 Dec 2026 00:31:29 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 22:16:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,60 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 	<item>
+		<title>Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</title>
+		<link>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</link>
+		
+		<dc:creator><![CDATA[NVIDIA Writers]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 16:12:03 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Agentic AI]]></category>
+		<category><![CDATA[DGX Spark]]></category>
+		<category><![CDATA[Dynamo]]></category>
+		<category><![CDATA[Nemotron]]></category>
+		<category><![CDATA[NVIDIA RTX]]></category>
+		<category><![CDATA[OpenShell]]></category>
+		<category><![CDATA[RTX Spark]]></category>
+		<guid isPermaLink="false">https://blogs.nvidia.com/?p=100538</guid>
+
+					<description><![CDATA[Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]]]></description>
+										<content:encoded><![CDATA[<div id="bsf_rt_marker"></div><p><span style="font-weight: 400;">Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. </span></p>
+<p><span style="font-weight: 400;">Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following global internal availability, NVIDIA hosted a hybrid kickoff event that brought employees together to share workflows, best practices and live demos, driving thousands of sign-ups within four days. </span></p>
+<p><span style="font-weight: 400;">Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spark PCs and RTX GPUs, with NVIDIA Nemotron powering multi-model orchestration and the on-device agent.</span><span style="font-weight: 400;"> </span></p>
+<p><span style="font-weight: 400;">For enterprises, each layer handles a distinct part of the job: generating answers, choosing where work runs and controlling what an agent can access. </span></p>
+<h2><b>Running Agents in the Cloud and on Device</b></h2>
+<p><span style="font-weight: 400;">Orchestrating and running models at scale requires high-throughput, low-latency infrastructure across both the data center and the desktop. Perplexity uses NVIDIA technology for each:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><b>Accelerated Cloud Inference:</b><span style="font-weight: 400;"> Perplexity’s core search engine, live web index and Perplexity API Platform run on NVIDIA GPUs in the cloud and are optimized with NVIDIA Dynamo, NVIDIA FlashInfer and custom NVIDIA CuTeDSL kernels. These software and silicon optimizations deliver the token throughput and cost efficiency needed to route complex enterprise queries across multiple models simultaneously.</span></li>
+<li style="font-weight: 400;" aria-level="1"><b>Local-First Agents on NVIDIA:</b><span style="font-weight: 400;"> For teams running sensitive workloads on premises, Perplexity Portable Computer runs directly on DGX Spark and RTX Spark. Running Portable Computer locally enables zero-marginal-cost inference and keeps data fully private, while letting users enable hybrid escalation from local to cloud models when broader research is required.</span></li>
+</ul>
+<h2><b>Open Models and Controls for Agent Access</b></h2>
+<p><span style="font-weight: 400;">NVIDIA Nemotron powers key capabilities across Perplexity’s stack:</span></p>
+<ul>
+<li><b>Multi-Model Orchestration:</b><span style="font-weight: 400;"> Nemotron open models including Nemotron 3.5 Super VL and Nemotron 3 Ultra are integrated into Perplexity Search — delivering advanced reasoning, efficient inference, and dynamic routing to the right model for each task.</span></li>
+<li><b>Powering Local Agents:</b><span style="font-weight: 400;"> On NVIDIA DGX Spark, Portable Computer supports Nemotron 3.5 Bolt for local agent orchestration alongside the NVIDIA Nemotron 3.5 ASR model, allowing users to dictate prompts over private codebases and documents without data ever leaving the device.</span></li>
+</ul>
+<p><span style="font-weight: 400;">Perplexity is a member of the Nemotron Coalition and a contributor to the upcoming </span><a target="_blank" href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"><span style="font-weight: 400;">NVIDIA Nemotron 4 model family</span></a><span style="font-weight: 400;">, announced at NVIDIA GTC Washington, D.C. </span></p>
+<p><span style="font-weight: 400;">Also announced at the event, Perplexity is harnessing </span><a href="https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"><span style="font-weight: 400;">OpenShell</span></a><span style="font-weight: 400;"> secure runtime to enforce isolated sandbox execution and policy governance for Perplexity Portable Computer on Windows. OpenShell establishes strict boundaries around file-system and network access, ensuring agent interactions with enterprise systems remain secure, auditable and compliant.</span></p>
+<h2><b>NVIDIA Teams Put Perplexity Computer to Work </b></h2>
+<p><span style="font-weight: 400;">Following an internal pilot, which ran more than two million sessions averaging 15 agent actions each, teams across worldwide field operations, GeForce business planning, autonomous vehicle engineering and IT are using Perplexity Computer to turn multi-step research and reporting into automated workflows: </span></p>
+<ul>
+<li><b>Field and Executive Strategy:</b><span style="font-weight: 400;"> Teams connect internal context with external research to compress weekly strategic reporting from over an hour to minutes, while raising the accuracy of matching retail product listings from 95% to 99%.</span></li>
+<li><b>Compliance and Operations Automation:</b><span style="font-weight: 400;"> Teams are using Perplexity Computer to automate cookie compliance checks, draft annual reviews, complete expense reports offline and create all-hands videos and presentations from existing materials. </span></li>
+</ul>
+<p><iframe title="How NVIDIA uses Perplexity Enterprise to maintain its competitive edge | Customer story" width="1200" height="675" src="https://www.youtube.com/embed/GRusZv1M32M?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+<p><span style="font-weight: 400;">Together, NVIDIA and Perplexity are advancing the Perplexity Computer — from Nemotron open models and the OpenShell secure runtime to running agents at scale on the NVIDIA accelerated computing platform.</span></p>
+<p><i><span style="font-weight: 400;">Read Perplexity’s customer story on how NVIDIA teams use Perplexity Enterprise, and explore</span></i> <a target="_blank" href="https://build.nvidia.com/openshell"><i><span style="font-weight: 400;">OpenShell</span></i></a><i><span style="font-weight: 400;"> and</span></i><a target="_blank" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"> <i><span style="font-weight: 400;">NVIDIA Nemotron</span></i></a><i><span style="font-weight: 400;"> to build secure enterprise agents.</span></i></p>
+]]></content:encoded>
+					
+		
+		
+				<media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png" type="image/png" width="1920" height="1080">
+			<media:thumbnail url="https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3-842x450.png" width="842" height="450" />
+			<media:title type="html"><![CDATA[Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA]]></media:title>
+			<media:description type="html"></media:description>
+		</media:content>
+	</item>
+		<item>
 		<title>American Manufacturing Needs You, NVIDIA’s Suppliers Say</title>
 		<link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link>
 		
@@ -170,7 +224,7 @@
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Context scale offers a new storage tier for inference data, built on </span><a target="_blank" href="https://www.nvidia.com/en-us/networking/products/data-processing-unit/"><span style="font-weight: 400;">NVIDIA BlueField DPUs</span></a><span style="font-weight: 400;">.</span></li>
 <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage.</span></li>
 </ul>
-<p><img decoding="async" class="size-medium wp-image-100488" src="https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-960x540.jpg" alt="" width="960" height="540" srcset="https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-960x540.jpg 960w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1680x945.jpg 1680w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1280x720.jpg 1280w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1536x864.jpg 1536w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1290x725.jpg 1290w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-630x354.jpg 630w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-300x169.jpg 300w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-400x225.jpg 400w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1.jpg 1920w" sizes="(max-width: 960px) 100vw, 960px" /></p>
+<p><img loading="lazy" decoding="async" class="size-medium wp-image-100488" src="https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-960x540.jpg" alt="" width="960" height="540" srcset="https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-960x540.jpg 960w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1680x945.jpg 1680w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1280x720.jpg 1280w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1536x864.jpg 1536w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-1290x725.jpg 1290w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-630x354.jpg 630w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-300x169.jpg 300w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1-400x225.jpg 400w, https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_2_1.jpg 1920w" sizes="auto, (max-width: 960px) 100vw, 960px" /></p>
 <p><span style="font-weight: 400;">NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said.</span></p>
 <p><span style="font-weight: 400;">In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the </span><span style="font-weight: 400;">Optical Fiber Communication</span><span style="font-weight: 400;"> conference in March.</span></p>
 <p><span style="font-weight: 400;">Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today, but NVIDIA has an approach to reduce it: co-packaged optics, which put the optical engine in the same package as the switch chip.</span></p>
@@ -200,7 +254,7 @@
 		<title>Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid</title>
 		<link>https://blogs.nvidia.com/blog/grid-data-centers/</link>
 		
-		<dc:creator><![CDATA[NVIDIA Writers]]></dc:creator>
+		<dc:creator><![CDATA[Brian Caulfield]]></dc:creator>
 		<pubDate>Thu, 03 Dec 2026 23:41:53 +0000</pubDate>
 				<category><![CDATA[Corporate]]></category>
 		<category><![CDATA[AI Factory]]></category>
@@ -1083,58 +1137,6 @@ The DOE-led national push to speed up American science with super intelligence h
 				<media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg" type="image/jpeg" width="1920" height="1080">
 			<media:thumbnail url="https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-842x450.jpg" width="842" height="450" />
 			<media:title type="html"><![CDATA[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies]]></media:title>
-			<media:description type="html"></media:description>
-		</media:content>
-	</item>
-		<item>
-		<title>America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers</title>
-		<link>https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/</link>
-		
-		<dc:creator><![CDATA[Rev Lebaredian]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 10:00:05 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Customer Stories]]></category>
-		<category><![CDATA[Events]]></category>
-		<category><![CDATA[GTC 2026]]></category>
-		<category><![CDATA[Industrial and Manufacturing]]></category>
-		<category><![CDATA[Physical AI]]></category>
-		<category><![CDATA[Simulation]]></category>
-		<guid isPermaLink="false">https://blogs.nvidia.com/?p=100192</guid>
-
-					<description><![CDATA[Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing.  In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety.  These investments are creating jobs across skilled trades, [&#8230;]]]></description>
-										<content:encoded><![CDATA[<div id="bsf_rt_marker"></div><p><span style="font-weight: 400;">Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. </span></p>
-<p><span style="font-weight: 400;">In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. </span></p>
-<p><span style="font-weight: 400;">These investments are creating jobs across skilled trades, construction, engineering and manufacturing, while supporting local suppliers and businesses. </span></p>
-<p>&nbsp;</p>
-<div style="margin: 0 !important; padding: 0 !important; text-align: center; line-height: 1;"><a style="display: inline-flex; align-items: center; justify-content: center; margin: 0 !important; padding: 10px !important; background-color: #76b900; color: #ffffff !important; font-family: 'NVIDIA Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; line-height: 1 !important; text-align: center; text-decoration: none !important; white-space: nowrap; vertical-align: top;" href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/">Read All NVIDIA GTC Washington, D.C., News</a></div>
-<p>&nbsp;</p>
-<h2><b>Modernizing American Engineering and Manufacturing With Accelerated Computing</b></h2>
-<p><span style="font-weight: 400;">Industrial software providers including </span><span style="font-weight: 400;">Cadence</span><span style="font-weight: 400;">, </span><span style="font-weight: 400;">Roboflow</span><span style="font-weight: 400;">, </span><span style="font-weight: 400;">Rockwell Automation</span><span style="font-weight: 400;">, </span><span style="font-weight: 400;">Siemens</span><span style="font-weight: 400;"> and </span><a target="_blank" href="https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA"><span style="font-weight: 400;">Synopsys</span></a><span style="font-weight: 400;"> are working with NVIDIA to bring specialist AI agents, physics simulation and accelerated computing to the applications and workflows <a target="_blank" href="https://youtu.be/25I8ht0uqmg?si=XCFMPCsuX22_Vd8K">American manufacturers</a> use to engineer products, design factories and run operations.</span></p>
-<p><span style="font-weight: 400;">Applied Materials</span><span style="font-weight: 400;"> uses </span><a target="_blank" href="https://www.nvidia.com/en-us/technologies/cuda-x/"><span style="font-weight: 400;">NVIDIA CUDA-X libraries</span></a><span style="font-weight: 400;"> to accelerate Ginestra, its physics-based materials simulation platform, running calculations up to 10x faster than CPU-only simulations and helping engineers evaluate materials before costly physical trials. </span><span style="font-weight: 400;">Boom</span><span style="font-weight: 400;"> uses NVIDIA GPU-accelerated Ansys Fluent software, part of </span><span style="font-weight: 400;">Synopsys</span><span style="font-weight: 400;">, to develop a gas turbine for advanced computing facilities, and </span><span style="font-weight: 400;">Siemens</span><span style="font-weight: 400;"> integrates NVIDIA technologies into engineering and semiconductor-design tools.</span></p>
-<p><span style="font-weight: 400;">For factory planning, </span><span style="font-weight: 400;">Wistron</span><span style="font-weight: 400;"> validated its Fort Worth, Texas, assembly-line layouts and procedures using digital twins built on </span><a target="_blank" href="https://www.nvidia.com/en-us/omniverse/"><span style="font-weight: 400;">NVIDIA Omniverse libraries</span></a><span style="font-weight: 400;">. Its quality-control workflows use the </span><a target="_blank" href="https://developer.nvidia.com/physicsnemo"><span style="font-weight: 400;">NVIDIA PhysicsNeMo</span></a><span style="font-weight: 400;"> framework and </span><span style="font-weight: 400;">Cadence</span><span style="font-weight: 400;"> simulation to cut studies from 15 hours to seconds. </span><span style="font-weight: 400;">Rockwell</span><span style="font-weight: 400;"> is integrating NVIDIA Omniverse libraries into Emulate3D to help manufacturers simulate and test equipment and production processes before deploying them into factories. </span></p>
-<p><span style="font-weight: 400;">On production lines, </span><span style="font-weight: 400;">Corning</span><span style="font-weight: 400;"> Optical Communications, a division of </span><span style="font-weight: 400;">Corning Incorporated</span><span style="font-weight: 400;">, is piloting </span><span style="font-weight: 400;">Rockwell’s</span> <a target="_blank" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"><span style="font-weight: 400;">NVIDIA Nemotron</span></a><span style="font-weight: 400;">-powered FactoryTalk Conductor to help engineers generate code. In addition, Corning is working with </span><span style="font-weight: 400;"><a target="_blank" href="https://roboflow.com/case-studies/corning">Roboflow</a>,</span><span style="font-weight: 400;"> combining </span><a target="_blank" href="https://www.nvidia.com/en-us/ai/cosmos/"><span style="font-weight: 400;">NVIDIA Cosmos</span></a><span style="font-weight: 400;">-generated synthetic defect data and </span><a target="_blank" href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/"><span style="font-weight: 400;">NVIDIA Jetson edge computing</span></a><span style="font-weight: 400;"> to improve optical cable-component inspection. </span></p>
-<p><span style="font-weight: 400;">Across other industries, </span><a href="https://blogs.nvidia.com/blog/caterpillar-ces-2026/"><span style="font-weight: 400;">Caterpillar</span></a><span style="font-weight: 400;"> is integrating AI and digital twins, built on NVIDIA technologies, into its machines and factories to transform construction sites and modernize manufacturing. </span></p>
-<p><span style="font-weight: 400;">In automotive, </span><span style="font-weight: 400;">Applied Intuition</span><span style="font-weight: 400;"> uses NVIDIA libraries to build software for building, testing and running autonomous vehicles. </span></p>
-<h2><b>Expanding American Manufacturing Jobs</b></h2>
-<p><span style="font-weight: 400;">Projected U.S. data-center investment in 2026 could support </span><a target="_blank" href="https://siepr.stanford.edu/publications/policy-brief/ai-data-centers-hidden-driver-us-jobs-risks-becoming-missed-opportunity"><span style="font-weight: 400;">more than 300,000 American manufacturing jobs</span></a><span style="font-weight: 400;">. NVIDIA plans to produce up to $500 billion of advanced computing infrastructure in the U.S. with its partners, including for: </span></p>
-<ul>
-<li style="font-weight: 400;" aria-level="1"><b>Semiconductor fabrication:</b> <a target="_blank" href="https://www.tsmc.com/static/abouttsmcaz/index.htm"><span style="font-weight: 400;">TSMC</span></a><span style="font-weight: 400;">’s</span><span style="font-weight: 400;"> first three fabs in Arizona will create 6,000 direct high tech, high-wage jobs;</span> <span style="font-weight: 400;">Texas Instruments</span><span style="font-weight: 400;"> will create more than 60,000 new U.S. jobs; and</span><a target="_blank" href="https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/default.aspx"> <span style="font-weight: 400;">Micron</span></a><span style="font-weight: 400;"> is investing more than $250 billion in U.S. memory manufacturing and R&amp;D through 2035, expected to create more than 90,000 American jobs.</span></li>
-<li style="font-weight: 400;" aria-level="1"><b>Advanced packaging:</b> <a target="_blank" href="https://ir.amkor.com/news-releases/news-release-details/amkor-technology-announces-phase-2-arizona-advanced-packaging"><span style="font-weight: 400;">Amkor</span></a><span style="font-weight: 400;"> will create more than 3,500 jobs in Arizona.</span></li>
-<li style="font-weight: 400;" aria-level="1"><b>Optical components:</b> <a target="_blank" href="https://nvidianews.nvidia.com/news/nvidia-and-corning-announce-long-term-partnership-to-strengthen-us-manufacturing-for-ai-infrastructure"><span style="font-weight: 400;">Corning</span></a><span style="font-weight: 400;"> will create thousands of manufacturing jobs at three new U.S. plants, and</span> <a target="_blank" href="https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-New-U-S--Manufacturing-Facility-to-Produce-Advanced-Lasers-for-the-Worlds-Largest-AI-Data-Centers/default.aspx"><span style="font-weight: 400;">Lumentum</span></a><span style="font-weight: 400;"> will create more than 400 jobs in North Carolina.</span></li>
-<li style="font-weight: 400;" aria-level="1"><b>Computing systems:</b> <a href="https://blogs.nvidia.com/blog/wistron-manufacturing-texas/"><span style="font-weight: 400;">Wistron</span></a><span style="font-weight: 400;"> will create more than 500 jobs at its $700 million Texas factory.</span></li>
-<li style="font-weight: 400;" aria-level="1"><b>Modular infrastructure:</b> <a target="_blank" href="https://www.slb.com/newsroom/features/2026/2026-0827-slb-shreveport-data-center"><span style="font-weight: 400;">SLB</span></a><span style="font-weight: 400;"> will hire nearly 1,800 people at a converted Louisiana plant. </span><span style="font-weight: 400;">Crusoe </span><span style="font-weight: 400;">will create more than 200 jobs at its $200 million Colorado factory and more than 300 high-skill jobs created at its factory in Tulsa, Oklahoma, manufacturing medium-voltage switchgear, low-voltage switchboards, enclosures, industrial controls and copper busbar for data centers.</span></li>
-</ul>
-<p><i>Livestream the NVIDIA GTC Washington, D.C., </i><a href="https://www.nvidia.com/gtc/dc/spotlight-sessions/" target="_blank" rel="noopener"><i>spotlight sessions</i></a><i> from NVIDIA leaders and </i><a href="https://www.nvidia.com/gtc/dc/session-catalog/?" target="_blank" rel="noopener"><i>explore sessions</i></a><i>.</i></p>
-<p>&nbsp;</p>
-<div style="margin: 0 !important; padding: 0 !important; text-align: center; line-height: 1;"><a style="display: inline-flex; align-items: center; justify-content: center; margin: 0 !important; padding: 10px !important; background-color: #76b900; color: #ffffff !important; font-family: 'NVIDIA Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; line-height: 1 !important; text-align: center; text-decoration: none !important; white-space: nowrap; vertical-align: top;" href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/">Read All NVIDIA GTC Washington, D.C., News</a></div>
-]]></content:encoded>
-					
-		
-		
-				<media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg" type="image/jpeg" width="1920" height="1080">
-			<media:thumbnail url="https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog-842x450.jpg" width="842" height="450" />
-			<media:title type="html"><![CDATA[America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers]]></media:title>
 			<media:description type="html"></media:description>
 		</media:content>
 	</item>
