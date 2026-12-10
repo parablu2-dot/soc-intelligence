@@ -2,6 +2,319 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "eess.SP",
+    "title": "VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling",
+    "url": "https://arxiv.org/abs/2612.15453v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. We compared VoltEDA with seven benchmarks using synthetic recordings, experimental heat-pain data (87 participants), and clinical dental-pain data (103 participants). In clean simulations, VoltEDA achieved significantly lower phasic e",
+    "authors": [
+      "Youngsun Kong",
+      "Yongbin Lee",
+      "I-Ping Chen",
+      "Ki H. Chon"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "url": "https://arxiv.org/abs/2612.15449v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus ",
+    "authors": [
+      "Md Mizanur Rahaman Nayan",
+      "Azad J Naeemi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.flu-dyn",
+    "title": "Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver",
+    "url": "https://arxiv.org/abs/2612.15431v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Immersa.jl is a Julia simulation package for problems where a moving or deforming body interacts with a surrounding fluid. Examples include flexible wings, vibrating structures, and engineered materials whose motion changes the surrounding flow. These problems are challenging because the fluid domain changes as the structure moves, and resolving this moving boundary can make conventional body-fitted mesh approaches expensive or difficult to automate. Immersa.jl addresses this challenge using imm",
+    "authors": [
+      "Nick O'Brien",
+      "Arturo Machado Burgos",
+      "Azzurra Meo",
+      "Andres Goza"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Muscle-specific analysis of surface electromyographic features in low bone density disorder: an exploratory mixed-effects study",
+    "url": "https://arxiv.org/abs/2612.15382v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Background: Low bone density disorder (LBDD) is primarily characterized by reduced bone density, but associated alterations in neuromuscular function may provide complementary information regarding functional status. Surface electromyography (sEMG) offers a non-invasive approach for characterizing muscle activity across multiple physiological domains. Objective: This study investigated whether sEMG characteristics differ between healthy individuals and individuals with LBDD and whether group-rel",
+    "authors": [
+      "Shahdab Khan",
+      "Subhojit Jash",
+      "Akshay Daydar",
+      "Lipika Boruah",
+      "Saurabh Kumar",
+      "Subramani Kanagaraj"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Robust Phase Retrieval via Programmable Unitary Projections",
+    "url": "https://arxiv.org/abs/2612.15349v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Phase retrieval recovers the phase of a complex signal from intensity-only measurements. Conventional hardware requires interference with a reference source to reveal phase information. Alternative computational approaches often use non-convex optimization and lack guaranteed global convergence. The PhaseLift method addresses these challenges by lifting and reformulating the problem as a semidefinite program, enabling phase recovery from random intensity projections. Although PhaseLift has rigor",
+    "authors": [
+      "Kevin Zelaya",
+      "Rasool Keshavarz",
+      "Negin Shariati",
+      "Mohammad-Ali Miri"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.med-ph",
+    "title": "Three-Dimensional High-Sensitivity Ultrasound Microvascular Imaging for Assessment of Finger-Joint Synovitis in Suspected Inflammatory Arthritis",
+    "url": "https://arxiv.org/abs/2612.15261v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Objective: To evaluate three-dimensional high-sensitivity ultrasound microvascular imaging (HUMI) for joint-level assessment of finger-joint synovitis using contrast-enhanced MRI (CE-MRI) as the imaging reference. Methods: This prospective study included 152 finger joints from 38 participants with suspected or confirmed inflammatory arthritis who underwent paired ultrasound and CE-MRI within one week. The second and third metacarpophalangeal and proximal interphalangeal joints of the dominant ha",
+    "authors": [
+      "Lijie Huang",
+      "Tao Wu",
+      "Lydia J. Bardwell Speltz",
+      "U-Wai Lok",
+      "Jingke Zhang",
+      "Kate M. Knoll",
+      "Dawn M. Boynton",
+      "Jingyi Yin",
+      "Ryan M. DeRuiter",
+      "Yanzhe Zhao",
+      "Kaipeng Ji",
+      "Yue Yu",
+      "Katrina N. Glazebrook",
+      "John M. Davis",
+      "Kerry Wright",
+      "Gavin A. McKenzie",
+      "Chengwu Huang",
+      "Shigao Chen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.dis-nn",
+    "title": "Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges",
+    "url": "https://arxiv.org/abs/2612.15205v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Wannier functions make the electronic structure of a glass chemically readable, but the usual construction starts from eigenvectors and costs O(N^3). I present a general diagonalization-free, linear-scaling construction, applied to amorphous silicon and amorphous SiO2 described by a local-orbital basis. Chebyshev-filtered candidate orbitals span the occupied space: O 2s/2p orbitals in SiO2, bond orbitals in a-Si, where gap states are taken exactly from a shift-invert window. On a 1536-atom SiO2 ",
+    "authors": [
+      "D. A. Drabold"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.NE",
+    "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+    "url": "https://arxiv.org/abs/2612.15178v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accuracy on temporal tasks but add state to every neu- ron, and, to our knowledge, no FPGA accelerator supp",
+    "authors": [
+      "Riccardo Revalor",
+      "Adam H. Ross",
+      "Jalees Rehman",
+      "Debjit Pal"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Multi-Band MIMO Indoor Channel Measurements and Modeling across Sub-6 GHz, Mid-Band and mmWave Bands under LOS and OLOS Conditions",
+    "url": "https://arxiv.org/abs/2612.15119v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Future wireless communication systems for indoor applications are expected to extend their operating frequencies from sub-6GHz to mid-band and millimeter wave (mmWave) frequencies to enable higher data rates. To characterize the differences in propagation behavior across these frequency bands, multi-band channel measurements are essential. In this work, we conduct double-directional MIMO channel measurements to provide a fair comparison of three frequency bands across different indoor propagatio",
+    "authors": [
+      "Faruk Pasic",
+      "Florian Kiss",
+      "Florian Asperger",
+      "Diego Dupleich",
+      "Stefan Schwarz",
+      "Markus Rupp"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Software Techniques to Accelerate Sparse Layers in Very Large Embedding Models",
+    "url": "https://arxiv.org/abs/2612.15081v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Large Embedding Models (LEMs) are critical for industrial-scale recommendation and personalization systems. These models work on embedding tables that can reach several terabytes in size. While high-level hardware-agnostic scaling techniques such as enhanced sharding, caching, and improving representational capacity are effective to a degree, they fail to address the intrinsic low-level compute, memory, and communication bottlenecks that arise. To accelerate these workloads, domain-specific hard",
+    "authors": [
+      "Ji Kim",
+      "Anlun Xu",
+      "Peitian Pan",
+      "Amanda Liu",
+      "Pankaj Kanwar",
+      "Josh Varty",
+      "Arpith Chacko Jacob"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+    "url": "https://arxiv.org/abs/2612.15051v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs. Yet, in spite of their widespread use, programming them requires deep hardware expertise and remains a difficult task. While LLM-based coding agents are increasingly automating the development of system software, hardware presents a far larger design space governed by strict multi-objective constraints requiring throughput, timing closure, resource fit, and host compatibility simu",
+    "authors": [
+      "Maximilian Jakob Heer",
+      "Andrei Girjoaba",
+      "Yongjun He",
+      "Luhao Liu",
+      "Benjamin Ramhorst",
+      "Gustavo Alonso",
+      "Jonas Dann"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.PL",
+    "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+    "url": "https://arxiv.org/abs/2612.15049v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan for milliseconds. The serving runtime knows which bank a write will lock, while only the kernel knows which tiles it still needs from that bank and which it can read earlier. Meanwhile, GPU compilers keep HBF reads in HBM-",
+    "authors": [
+      "Zhuoran Li",
+      "Wei Kong",
+      "Xuxiao Yang",
+      "Zhuohang Bian",
+      "Yibo Zhao",
+      "Ling Liang",
+      "Guangyu Sun",
+      "Teng Ma",
+      "Youwei Zhuo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "SDI-3D Continuous Three-Dimensional Body--Brain Sleep Trajectories as Digital Biomarkers Derived from Single-Lead ECG",
+    "url": "https://arxiv.org/abs/2612.15030v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Polysomnography (PSG) is the clinical standard for sleep assessment, but its acquisition burden limits longitudinal monitoring. Existing sleep depth index (SDI) and single-lead electrocardiography-based SDI (ECG-SDI) frameworks compress sleep into a one-dimensional index ordered by non-rapid eye movement (NREM) depth, leaving rapid eye movement (REM) sleep without a natural position: fixed placement may obscure its distinct autonomic dynamics, whereas exclusion discards relevant information. We ",
+    "authors": [
+      "Qingshuo Zhao",
+      "Donglin Xie",
+      "Deyun Zhang",
+      "Songchi Zhou",
+      "Jingyu Wang",
+      "Xu Cheng",
+      "Shengyong Chen",
+      "Yuxi Zhou",
+      "Thomas Penzel",
+      "Shenda Hong"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.med-ph",
+    "title": "cuNIBS: fast, feasible and reproducible TMS electric-field modeling for personalized coil placement",
+    "url": "https://arxiv.org/abs/2612.14994v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Personalized transcranial magnetic stimulation (TMS) needs the electric field of many coil placements on each head, to optimize placement, set the dose and account for uncertain conductivities. Standard finite element method (FEM) solvers take seconds to minutes per placement, so studies test few placements, use surrogates, and set the coil at a fixed offset from the scalp without checking that it fits. We present cuNIBS, an open GPU FEM solver that builds the solver of each head model once and ",
+    "authors": [
+      "Sriman Achanta",
+      "Sergey N Makaroff",
+      "Ravi L Hadimani"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Twist-assisted optical resolution of magnetic polymorphs in 2D antiferromagnet CrSBr",
+    "url": "https://arxiv.org/abs/2612.14913v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Twist engineering in two-dimensional magnets provides a powerful route to tailor their electronic and magnetic properties, yet its impact on intermediate spin configurations and magnetic polymorphs remains largely unexplored. Here, we demonstrate that an orthogonally twisted mono-trilayer heterostructure of the A-type antiferromagnet CrSBr enables the direct optical identification and control of magnetic polymorphs arising from intermediate spin-flip transitions.Using polarization-resolved photo",
+    "authors": [
+      "Varghese Alapatt",
+      "Andrey Rybakov",
+      "Francisco Marques-Moros",
+      "Clara Miranda-Perez",
+      "Carla Boix-Constant",
+      "Samuel Manas-Valero",
+      "Josep Canet-Ferrer",
+      "Eugenio Coronado"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "BeamMamba: Multi-Scale State Space Modeling for Efficient Wi-Fi Beamforming Feedback Classification",
+    "url": "https://arxiv.org/abs/2612.14895v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "Wi-Fi beamforming feedback information (BFI) enables contactless activity recognition using signals already generated by wireless communication. However, convolutional BFI classifiers can require substantial parameter budgets, increasing model storage and training costs for resource-constrained edge applications. Meanwhile, processing observations at a fixed temporal resolution does not explicitly distinguish rapid signal variations from broader activity context. These challenges motivate a comp",
+    "authors": [
+      "Lincan Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Microscopic Origin of Avoided Crossings and Tunable Spin Hall Response in Bilayer Altermagnet Ni2I4",
+    "url": "https://arxiv.org/abs/2612.14883v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "We investigate bilayer Ni2I4 as a compensated A-type altermagnet using first-principles calculations, spin-group symmetry analysis, and a symmetry-constrained multiorbital Slater-Koster model. First-principles total-energy calculations reveal that the A-type antiferromagnetic (AFM) configuration is energetically favored among the magnetic configurations considered. In the absence of spin-orbit coupling (SOC), the antiunitary spin-group operation TC2(110) enforces degeneracy along the Gamma-M dia",
+    "authors": [
+      "Ajit Singh Jhala",
+      "Poorva Singh"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "VQViP: An Integrated Platform for Structure Visualization, Analysis, and Plotting of VASP and Quantum ESPRESSO Calculations",
+    "url": "https://arxiv.org/abs/2612.14814v1",
+    "published_date": "2026-12-09",
+    "source": "arXiv",
+    "summary": "VQViP is an integrated graphical platform developed for atomic structure Visualization, computational data analysis, and scientific Plotting of VASP and Quantum ESPRESSO calculations. The software employs a modular architecture that separates computational data extraction and numerical processing from graphical representation, enabling independent post-processing without requiring the original simulation packages to be installed. Atomic structures can be visualized using ball-and-stick and polyh",
+    "authors": [
+      "Rajkamal Anand"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cs.AI",
     "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
     "url": "https://arxiv.org/abs/2612.13547v1",
