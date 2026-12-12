@@ -1,42 +1,42 @@
 {
   "mobile_ap": {
-    "date": "2026-12-05",
-    "executive_summary": "Qualcomm's Snapdragon 8 Elite Extreme Gen 7 signals a supply-constrained pivot away from memory-bandwidth-intensive design: a 25% LPDDR6 bandwidth reduction reflects DRAM cost pressure rather than performance-first architecture, undermining the conventional AP performance ladder. Samsung's CES recognition and MediaTek's Dimensity 9700 reuse strategy indicate the competitive interface is hardening around software-defined platform integration (automotive SDV, protocol efficiency) rather than raw compute, while Qualcomm's simultaneous automotive AI expansion despite mobile AP memory compromise reveals diverging value creation—platform-level services now outweigh flagship AP differentiation."
+    "date": "2026-12-12",
+    "executive_summary": "Qualcomm's architectural pivot accelerates from memory-bandwidth optimization toward chiplet integration (CPN3050 co-packaged memory, Snapdragon X at TSMC Arizona), signaling a shift from monolithic flagship dominance to modular platform play—a structural move that replicates Apple's vertical precedent and pressures Samsung's Exynos. MediaTek's potential skip of Dimensity 9700 and AP price inflation driven by DRAM scarcity confirm last week's platform-services thesis: raw AP performance differentiation is eroding, with control of memory interface and manufacturing footprint becoming the competitive boundary."
   },
   "hpc_datacenter": {
-    "date": "2026-12-05",
-    "executive_summary": "HPC datacenter competition has escalated into a full-scale talent war targeting custom HBM4 base-die engineering. SK hynix is aggressively recruiting TSMC 3nm process engineers and removing degree requirements for new hires, while Samsung and Micron compete for Korean HBM talent through Seoul-based roles and performance incentives. This shift from supply-side constraint to talent-driven differentiation signals that HBM4 ramp speed—not chip architecture—now determines competitive advantage, with the interface friction point moving from memory availability to process engineering capability and labor acquisition."
+    "date": "2026-12-12",
+    "executive_summary": "변화 없음"
   },
   "custom_soc": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "executive_summary": "변화 없음"
   },
   "foundry": {
-    "date": "2026-12-05",
-    "executive_summary": "Samsung is aggressively capturing TSMC capacity-constrained server CPU wins (Amazon Graviton 6, Google Axion 3) on its 2nm node while TSMC anchors chipmakers at 2nm through 2028 before jumping to A14, signaling a prolonged capacity bottleneck that benefits mature-node competitors. Advanced packaging (Ibiden EMIB expansion for Intel, potential NVIDIA substrate order shifts to Taiwan firms) and substrate-level differentiation are becoming critical as HBM and server CPU demand outpace pure foundry capacity, with Micron's direct Seoul HBM hiring targeting Samsung and SK Hynix skill drain suggesting structural competition at the memory-interface boundary."
+    "date": "2026-12-12",
+    "executive_summary": "TSMC accelerates 1nm node timeline while anchoring major CPU wins (Graviton 6, Axion 3) remain at Samsung 2nm, but foreign investor sentiment deteriorates sharply—TSMC foreign ownership fell to 68% (20-year low) despite 50% YTD stock gain, signaling doubt over sustained demand and geopolitical risk. Simultaneously, AWS/NVIDIA SRAM migration to Samsung 4nm gains momentum amid TSMC capacity constraints and cost pressure, while Nvidia governance crises (260 'I don't remember' responses in Congressional testimony, internal control gaps, Form 10-Q delay) threaten the demand anchor underpinning foundry utilization."
   },
   "packaging": {
-    "date": "2026-12-05",
-    "executive_summary": "TSMC's foundry dominance (75% share) solidifies through geographic expansion—groundbreaking on Arizona facility with 21,000 jobs—while competing packagers address yield pressures on HBM through defect elimination. Mainland Chinese packagers signal closing-the-gap strategy via US export curbs and AI demand, but lack TSMC's integrated design-kit advantage (PDK→AI Design Kit pipeline) and established supply-chain lock. Feasibility bottleneck shifts from capacity to defect control in advanced packaging (ESB, HBM stacking), creating temporary margin advantage for yield leaders."
+    "date": "2026-12-12",
+    "executive_summary": "TSMC's US investment clarification ($265B, not $365B) signals realistic execution over political optics, while competing ecosystems (Intel EMIB-T 120mm production, Rapidus CORE expansion, Japan-Korea PCB-advanced packaging cycle) fragment the packaging technology stack. Taiyo Holdings' 500nm linewidth achievement and Advantest's chiplet-HBM burn-in tooling reflect industry focus shifting from pure capacity to defect-critical interfaces; however, geographic redundancy (Gujarat OSAT entry, Florida NSF lab, Northrop defense packaging) remains nascent and cost-uncompetitive versus established Asia-Pacific supply chains."
   },
   "cpo_optics": {
-    "date": "2026-12-05",
-    "executive_summary": "변화 없음"
+    "date": "2026-12-12",
+    "executive_summary": "STMicroelectronics' PICadvanced acquisition signals aggressive consolidation of silicon photonics IP at the optical-analog interface, while field-validated CPO performance (15°C thermal improvement, 10% latency cut across 10,000+ GPUs) is accelerating mainstream adoption by hyperscalers. Samsung's 4nm silicon photonics process and Taiwan fab capacity buildout (Wavesplitter NT$450M plant targeting 1M units/month) indicate supply-chain lock-in around optical switching as primary power-mitigation lever for AI clusters, fragmenting the competitive boundary between package-level thermal management and datapath redesign."
   },
   "dram": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "executive_summary": "변화 없음"
   },
   "nand": {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "executive_summary": "변화 없음"
   },
   "hbm": {
-    "date": "2026-12-05",
-    "executive_summary": "변화 없음"
+    "date": "2026-12-12",
+    "executive_summary": "HBM market structure is shifting from Nvidia-centric to multi-customer competition: Amazon is negotiating HBM4 with Samsung and SK Hynix for Trainium4, Nvidia remains dominant but Big Tech (Amazon, Google, Microsoft implied) are now primary demand drivers. Meanwhile, Samsung and SK Hynix are raising DDR5 package substrate prices 15-20% QoQ, signaling margin recovery across memory hierarchy as HBM success lifts commodity DRAM pricing power—a critical shift in value capture at the substrate interface."
   },
   "pmic": {
-    "date": "2026-12-05",
-    "executive_summary": "This week's material provides no new supply, pricing, or capacity data for PMICs—only equity-market commentary on ADI, Infineon, and TXN without operational specifics. Last week's structural repatriation signal from SMIC toward Chinese mature-node BCD fabrication and margin-pressure dynamics remain the operative judgment; without fresh fab utilization, ASP, or shipment data this week, no change to competitive standing or supply-stability outlook is warranted."
+    "date": "2026-12-12",
+    "executive_summary": "This week's material consists entirely of equity-market links (ADI, Infineon, STMicroelectronics stock pages) and unrelated macro notes on US refinery capacity; no operational data on PMIC pricing, fab utilization, ASP, shipment volume, or supply-chain movement was provided. Last week's structural assessment—Chinese mature-node BCD repatriation and margin pressure—remains the operative judgment in the absence of fresh supply-stability or capacity-certification signals."
   }
 }
