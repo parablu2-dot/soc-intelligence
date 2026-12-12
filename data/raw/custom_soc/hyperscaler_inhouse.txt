@@ -6,7 +6,7 @@
 	<atom:link href="https://aws.amazon.com/blogs/machine-learning/feed/" rel="self" type="application/rss+xml"/>
 	<link>https://aws.amazon.com/blogs/machine-learning/</link>
 	<description>Official Machine Learning Blog of Amazon Web Services</description>
-	<lastBuildDate>Thu, 10 Dec 2026 22:35:54 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 17:55:47 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -14,6 +14,300 @@
 	1	</sy:updateFrequency>
 	
 	<item>
+		<title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
+		<link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</link>
+		
+		<dc:creator><![CDATA[Dani Mitchell]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:12:47 +0000</pubDate>
+				<category><![CDATA[Amazon Bedrock]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Intermediate (200)]]></category>
+		<guid isPermaLink="false">4183c18dd958b3ac19109fa4bc1ac709ee30d22c</guid>
+
+					<description>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.</description>
+										<content:encoded>&lt;p&gt;On December 1st we announced the preview of &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html" target="_blank" rel="noopener"&gt;Claude Managed Agents for Amazon Bedrock&lt;/a&gt;. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.&lt;/p&gt; 
+&lt;p&gt;Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use.&lt;/p&gt; 
+&lt;p&gt;In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.&lt;/p&gt; 
+&lt;h2 id="what-an-agent-is"&gt;What an agent is&lt;/h2&gt; 
+&lt;p&gt;A single model call answers a single message. An agent works through a task in steps, using tools such as running a command, reading a file, or calling an API. The model keeps no memory between calls, so each call sends the whole conversation so far: the task, every tool request, and every tool result. The cycle the agent repeats until the task is done is called the agent loop, shown in Figure 1.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png" alt="Agent loop: the application sends a task, the model requests a tool, the tool runner returns a result, and the model answers" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 1: The agent loop&lt;/p&gt;
+&lt;/div&gt; 
+&lt;ol type="1"&gt; 
+ &lt;li&gt;Your application sends the Claude model a task.&lt;/li&gt; 
+ &lt;li&gt;The model decides the next step and asks for a tool.&lt;/li&gt; 
+ &lt;li&gt;The tool runs and returns its result to the model. Steps 2 and 3 repeat as many times as the task needs.&lt;/li&gt; 
+ &lt;li&gt;The model returns the answer to your application.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2 id="why-build-agents-on-managed-infrastructure"&gt;Why build agents on managed infrastructure&lt;/h2&gt; 
+&lt;p&gt;Running the agent loop yourself means writing code to call the model, executing the tools it asks for in a safe environment, keeping the conversation between steps, and streaming progress back to the user. Every team building an agent writes much of this same code, none of it specific to what the agent does for the business, and it needs upkeep as models and tool needs change. A prototype often works fine. Running it reliably in production is where this work grows.&lt;/p&gt; 
+&lt;p&gt;Anthropic built Claude Managed Agents to take over this layer, and tunes it for Claude. Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data. The service runs the loop and keeps each session’s state, so your code sends messages and reads the agent’s progress. You can steer or interrupt an agent while it runs, and prompt caching is built in. The agent runs inside your AWS account’s controls: Tools run in an environment you control. AWS operates the agent loop and stores session history and memory until you delete them. &lt;a href="https://aws.amazon.com/iam/" target="_blank" rel="noopener"&gt;AWS Identity and Access Management (IAM)&lt;/a&gt; decides who can use them. Tool runners can connect through &lt;a href="https://aws.amazon.com/privatelink/" target="_blank" rel="noopener"&gt;AWS PrivateLink&lt;/a&gt;, and model usage is billed through your AWS account. What’s left for your team is what the agent should do, which tools it gets, and what good looks like.&lt;/p&gt; 
+&lt;h2 id="how-claude-managed-agents-for-amazon-bedrock-works"&gt;How Claude Managed Agents for Amazon Bedrock works&lt;/h2&gt; 
+&lt;p&gt;Claude Managed Agents for Amazon Bedrock runs in two places, which match the two zones in Figure 2. A managed service on AWS runs the agent loop, calls the Claude model, and keeps each conversation. Your side, which is your AWS account or a machine you run, holds your application and the tool runner that runs the agent’s tools. Your application calls the service through an API that follows the &lt;a href="https://platform.claude.com/docs/en/api/overview" target="_blank" rel="noopener"&gt;Claude API&lt;/a&gt;, and signs its requests with your AWS credentials instead of an API key.&lt;/p&gt; 
+&lt;p&gt;You work with four building blocks:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Agent –&lt;/strong&gt;&amp;nbsp;The definition of the agent: the Claude model, its instructions (the system prompt), and the tools it can use. You create an agent once, and configuration changes create new versions.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Environment –&lt;/strong&gt;&amp;nbsp;Where the agent’s tools run. This is your &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore runtime&lt;/a&gt;, or your own compute if you run the tool runner yourself. You name it when you start a session.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Session –&lt;/strong&gt;&amp;nbsp;One conversation with one agent. A session keeps its history across messages, so you can ask follow-up questions. You start a session for each task.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Events –&lt;/strong&gt;&amp;nbsp;The messages between you and a session. You send a message as an event, and the session reports its progress as events, such as each tool call and the agent’s replies. You can stream events as they happen or list them afterward.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Two more parts do the work for each session:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Tool runner –&lt;/strong&gt;&amp;nbsp;The process in the environment that runs the agent’s tools, such as shell commands and file edits. You open no network ports for it. On Amazon Bedrock AgentCore runtime, the service starts the container, and the tool runner then connects out to the service and receives tool calls over that connection, as it does on compute you run.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Agent role –&lt;/strong&gt;&amp;nbsp;An IAM role in your account that you give the agent. Sessions run as this role by default: the service uses it to call the Claude model on Amazon Bedrock and to start the tool runner. The role must carry the tag &lt;code&gt;ManagedAgentsExecutionRole&lt;/code&gt; with the value &lt;code&gt;enabled&lt;/code&gt;. You set it when you create the agent and can change it when you edit the agent. A session can name a different role with the same tag if the caller has &lt;code&gt;iam:PassRole&lt;/code&gt; on it. A session’s role can’t be changed after the session is created.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Agents can also use tools and skills, call other agents, and keep a memory store across sessions. The following sections cover each, followed by security, data control, and observability.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-2.png" alt="Architecture: the managed service runs the agent loop and calls Claude; your tool runner runs tools in your environment" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 2: Architecture of Claude Managed Agents for Amazon Bedrock&lt;/p&gt;
+&lt;/div&gt; 
+&lt;ol type="1"&gt; 
+ &lt;li&gt;Your application sends a message to a session.&lt;/li&gt; 
+ &lt;li&gt;The service calls the Claude model on Amazon Bedrock using the agent’s role.&lt;/li&gt; 
+ &lt;li&gt;The model decides the next step and, when it needs a tool, returns a tool call.&lt;/li&gt; 
+ &lt;li&gt;The service sends the tool call to the tool runner.&lt;/li&gt; 
+ &lt;li&gt;The tool runner runs the tool in your environment and returns the result. Steps 2–5 repeat until the task is done.&lt;/li&gt; 
+ &lt;li&gt;The service streams the agent’s progress and final answer back to your application.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2 id="choosing-where-the-tool-runner-lives"&gt;Choosing where the tool runner lives&lt;/h2&gt; 
+&lt;p&gt;You choose where the tool runner runs when you start a session. In both options, every command runs as the tool runner’s user, and the tool runner does not restrict what a command can do. Give it only the files, network access, and credentials the agent’s task needs.&lt;/p&gt; 
+&lt;h3 id="amazon-bedrock-agentcore-runtime"&gt;Amazon Bedrock AgentCore runtime&lt;/h3&gt; 
+&lt;p&gt;The service runs the tool runner for you. When a session gets its first message, the service uses the session’s role to start a fresh container on your Amazon Bedrock AgentCore runtime. The service then sends the session’s tool calls to the tool runner inside the container through AgentCore runtime. Each session gets its own container in your AWS account, so sessions stay isolated and you run no servers. Commands in the container can use the runtime’s AWS Identity and Access Management (IAM) role, network, and storage.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-3.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-3.png" alt="Tool runner running in a per-session container on Amazon Bedrock AgentCore runtime in your AWS account" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 3: Tool runner on Amazon Bedrock AgentCore runtime&lt;/p&gt;
+&lt;/div&gt; 
+&lt;h3 id="compute-you-run"&gt;Compute you run&lt;/h3&gt; 
+&lt;p&gt;You can also run the tool runner yourself, on any compute that can run its container image or binary, such as &lt;a href="https://aws.amazon.com/ec2/" target="_blank" rel="noopener"&gt;Amazon Elastic Compute Cloud (Amazon EC2)&lt;/a&gt;, &lt;a href="https://aws.amazon.com/ecs/" target="_blank" rel="noopener"&gt;Amazon Elastic Container Service (Amazon ECS)&lt;/a&gt;, &lt;a href="https://aws.amazon.com/eks/" target="_blank" rel="noopener"&gt;Amazon Elastic Kubernetes Service (Amazon EKS)&lt;/a&gt;, &lt;a href="https://aws.amazon.com/lambda/lambda-microvms/" target="_blank" rel="noopener"&gt;AWS Lambda MicroVMs&lt;/a&gt;, or your laptop.&lt;/p&gt; 
+&lt;p&gt;Your application requests an activation for the session and starts the tool runner with it. The tool runner then connects out to the service, signed with an AWS IAM role whose only permission is &lt;code&gt;bedrock:CreateAnthropicSessionConnection&lt;/code&gt;, so it can connect to the session and nothing else. You start one tool runner for each session, before you send the first message. Choose this option when the agent needs files or tools that exist only on that machine or environment, and keep anything the task doesn’t need out of its reach.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-4.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-4.png" alt="Tool runner running on your own compute, connecting out to the managed service for each session" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 4: Tool runner on compute you run&lt;/p&gt;
+&lt;/div&gt; 
+&lt;h2 id="what-agents-can-use"&gt;What agents can use&lt;/h2&gt; 
+&lt;p&gt;An agent does its work through tools. Claude Managed Agents for Amazon Bedrock supports three kinds of tools: built-in tools, custom tools, and Model Context Protocol (MCP) tools. They differ in who runs them. For built-in and MCP tools, you choose each tool’s access control. Auto, the default, has a Claude model check calls before they run. You can also choose &lt;strong&gt;Always ask&lt;/strong&gt;, &lt;strong&gt;Always allow&lt;/strong&gt;, or &lt;strong&gt;Always deny&lt;/strong&gt;.&lt;/p&gt; 
+&lt;table border="1px" width="100%" cellpadding="10px"&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Tool type&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;What it does&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;Who runs it&lt;/strong&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Built-in tools&lt;/td&gt; 
+   &lt;td&gt;Run shell commands, and read, write, edit, and search files&lt;/td&gt; 
+   &lt;td&gt;The tool runner&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Custom tools&lt;/td&gt; 
+   &lt;td&gt;Call code you write, such as a lookup in your own database&lt;/td&gt; 
+   &lt;td&gt;Your application. The session waits until you send the result back&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;MCP tools&lt;/td&gt; 
+   &lt;td&gt;Use tools from MCP servers placed behind &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore Gateway&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;The MCP server. The service calls the gateway using the agent’s role&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;MCP tools reach the agent through &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore Gateway&lt;/a&gt;, a capability of Amazon Bedrock AgentCore, in your AWS account. The service calls the gateway instead of the tool runner and signs each call with the agent’s role, so there are no client secrets to manage. Each target behind the gateway, such as an MCP server, an AWS Lambda function, or a managed connector, shows up to the agent as a tool. Amazon Bedrock AgentCore Gateway can also enforce its own policies on every call it receives.&lt;/p&gt; 
+&lt;p&gt;Agents can also use skills. A skill is a folder of instructions, and optionally scripts, that teaches the agent a specific task, such as writing release notes from a git log. Skills live in the tool runner, or in an &lt;a href="https://aws.amazon.com/s3/" target="_blank" rel="noopener"&gt;Amazon Simple Storage Service (Amazon S3)&lt;/a&gt; folder that you name in the agent’s configuration, and the agent reads them when a task needs them.&lt;/p&gt; 
+&lt;h2 id="working-with-multiple-agents"&gt;Working with multiple agents&lt;/h2&gt; 
+&lt;p&gt;Some tasks work better when agents with different jobs share them, such as one agent that writes a draft and another that reviews it. For these, you make one agent a coordinator and list the agents it can call. The coordinator sends each agent its part of the task, and each agent works with its own instructions and tools in the same session and the same tool runner, as Figure 5 shows. A coordinator can call up to 20 agents, and those agents cannot call agents of their own.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-5.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-5.png" alt="A coordinator agent delegating parts of a task to several agents in one session and tool runner" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 5: A coordinator agent and the agents it calls in one session&lt;/p&gt;
+&lt;/div&gt; 
+&lt;h2 id="remembering-across-sessions"&gt;Remembering across sessions&lt;/h2&gt; 
+&lt;p&gt;A session keeps its own history, but a new session starts empty. A memory store holds text files that agents carry from one session to the next, such as a user’s preferences or what an earlier run learned. You create a memory store once, add the memory tools to the agent, and attach the store to a session. The agent then reads and writes memories during the session, and any later session with the same store can read them. Claude Managed Agents for Amazon Bedrock runs the memory tools itself, so they work with either runtime option.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-6.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-6.png" alt="A memory store of text files shared across multiple sessions of an agent" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 6: A memory store shared across sessions&lt;/p&gt;
+&lt;/div&gt; 
+&lt;p&gt;The agent decides when to save a memory. You can also seed its memories with your own bespoke content.&lt;/p&gt; 
+&lt;h2 id="security-data-control-and-observability"&gt;Security, data control, and observability&lt;/h2&gt; 
+&lt;p&gt;Claude Managed Agents for Amazon Bedrock works with the AWS controls you already use:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Identity –&lt;/strong&gt; Only IAM roles can call the API, and requests are signed with AWS Signature Version 4, so there is no separate API key to manage. AWS IAM policies decide who can create agents, start sessions, or read events, down to a single agent or session.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Model calls –&lt;/strong&gt;&amp;nbsp;Model calls run as the session’s role, which is the agent’s role by default, so they appear in &lt;a href="https://aws.amazon.com/cloudtrail/" target="_blank" rel="noopener"&gt;AWS CloudTrail&lt;/a&gt; in your account, and Amazon Bedrock model invocation logging can record each call with its session ID.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Observability –&lt;/strong&gt;&amp;nbsp;Every tool call and every reply from the agent is recorded as a session event, so you can review what an agent did. On AgentCore runtime, the tool runner’s logs go to &lt;a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html" target="_blank" rel="noopener"&gt;Amazon CloudWatch Logs&lt;/a&gt; in your account.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Data –&lt;/strong&gt;&amp;nbsp;AWS is the data processor for Claude Managed Agents for Amazon Bedrock. By design, session transcripts, events, and memory stores persist until you delete them. This lets agents maintain context as they work. Your existing &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html" target="_blank" rel="noopener"&gt;Amazon Bedrock data retention settings&lt;/a&gt; apply to model inputs and outputs.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Encryption –&lt;/strong&gt;&amp;nbsp;The content the service stores is encrypted at rest. To use your own &lt;a href="https://aws.amazon.com/kms/" target="_blank" rel="noopener"&gt;AWS Key Management Service (AWS KMS)&lt;/a&gt; key for a project’s stored content, set it on the project before its first agent, session, or memory store.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2 id="getting-started-with-claude-managed-agents-for-amazon-bedrock"&gt;Getting started with Claude Managed Agents for Amazon Bedrock&lt;/h2&gt; 
+&lt;p&gt;You can create your first agent and session in the Amazon Bedrock console with a guided setup of three steps: configure the agent, configure its session, and review and create. This walkthrough creates a technical writing agent from a starter template and starts a session that runs two shell commands, so you can see the agent loop at work.&lt;/p&gt; 
+&lt;h3 id="prerequisites"&gt;Prerequisites&lt;/h3&gt; 
+&lt;ol type="1"&gt; 
+ &lt;li&gt;An AWS account in an AWS Region where the preview is available.&lt;/li&gt; 
+ &lt;li&gt;An IAM role with permissions to use Claude Managed Agents. The &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-account-setup.html" target="_blank" rel="noopener"&gt;documentation&lt;/a&gt; lists the permissions you need.&lt;/li&gt; 
+ &lt;li&gt;A tool runner container image in a private &lt;a href="https://aws.amazon.com/ecr/" target="_blank" rel="noopener"&gt;Amazon Elastic Container Registry (Amazon ECR)&lt;/a&gt; repository in the same Region. To build one, see &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-account-setup.html#claude-managed-agents-bedrock-account-setup-step-3-create-the-repository-and-push-the-image" target="_blank" rel="noopener"&gt;Create the repository and push the image&lt;/a&gt;. Step 3 uses this image to create an Amazon Bedrock AgentCore runtime with Quick create runtime, or you can use an existing runtime.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3 id="step-1-open-claude-managed-agents"&gt;Step 1: Open Claude Managed Agents&lt;/h3&gt; 
+&lt;p&gt;In the Amazon Bedrock console, choose &lt;strong&gt;Agent solutions&lt;/strong&gt; &amp;gt; &lt;strong&gt;Claude Managed Agents&lt;/strong&gt;. The page lists your agents, sessions, and memory stores. Choose &lt;strong&gt;Create agent and session&lt;/strong&gt;.&lt;/p&gt; 
+&lt;h3 id="step-2-configure-the-agent"&gt;Step 2: Configure the agent&lt;/h3&gt; 
+&lt;p&gt;Pick a starter template first, because a template fills in the agent’s name, model, system prompt, and description. This walkthrough uses Technical writer. Then name the agent &lt;code&gt;getting-started-demo&lt;/code&gt;. Choose the model from the model picker. The template sets Claude Sonnet 5.5. Edit the system prompt if you want the agent to behave differently.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-7.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-7.png" alt="Amazon Bedrock console configuring the agent with the Technical writer template, name, and model" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 7: Configuring the agent with a starter template, name, and model in the Amazon Bedrock console&lt;/p&gt;
+&lt;/div&gt; 
+&lt;p&gt;Then set the agent’s tools and permission:&lt;/p&gt; 
+&lt;ol type="1"&gt; 
+ &lt;li&gt;Under &lt;strong&gt;Tools&lt;/strong&gt;, leave &lt;strong&gt;Claude built-in tools&lt;/strong&gt; turned on. This setting gives the agent 13 tools. The six tools for commands and files (bash, read, write, edit, glob, grep) are set to &lt;strong&gt;Auto&lt;/strong&gt;, where a Claude model reviews each call before it runs. The seven memory tools are set to &lt;strong&gt;Always allow&lt;/strong&gt;. To approve a tool’s calls yourself, change its access control to &lt;strong&gt;Always ask&lt;/strong&gt;. Leave &lt;strong&gt;AgentCore Gateway&lt;/strong&gt; off; this agent needs no tools outside the tool runner.&lt;/li&gt; 
+ &lt;li&gt;Keep &lt;strong&gt;Multiagent&lt;/strong&gt; empty. You can add subagents later.&lt;/li&gt; 
+ &lt;li&gt;Under &lt;strong&gt;Permission&lt;/strong&gt;, choose the IAM role that this agent’s sessions run as by default:&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;table border="1px" width="100%" cellpadding="10px"&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;strong&gt;Option&lt;/strong&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;strong&gt;When to use it&lt;/strong&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Create default role&lt;/td&gt; 
+   &lt;td&gt;You have no role yet. The console creates one with the permissions the service needs.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Use another role&lt;/td&gt; 
+   &lt;td&gt;You already have a role. It must trust Amazon Bedrock and carry the tag &lt;code&gt;ManagedAgentsExecutionRole&lt;/code&gt; with the value &lt;code&gt;enabled&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;Choose &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt; 
+&lt;h3 id="step-3-configure-the-session"&gt;Step 3: Configure the session&lt;/h3&gt; 
+&lt;p&gt;Give the session a name and an initial message, so the agent starts working as soon as the session is created. Here the message asks the agent to run &lt;code&gt;uname -a&lt;/code&gt; and &lt;code&gt;df -h&lt;/code&gt; and describe the machine.&lt;/p&gt; 
+&lt;p&gt;Under &lt;strong&gt;Environment&lt;/strong&gt;, choose &lt;strong&gt;AgentCore Runtime&lt;/strong&gt; and select an existing runtime, or choose &lt;strong&gt;Quick create runtime&lt;/strong&gt; to create a new one. Choose &lt;strong&gt;Next&lt;/strong&gt;.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-8.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-8.png" alt="Amazon Bedrock console configuring the session name, initial message, and runtime environment" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 8: Configuring the session name, initial message, and environment in the Amazon Bedrock console&lt;/p&gt;
+&lt;/div&gt; 
+&lt;h3 id="step-4-review-and-create"&gt;Step 4: Review and create&lt;/h3&gt; 
+&lt;ol type="1"&gt; 
+ &lt;li&gt;Check the agent and session settings, then choose &lt;strong&gt;Create agent and session&lt;/strong&gt;.&lt;/li&gt; 
+ &lt;li&gt;The console opens the new session. Its status shows &lt;strong&gt;Running&lt;/strong&gt; while the agent works through the initial message, and &lt;strong&gt;Idle&lt;/strong&gt; when it finishes and waits for the next message.&lt;/li&gt; 
+ &lt;li&gt;Open the agent from the session’s &lt;strong&gt;Agent name&lt;/strong&gt; link. The agent’s page shows its configuration, its sessions, and a &lt;strong&gt;Versions&lt;/strong&gt; list. Each edit saves a new version.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;&lt;strong&gt;View invocation code&lt;/strong&gt; on the agent’s page gives a ready-to-run snippet in Python, TypeScript, or Java that starts a session and streams the agent’s replies with the Anthropic SDK and your AWS credentials.&lt;/p&gt; 
+&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-9.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-9.png" alt="Agent page in the Amazon Bedrock console showing View invocation code with a ready-to-run snippet" width="800"&gt;&lt;/a&gt;
+ &lt;p class="wp-caption-text"&gt;Figure 9: The agent page showing View invocation code with a ready-to-run snippet&lt;/p&gt;
+&lt;/div&gt; 
+&lt;h3 id="step-5-send-the-agent-a-task-from-code"&gt;Step 5: Send the agent a task from code&lt;/h3&gt; 
+&lt;p&gt;The console creates agents and sessions, but it doesn’t show the agent’s replies. To see the whole flow, send the agent a task from code and print its reply. This Python snippet uses the Anthropic SDK with its Amazon Bedrock client, which signs requests with your AWS credentials. It opens a new session for the agent you created, sends one task, asks you to approve any tool call that Auto pauses, and prints the agent’s reply when it finishes:&lt;/p&gt; 
+&lt;div class="hide-language"&gt; 
+ &lt;pre&gt;&lt;code class="language-python"&gt;# pip install "anthropic[bedrock]"
+from anthropic import AnthropicBedrock
+
+client = AnthropicBedrock(aws_region="us-west-2")
+
+# The session runs as the agent's IAM role by default.
+session = client.beta.sessions.create(
+    agent="&amp;lt;agent ID from the agent's page&amp;gt;",
+    environment_id="&amp;lt;your AgentCore Runtime ARN&amp;gt;",
+)
+
+with client.beta.sessions.events.stream(session.id) as stream:
+    client.beta.sessions.events.send(
+        session.id,
+        events=[{"type": "user.message", "content": [
+            {"type": "text", "text": "Run uname -a and df -h and describe this machine."}]}],
+    )
+    for event in stream:
+        if event.type == "agent.message":
+            for block in event.content:
+                if block.type == "text":
+                    print(block.text, end="")
+        elif event.type == "agent.tool_use" and event.evaluated_permission == "ask":
+            # Auto paused this call for your approval
+            answer = input(f"\nAllow {event.name}? [y/N] ")
+            client.beta.sessions.events.send(
+                session.id,
+                events=[{
+                    "type": "user.tool_confirmation",
+                    "tool_use_id": event.id,
+                    "result": "allow" if answer.lower() == "y" else "deny",
+                }],
+            )
+        elif event.type == "session.status_idle":
+            if event.stop_reason.type != "requires_action":
+                break
+        elif event.type == "session.status_terminated":
+            break&lt;/code&gt;&lt;/pre&gt; 
+&lt;/div&gt; 
+&lt;p&gt;The agent runs both commands in the tool runner and replies. Its answer, trimmed:&lt;/p&gt; 
+&lt;div class="hide-language"&gt; 
+ &lt;pre&gt;&lt;code class="language-text"&gt;This machine is an ARM64 (aarch64) Linux container. It looks like a lightweight sandbox or microVM, not a full host.
+
+System (uname -a)
+- Kernel: Linux 6.1.161, built Feb 13 2026 (SMP).
+- Distro: the kernel string says amzn2023, so the host is Amazon Linux 2023.
+- Architecture: aarch64, for example AWS Graviton.
+
+Disk (df -h)
+- Root (/): an overlay filesystem of 8.8 GB, with 117 MB used (2%) and 8.2 GB free.
+[...]
+
+Disk usage is minimal and there is plenty of free space.&lt;/code&gt;&lt;/pre&gt; 
+&lt;/div&gt; 
+&lt;p&gt;The Claude Managed Agents for Amazon Bedrock &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html" target="_blank" rel="noopener"&gt;documentation&lt;/a&gt; covers the full API and SDK, and the &lt;a href="https://github.com/aws-samples/anthropic-on-aws/tree/main/claude-managed-agents-for-amazon-bedrock" target="_blank" rel="noopener"&gt;sample repository&lt;/a&gt; has worked examples, starting with the quickstart. From there, try adding a memory store, custom tools, or an AgentCore Gateway to your agent.&lt;/p&gt; 
+&lt;h2 id="preview-availability"&gt;Preview availability&lt;/h2&gt; 
+&lt;p&gt;The preview is available in select AWS Regions. For the full list, see &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html#claude-managed-agents-bedrock-endpoints" target="_blank" rel="noopener"&gt;supported Regions in the Amazon Bedrock User Guide&lt;/a&gt;. Set the agent’s model to an Amazon Bedrock inference profile ID for the Region: &lt;code&gt;us.&lt;/code&gt; IDs such as &lt;code&gt;us.anthropic.claude-sonnet-5-5&lt;/code&gt; in the US Regions, &lt;code&gt;eu.&lt;/code&gt; IDs such as &lt;code&gt;eu.anthropic.claude-sonnet-5-5&lt;/code&gt; in the EU Regions, or a &lt;code&gt;global.&lt;/code&gt; ID such as &lt;code&gt;global.anthropic.claude-sonnet-5-5&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2 id="pricing"&gt;Pricing&lt;/h2&gt; 
+&lt;p&gt;There is no separate charge for Claude Managed Agents for Amazon Bedrock. Your agents’ use of Claude models is charged at existing &lt;a href="https://aws.amazon.com/bedrock/pricing/" target="_blank" rel="noopener"&gt;Amazon Bedrock pricing&lt;/a&gt;. The AWS resources they create or use are charged at those services’ existing pricing, such as Amazon Bedrock AgentCore runtime for the time sessions run and Amazon S3 for files.&lt;/p&gt; 
+&lt;p&gt;Amazon ECR storage for the tool runner image and Amazon CloudWatch Logs storage for its logs are charged even when no session is running, until you delete them. Everything is billed through your AWS account. For details, see &lt;a href="https://aws.amazon.com/bedrock/pricing/" target="_blank" rel="noopener"&gt;Amazon Bedrock pricing&lt;/a&gt; and &lt;a href="https://aws.amazon.com/bedrock/agentcore/pricing/" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore pricing&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2 id="conclusion"&gt;Conclusion&lt;/h2&gt; 
+&lt;p&gt;Claude Managed Agents for Amazon Bedrock runs the agent loop for Claude models as a managed service, with tools in your environment and access through AWS IAM. You define the agent and start sessions, and the service handles the loop, the model calls, and the conversation state. To get started, see the Claude Managed Agents for Amazon Bedrock &lt;a href="https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html" target="_blank" rel="noopener"&gt;documentation&lt;/a&gt; and the &lt;a href="https://github.com/aws-samples/anthropic-on-aws/tree/main/claude-managed-agents-for-amazon-bedrock" target="_blank" rel="noopener"&gt;sample repository&lt;/a&gt;.&lt;/p&gt; 
+&lt;hr style="width: 100%"&gt; 
+&lt;h2&gt;About the authors&lt;/h2&gt; 
+&lt;footer&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22385-2.jpg" alt="Dani Mitchell" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Dani Mitchell&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Dani is a Senior Specialist Solutions Architect for Generative AI at AWS, working on go-to-market for Anthropic on Amazon Bedrock. He helps enterprises across the world design and deploy generative AI solutions using Anthropic’s models and capabilities on Amazon Bedrock to build scalable, production-ready applications.&lt;/p&gt; 
+ &lt;/div&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-10.jpg" alt="Nirmal Kumar" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Nirmal Kumar&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Nirmal is a Senior Product Manager at AWS who helps lead product for Anthropic on Amazon Bedrock, spanning model launches, the Anthropic partnership and Claude Managed Agents. He works with customers and Anthropic to make it simple to build, deploy and scale secure, production-ready agentic AI applications on AWS. Outside of work, he enjoys traveling and reading non-fiction.&lt;/p&gt; 
+ &lt;/div&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-11.jpg" alt="Mike Schrag" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Mike Schrag&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Mike is a Senior Principal Engineer at AWS with over 30 years of industry experience spanning both infrastructure and consumer software development. He currently leads the engineering team for Claude Managed Agents on Amazon Bedrock.&lt;/p&gt; 
+ &lt;/div&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-12.jpg" alt="Alfredo Castillo" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Alfredo Castillo&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Alfredo is a Senior Specialist Solutions Architect for Generative AI at AWS, focusing on Anthropic models go-to-market on Amazon Bedrock. He works with Financial Services customers to design and scale generative AI solutions across distributed systems and turn generative AI experiments into production workloads. Outside of work, he is passionate about family and endurance sports.&lt;/p&gt; 
+ &lt;/div&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-13.jpg" alt="Ayan Ray" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Ayan Ray&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Ayan Ray is a Principal Partner Solutions Architect and AI Tech Lead at AWS, serving as the Worldwide Tech Lead for Anthropic at AWS. He works at the intersection of cloud architecture and Artificial Intelligence, helping organizations adopt and scale Anthropic’s technologies on AWS.&lt;/p&gt; 
+ &lt;/div&gt; 
+ &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
+  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
+   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/04/21/ml-20855-image-2.png" alt="Sofian Hamiti" width="100" height="133"&gt;
+  &lt;/div&gt; 
+  &lt;h3 class="lb-h4"&gt;Sofian Hamiti&lt;/h3&gt; 
+  &lt;p style="overflow: hidden"&gt;Sofian is a technology leader with over 12 years of experience building AI solutions, and leading high-performing teams to maximize customer outcomes. He is passionate about empowering diverse talents to drive global impact and achieve their career aspirations.&lt;/p&gt; 
+ &lt;/div&gt; 
+&lt;/footer&gt;</content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore</title>
 		<link>https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/</link>
 		
@@ -3258,7 +3552,7 @@ agentcore deploy --yes&lt;/code&gt;&lt;/pre&gt;
 &lt;h2 id="architecture"&gt;Architecture&lt;/h2&gt; 
 &lt;p&gt;The following diagram shows how the pieces fit together. The agent runs on AgentCore runtime, a capability of Amazon Bedrock AgentCore. The agent caches each tier of extracted work in Amazon ElastiCache, using the document content hash as the key.&lt;/p&gt; 
 &lt;div style="width: 810px" class="wp-caption alignnone"&gt;
- &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-1.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-20951-1.png" alt="Multi-tiered cache architecture showing the agent on AgentCore runtime caching four tiers in Amazon ElastiCache, keyed by the document content hash" width="800"&gt;&lt;/a&gt;
+ &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/11/ml-20951-fig1.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/11/ml-20951-fig1.png" alt="Multi-tiered cache architecture showing the agent on AgentCore runtime caching four tiers in Amazon ElastiCache, keyed by the document content hash" width="800"&gt;&lt;/a&gt;
  &lt;p class="wp-caption-text"&gt;Figure 1: Multi-tiered cache architecture&lt;/p&gt;
 &lt;/div&gt; 
 &lt;h2 id="solution-four-tier-cache-that-solves-each-problem"&gt;Solution: Four-tier cache that solves each problem&lt;/h2&gt; 
@@ -3942,377 +4236,6 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 		
 		
 			</item>
-		<item>
-		<title>Bring dashboards, datasets, and agents into one AWS Quick conversation</title>
-		<link>https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/</link>
-		
-		<dc:creator><![CDATA[Monica Jain]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 16:24:34 +0000</pubDate>
-				<category><![CDATA[AWS Quick]]></category>
-		<category><![CDATA[Intermediate (200)]]></category>
-		<category><![CDATA[Technical How-to]]></category>
-		<guid isPermaLink="false">80c4e429745e8b1f12d310464c12f0cea77fd2fd</guid>
-
-					<description>Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.</description>
-										<content:encoded>&lt;p&gt;Most organizations hold the numbers they need in vetted dashboards and governed datasets. To get an answer, a user still has to know which dashboard holds it and how to read it. This post describes an architecture that closes that gap across dashboards, datasets, and agents.&lt;/p&gt; 
-&lt;p&gt;Conversational AI assistants add capabilities that dashboards lack, but each one launches as a separate destination. Nothing is retired, so the number of places to look grows, and the user has to decide where to ask.&lt;/p&gt; 
-&lt;p&gt;We observed this in AWS Sales, Marketing and Global Services. Over the past year our team built three conversational analytics agents: performance insights, customer insights, and text-to-SQL. Each one worked. Alongside them sat hundreds of dashboards and governed datasets. Capability was sufficient. Discovery was the constraint.&lt;/p&gt; 
-&lt;p&gt;This post describes how we brought dashboards, datasets, and agents into one conversation in AWS Quick. A user asks a question, and the right source answers it without the user having to name that source.&lt;/p&gt; 
-&lt;p&gt;Three pieces make this work:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;AWS Quick&lt;/strong&gt; is where users ask, and where the managed orchestration, UI, sign-in, and dashboard tools come together.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;The Model Context Protocol (MCP)&lt;/strong&gt; is the open standard a client uses to discover and call many tools.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Amazon Bedrock AgentCore Gateway&lt;/strong&gt; is the single endpoint that routes those calls to many backends securely, with the user’s identity intact. It is a capability of Amazon Bedrock AgentCore, a set of services for deploying and operating AI agents securely at scale.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;We cover four things:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;why we chose an MCP with many tools over one large agent.&lt;/li&gt; 
- &lt;li&gt;how to deliver domain context so it is applied every time.&lt;/li&gt; 
- &lt;li&gt;how to carry a user’s identity far enough that row-level security holds at every hop.&lt;/li&gt; 
- &lt;li&gt;the mistakes that cost us the most time.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;h2 id="the-problem-a-brownfield-treated-as-a-greenfield"&gt;The problem: A brownfield treated as a greenfield&lt;/h2&gt; 
-&lt;p&gt;Most teams build a new AI agent as a greenfield project. It is a brownfield project. Your organization already runs on dashboards and workflows that subject-matter experts have vetted and hardened over years. A new agent has to complement them. Treating integration as a final step produces agent sprawl and inconsistent answers.&lt;/p&gt; 
-&lt;p&gt;Earlier in our AI and agent transformation journey, we took the greenfield approach too. Each team built an agent for a specific business need, and each one performed well within its scope. We deployed every agent as its own connector, right next to the dashboards users had already bookmarked, and sent instructions explaining what it could and could not do.&lt;/p&gt; 
-&lt;p&gt;Within months we were running 14 tools and connectors. As each one evolved, its context and capabilities overlapped with the others. From the user’s side, four things went wrong.&lt;/p&gt; 
-&lt;p&gt;Users had to pick the tool before asking the question. Is this a dashboard question, a governed-narrative question, or a one-off query? That distinction reflects how our data system is built. Every new agent made users learn it again. Each new connector also restarted adoption with a new announcement and new instructions, and some users never saw them. The result was added cognitive load.&lt;/p&gt; 
-&lt;p&gt;The same question produced different answers. A dashboard, a governed narrative, and a fresh query could return three different numbers, because each source defined the same term differently. Users could not tell which was right, so they stopped trusting all of them. Engineering teams also had to own accuracy across three overlapping systems. In business intelligence (BI), an undetected error can cost more than latency.&lt;/p&gt; 
-&lt;p&gt;Governance and security cost grew with every agent. Each agent enforced data access in its own code base, so every new agent required a new access-control review, and every expansion in scope widened the review surface.&lt;/p&gt; 
-&lt;p&gt;MCP does not address this, because it does not define authorization. The fix is a shared identity layer that carries the caller’s verified identity to every backend so each one enforces access the same way. We cover this in the identity section.&lt;/p&gt; 
-&lt;p&gt;Users went back to the dashboards. The dashboards had owners and years of validation, so a design that asked users to abandon them would meet resistance. Our design had to reach into the dashboards and datasets and let users choose.&lt;/p&gt; 
-&lt;p&gt;None of these problems came from any single agent. They came from the absence of shared primitives for discovery, identity, governance, user experience, and observability. Without them, every team solved the same problems again, and users paid for the duplication. Shared primitives let each team focus on the problem its agent solves. An organization can build them itself. We used AWS Quick and Amazon Bedrock AgentCore, which provide most of them as managed services.&lt;/p&gt; 
-&lt;h2 id="why-a-gateway-in-front-of-many-tools-beats-one-larger-agent"&gt;Why a gateway in front of many tools beats one larger agent&lt;/h2&gt; 
-&lt;p&gt;We evaluated a single agent that did everything and chose separate sources instead. Separate sources serve different personas and support detailed examination, for the following reasons.&lt;/p&gt; 
-&lt;p&gt;Different jobs need different systems. One source validates generated SQL against a parsed syntax tree. Another reasons over relationships in a knowledge graph. A third is a curated dashboard with a semantic model behind it. Each source should use the datastore and reasoning method that suit how its data is accessed.&lt;/p&gt; 
-&lt;p&gt;Different teams have different roadmaps. Our three primary agents, performance insights, customer insights, and text-to-SQL, each have their own engineering, science, and product teams. The dashboards belong to BI owners who are on none of those teams. A monolith couples the release schedules of teams that do not share an owner.&lt;/p&gt; 
-&lt;p&gt;The missing piece was a stable contract. Users needed a stable, findable way to reach whichever source fit their need, without knowing that source existed and without searching for new tools.&lt;/p&gt; 
-&lt;p&gt;MCP provides that contract. It is an open standard for how a client discovers tools and calls them. It defines the interface and nothing behind it, so it does not route, authenticate, or own the backend. That is useful here, because the same interface can front a reasoning agent or a dashboard lookup without caring how either works. Something still has to hold routing, identity, and the list of backends, and in our design that is the AgentCore Gateway. AWS Quick speaks MCP natively, so a tool behind the gateway appears inside the Quick experience users already have open, next to their dashboards and datasets.&lt;/p&gt; 
-&lt;p&gt;In enablement sessions we use an analogy. MCP is the standard door on every room in the building, and the gateway is the badge reader. It verifies the caller and opens only the rooms they are entitled to. When a new room opens, the gateway adds it through its tool catalog, with no installation or new interface for users.&lt;/p&gt; 
-&lt;h2 id="who-this-architecture-serves"&gt;Who this architecture serves&lt;/h2&gt; 
-&lt;p&gt;One interface still means different experiences for different people. We serve five main personas:&lt;/p&gt; 
-&lt;p&gt;Business leaders want the story, the drivers, and the risks before walking into a review. They need narrative rather than tables, and consistency week over week so a change stands out.&lt;/p&gt; 
-&lt;p&gt;Field sellers and account teams want depth on one customer, fast, with external signals alongside internal history. They usually need a shareable artifact for a call.&lt;/p&gt; 
-&lt;p&gt;Sales operations and finance want an exact number that survives scrutiny, the query that produced it, and the source table. This persona does not want a narrative.&lt;/p&gt; 
-&lt;p&gt;Technical field teams want service-level adoption detail and engagement signals for an account, with much less revenue framing.&lt;/p&gt; 
-&lt;p&gt;Partner and specialist teams want partner-attributed performance and specialist pipeline, a data domain the other sources do not cover.&lt;/p&gt; 
-&lt;p&gt;A business leader asking “how did the region do last month?” wants a short summary with the drivers and a recommendation. A finance analyst asking the same words wants a number, a variance breakdown, and the source table. The question is identical and the deliverable differs, so routing belongs in the architecture.&lt;/p&gt; 
-&lt;p&gt;The dashboard layer also handles one case better than an agent. Sometimes the best answer is a chart the user already has. Recomputing that number from raw tables risks a conflict with a trusted report, so the system returns the existing chart.&lt;/p&gt; 
-&lt;h2 id="architecture-overview"&gt;Architecture overview&lt;/h2&gt; 
-&lt;p&gt;The system has four parts. AWS Quick provides two of them, the client and the skills framework. The engineering work is on the gateway layer, which sits between Quick and backends that already existed.&lt;/p&gt; 
-&lt;p&gt;Client, AWS Quick: Users work in Quick in the browser, desktop app, or mobile. Quick is the MCP client that reaches every source on the user’s behalf. We did not build or maintain a frontend, by choice. Quick keeps improving without work from us, and another MCP-capable client can connect on the same terms.&lt;/p&gt; 
-&lt;p&gt;Skills layer, in Quick: A set of skill files handles interpretation. They route intent to the right tool, enforce response rules, and supply the domain knowledge that turns a syntactically valid answer into a correct one. This layer is how Quick sends each question to the right source without the user naming it.&lt;/p&gt; 
-&lt;p&gt;Amazon Bedrock AgentCore Gateway: This is the single endpoint Quick talks to.&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;It turns APIs, functions, and existing services into MCP-compatible tools, connects to existing MCP servers, and exposes them through one URL.&lt;/li&gt; 
- &lt;li&gt;It routes calls, handles authentication for each target, and emits per-tool metrics to Amazon CloudWatch.&lt;/li&gt; 
- &lt;li&gt;The URL stays the same when backends add, rename, or remove tools, so the experience inside Quick stays stable while the backends change.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;Backends: Two categories a user does not need to tell apart&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;Purpose-built tools&lt;/strong&gt; run as MCP servers on Amazon Bedrock AgentCore Runtime in their own AWS accounts, on their own release schedules. A standard, extensible contract between the gateway and each domain tool separates two concerns that used to be tangled. One is the enterprise engineering team operating Quick for every user. The other is the individual teams evolving the tools their stakeholders demand. To AWS Quick and its primary administrators, each one shows up as a single tool behind the gateway, not as a separate agent you need to discover. Each tool reaches the datastore that fits how its data is accessed. Amazon Neptune handles relationship traversal, Amazon DynamoDB precomputed metric lookup, Amazon OpenSearch Service semantic document search, Amazon Redshift analytical queries, and Amazon Simple Storage Service (Amazon S3) documents too large for relational limits.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Dashboard and dataset tools&lt;/strong&gt; are Quick’s own built-in tools, whose behavior we shaped with skills rather than rebuilding. They handle discovering which dashboard covers a topic, reading a specific sheet, querying a governed dataset, and asking a question against a curated topic. Using what Quick already provides kept our operational burden low, and to the user there is no seam between these tools and the purpose-built ones. This is what keeps years of validated reporting inside the conversation instead of outside it.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;&lt;strong&gt;What we used from managed services, and what we built:&lt;/strong&gt;&lt;/p&gt; 
-&lt;table border="1px" width="100%" cellpadding="10px"&gt; 
- &lt;tbody&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;&lt;strong&gt;Concern&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;Provided by&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;What we built or configured&lt;/strong&gt;&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Conversational UI (browser, desktop, mobile)&lt;/td&gt; 
-   &lt;td&gt;AWS Quick&lt;/td&gt; 
-   &lt;td&gt;Nothing&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Multi-tool orchestration&lt;/td&gt; 
-   &lt;td&gt;AWS Quick agent&lt;/td&gt; 
-   &lt;td&gt;Agent configuration&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Intent routing, response rules, domain context&lt;/td&gt; 
-   &lt;td&gt;AWS Quick skills framework&lt;/td&gt; 
-   &lt;td&gt;Skill files&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Dashboard, dataset, and topic query tools&lt;/td&gt; 
-   &lt;td&gt;AWS Quick built-in tools&lt;/td&gt; 
-   &lt;td&gt;Dataset instructions, topic curation&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;User sign-in and OAuth client&lt;/td&gt; 
-   &lt;td&gt;AWS Quick MCP connector&lt;/td&gt; 
-   &lt;td&gt;Connector registration&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Single MCP endpoint, tool aggregation, routing&lt;/td&gt; 
-   &lt;td&gt;AgentCore Gateway&lt;/td&gt; 
-   &lt;td&gt;Target configuration&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;On-behalf-of token exchange&lt;/td&gt; 
-   &lt;td&gt;AgentCore Identity with corporate identity provider (IdP)&lt;/td&gt; 
-   &lt;td&gt;Per-backend trust approvals&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Per-tool metrics&lt;/td&gt; 
-   &lt;td&gt;AgentCore Gateway to CloudWatch&lt;/td&gt; 
-   &lt;td&gt;Attribution from workflow to tool (in progress)&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Hosting domain backends&lt;/td&gt; 
-   &lt;td&gt;AgentCore Runtime&lt;/td&gt; 
-   &lt;td&gt;The three purpose-built tools (pre-existing)&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Memory, code interpreter, document generation&lt;/td&gt; 
-   &lt;td&gt;AWS Quick&lt;/td&gt; 
-   &lt;td&gt;Nothing&lt;/td&gt; 
-  &lt;/tr&gt; 
- &lt;/tbody&gt; 
-&lt;/table&gt; 
-&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
- &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/22240-1.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/22240-1.png" alt="Architecture diagram with AWS Quick as the MCP client connecting through the Amazon Bedrock AgentCore Gateway to purpose-built insight tools and built-in dashboard and dataset tools" width="800"&gt;&lt;/a&gt;
- &lt;p class="wp-caption-text"&gt;Figure 1: The architecture, centered on AWS Quick, in five bands read left to right&lt;/p&gt;
-&lt;/div&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;Users:&lt;/strong&gt; Authorized users working in the AWS Quick browser, desktop, or mobile client.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;AWS Quick:&lt;/strong&gt; 
-  &lt;ul&gt; 
-   &lt;li&gt;The Quick agent orchestrates the conversation.&lt;/li&gt; 
-   &lt;li&gt;The skills layer supplies routing, response rules, and domain context.&lt;/li&gt; 
-   &lt;li&gt;Spaces and knowledge bases hold discovery content.&lt;/li&gt; 
-   &lt;li&gt;Dashboards, datasets, and topics carry dataset instructions, which are returned on every query.&lt;/li&gt; 
-   &lt;li&gt;The Quick MCP connector, an OAuth confidential client, carries tool calls out of Quick.&lt;/li&gt; 
-  &lt;/ul&gt; &lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Identity and access:&lt;/strong&gt; The corporate IdP signs the user in once, with the gateway as the token audience.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Amazon Bedrock AgentCore Gateway:&lt;/strong&gt; 
-  &lt;ul&gt; 
-   &lt;li&gt;A request interceptor validates the token and applies rate limits.&lt;/li&gt; 
-   &lt;li&gt;AgentCore Identity exchanges the user token on behalf of the user for a backend-scoped token, using the gateway’s client credentials.&lt;/li&gt; 
-   &lt;li&gt;Amazon CloudWatch receives per-tool metrics.&lt;/li&gt; 
-  &lt;/ul&gt; &lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Insight providers:&lt;/strong&gt; Performance insights, customer insights, text-to-SQL, and partner and specialist tools on AgentCore Runtime, plus dashboard and dataset tools. The dashboard and dataset tools read Quick’s governed assets as the user, so trusted reporting stays inside the conversation.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;h2 id="prerequisites"&gt;Prerequisites&lt;/h2&gt; 
-&lt;p&gt;Before you connect AWS Quick to a remote MCP server, make sure you have the following in place:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;Administrator access to AWS Quick, so you can create a connector for your team.&lt;/li&gt; 
- &lt;li&gt;A reachable MCP server endpoint that exposes the tools you want to surface.&lt;/li&gt; 
- &lt;li&gt;An OAuth 2.0 configuration for that server when it serves business data, so the caller’s identity reaches the backend.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;h2 id="connecting-aws-quick-to-a-remote-mcp-server"&gt;Connecting AWS Quick to a remote MCP server&lt;/h2&gt; 
-&lt;p&gt;You can try this pattern today. From the Quick home page, choose &lt;strong&gt;More&lt;/strong&gt;, then &lt;strong&gt;Connectors&lt;/strong&gt;, then &lt;strong&gt;Create&lt;/strong&gt; for your team, and select &lt;strong&gt;Model Context Protocol&lt;/strong&gt;. Give the connector a name and description, supply your MCP server endpoint, and choose a connection type. On the authentication step, choose the scheme your server enforces. For anything touching business data, use OAuth 2.0 so the caller’s identity reaches your server, which we cover in the next section. Reserve the no-auth option for a test endpoint that exposes no business data. Publish the connector, wait a few minutes, and confirm it reports &lt;strong&gt;Ready&lt;/strong&gt;.&lt;/p&gt; 
-&lt;p&gt;From there, the connector is available to a Quick agent under its actions, alongside whatever knowledge sources you attach from a Quick space. That combination is what makes the experience feel unified rather than merely consolidated. The space supplies governed structured and unstructured data, and the MCP connector supplies your custom logic and remote agents, all in one conversation. Repeatable analyses can be saved as a flow, and multi-step pipelines can call your MCP action directly.&lt;/p&gt; 
-&lt;p&gt;One architectural decision worth making before you start. You can point Quick at a single MCP server, and for one tool that is the right choice. We started there and outgrew it. A client that talks directly to backends ends up holding routing logic, and every new backend caused five problems:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;A change on the client side.&lt;/li&gt; 
- &lt;li&gt;Another connection to another account, each with its own retry behavior.&lt;/li&gt; 
- &lt;li&gt;Another authentication type to implement.&lt;/li&gt; 
- &lt;li&gt;Identity configured separately in one more place.&lt;/li&gt; 
- &lt;li&gt;Observability that had to be reconciled by hand.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;AgentCore Gateway between the client and the backends removes all five. If you expect a second backend, start with the AgentCore Gateway.&lt;/p&gt; 
-&lt;h2 id="delivering-domain-context-you-can-trust"&gt;Delivering domain context you can trust&lt;/h2&gt; 
-&lt;p&gt;An MCP server hands a client a set of tools with input and output contracts. It does not tell that client what “attainment” means in your revenue domain, that a particular flag must be filtered to avoid double-counting, or that your organization sorts hierarchy levels in a non-obvious order. That knowledge lives with domain owners. Without a reliable delivery mechanism, the agent produces answers that are structurally valid and factually wrong.&lt;/p&gt; 
-&lt;p&gt;We learned two lessons here.&lt;/p&gt; 
-&lt;h3 id="put-correctness-rules-where-delivery-is-guaranteed"&gt;Put correctness rules where delivery is guaranteed&lt;/h3&gt; 
-&lt;p&gt;Our business rules were written by subject-matter experts, business intelligence engineers, and finance partners, as wiki pages and PDF guides, because that is how the rules were already maintained. We ingested those documents into a knowledge base connected to the agent, and assumed the agent would apply its contents as rules. It treated them as optional reference material.&lt;/p&gt; 
-&lt;p&gt;One revenue dataset has a flag that must be filtered out to avoid double-counting a planning figure. The rule was documented and it was in the ingested content. But ingestion splits a document into chunks and spreads them across a vector index, and for some user phrasings the chunk containing that rule was not retrieved. The system returned a doubled number.&lt;/p&gt; 
-&lt;p&gt;We stopped treating correctness rules as retrievable content. AWS Quick gives several ways to attach context to a resource, and they differ in how reliably the context reaches the model. Ordered from most to least reliable:&lt;/p&gt; 
-&lt;ol type="1"&gt; 
- &lt;li&gt;&lt;strong&gt;Dataset custom instructions.&lt;/strong&gt; The dataset owner attaches these directly to the dataset, and they are returned with the dataset metadata on every query, with no retrieval step. Every rule that can produce a wrong number goes here.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Skill files.&lt;/strong&gt; These load deterministically once routing selects a domain. They hold interpretation guidance that applies across tools, such as how to present a variance or which hierarchy order to use. They route to a specific tool based on question intent and keywords, then synthesize a cohesive response.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Knowledge base.&lt;/strong&gt; This is retrieved by similarity and suits discovery: which dashboard covers a topic, what a program is, or where to find more detail.&lt;/li&gt; 
-&lt;/ol&gt; 
-&lt;p&gt;The test: if missing a rule would produce a wrong number, attach it to the resource. Discovery content goes in the knowledge base.&lt;/p&gt; 
-&lt;h3 id="separate-interpretation-from-execution"&gt;Separate interpretation from execution&lt;/h3&gt; 
-&lt;p&gt;Our early skill files combined two different jobs in a single file. The first was &lt;em&gt;interpretation&lt;/em&gt;: definitions, rules, and guidance that help the agent understand a forecast question. The second was &lt;em&gt;execution&lt;/em&gt;: a fixed sequence of steps that produces a final response, with every section generated and an export at the end.&lt;/p&gt; 
-&lt;p&gt;Execution steps run regardless of what the user meant, and the file’s triggers were broad single words such as “forecast”, “revenue”, and “pipeline”. Casual questions got captured by the full pipeline. A regional leader asking “how’s the forecast looking?” received a multi-section report and an export prompt instead of a paragraph. When heavy processing captures casual questions, users stop asking them.&lt;/p&gt; 
-&lt;p&gt;We split every file that did both jobs into two artifacts:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;Context files&lt;/strong&gt; hold definitions and rules. They load whenever routing reaches the domain, and they inform the agent, which then decides how much to deliver. A quick question gets the relevant metrics, one trend, and a paragraph.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Workflow files&lt;/strong&gt; hold a deterministic sequence that produces a complete deliverable. They run only on explicit intent, such as “prepare my business review” or “examine in detail.” Detailed examinations are opt-in.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;Before anyone writes a skill file, they decide whether it holds context or a workflow. A file that does both becomes two files. Three signs that a file has drifted into doing both:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;Trigger lists made of broad single words that capture general traffic.&lt;/li&gt; 
- &lt;li&gt;Conditional branching inside what is supposed to be a deterministic pipeline.&lt;/li&gt; 
- &lt;li&gt;Output whose shape changes with the complexity of the question.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;h2 id="data-access-and-identity-at-every-hop"&gt;Data access and identity at every hop&lt;/h2&gt; 
-&lt;p&gt;Every backend enforces row-level security. A regional manager sees their region, a seller sees their territory, an executive sees the whole organization. The dashboards and datasets have done this correctly for years. All of it rests on the source knowing for certain who is asking, and putting a gateway in the middle puts that certainty at risk.&lt;/p&gt; 
-&lt;h3 id="two-shortcuts-we-didnt-take"&gt;Two shortcuts we didn’t take&lt;/h3&gt; 
-&lt;p&gt;The first shortcut is to have the gateway call each backend with its own credentials and pass the user’s details in a header. We rejected it for two reasons:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;It is impersonation.&lt;/strong&gt; The gateway asserts an identity it cannot prove, so anyone holding its credentials can read another user’s data.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;The audit trail is half empty.&lt;/strong&gt; It shows whose data was read, but not which app the request came from.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;The second shortcut is to forward the user’s token unchanged. That token was issued for the gateway, so every backend would need to skip its audience check. A backend that received it could then reuse it to call the gateway, or another backend, as that user. The MCP specification &lt;a href="https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices#token-passthrough" target="_blank" rel="noopener"&gt;forbids this &lt;em&gt;token passthrough&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt; 
-&lt;h3 id="verifiable-identity-at-every-hop-with-agentcore-identity"&gt;Verifiable identity at every hop with AgentCore Identity&lt;/h3&gt; 
-&lt;p&gt;Instead, every hop carries a short-lived token signed by the IdP. The gateway uses &lt;a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore Identity&lt;/a&gt;, a capability of Amazon Bedrock AgentCore, to exchange tokens using standard &lt;a href="https://datatracker.ietf.org/doc/html/rfc8693" target="_blank" rel="noopener"&gt;OAuth 2.0 token exchange (RFC 8693)&lt;/a&gt; in on-behalf-of (OBO) mode. An eligible IdP can fill this role. The AWS &lt;a href="https://aws.amazon.com/blogs/machine-learning/implement-on-behalf-of-token-exchange-for-multi-tenant-agents-with-amazon-bedrock-agentcore-gateway/" target="_blank" rel="noopener"&gt;on-behalf-of implementation guide&lt;/a&gt; walks through an example with Okta.&lt;/p&gt; 
-&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
- &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/22240-2.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/22240-2.png" alt="Sequence diagram of the single sign-in and per-call token exchange, where the gateway swaps the user’s token for one scoped to the target backend" width="800"&gt;&lt;/a&gt;
- &lt;p class="wp-caption-text"&gt;Figure 2: The user signs in once, and on every tool call the gateway exchanges the user’s token for one scoped to the target backend so the user’s identity stays in the token the whole way&lt;/p&gt;
-&lt;/div&gt; 
-&lt;ol type="1"&gt; 
- &lt;li&gt;&lt;strong&gt;Sign in once (steps 1–4).&lt;/strong&gt; AWS Quick sends the user to the IdP with a sign-in request that names the gateway (an OAuth 2.0 resource indicator). The user signs in with corporate single sign-on (SSO) and approves a one-time consent screen. Quick receives a token for the gateway.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Check the caller (steps 5–6).&lt;/strong&gt; The gateway validates the token’s signature, issuer, audience, and expiry. It then applies a per-user rate limit and attaches the verified caller to the request.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Exchange the token (steps 7–10).&lt;/strong&gt; AgentCore Identity, authenticating as the gateway, trades the user’s token for one scoped to the target backend. The IdP agrees only if two things hold: the backend’s owner has approved the gateway, and the user is allowed to use that backend.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Enforce access (steps 11–14).&lt;/strong&gt; The backend validates the new token and applies custom data authorizations using row-level security for the user.&lt;/li&gt; 
-&lt;/ol&gt; 
-&lt;table border="1px" width="100%" cellpadding="10px"&gt; 
- &lt;tbody&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;&lt;strong&gt;Token&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;Audience (&lt;code&gt;aud&lt;/code&gt;)&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;User (&lt;code&gt;sub&lt;/code&gt;)&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;Acting apps (&lt;code&gt;act&lt;/code&gt;)&lt;/strong&gt;&lt;/td&gt; 
-   &lt;td&gt;&lt;strong&gt;Lifetime&lt;/strong&gt;&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Gateway Token&lt;/td&gt; 
-   &lt;td&gt;The Gateway&lt;/td&gt; 
-   &lt;td&gt;User&lt;/td&gt; 
-   &lt;td&gt;AWS Quick&lt;/td&gt; 
-   &lt;td&gt;15 minutes&lt;/td&gt; 
-  &lt;/tr&gt; 
-  &lt;tr&gt; 
-   &lt;td&gt;Backend Token&lt;/td&gt; 
-   &lt;td&gt;The Target Backend&lt;/td&gt; 
-   &lt;td&gt;User&lt;/td&gt; 
-   &lt;td&gt;The Gateway, for AWS Quick&lt;/td&gt; 
-   &lt;td&gt;15 minutes&lt;/td&gt; 
-  &lt;/tr&gt; 
- &lt;/tbody&gt; 
-&lt;/table&gt; 
-&lt;p&gt;Keeping the tool catalog fresh. The gateway answers &lt;strong&gt;which tools exist?&lt;/strong&gt; from a cached catalog. It fills the cache with its own machine identity, using the OAuth 2.0 client credentials grant, whenever a backend is added or changed and on a set interval. The machine token carries no user and is used only to list tools.&lt;/p&gt; 
-&lt;div style="width: 810px" class="wp-caption alignnone"&gt;
- &lt;a href="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-3.png" target="_blank" rel="noopener"&gt;&lt;img src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-3.png" alt="Diagram of the gateway refreshing its tool catalog with a machine identity token, with no user and no user data involved" width="800"&gt;&lt;/a&gt;
- &lt;p class="wp-caption-text"&gt;Figure 3: The gateway refreshes its tool catalog with a machine token, with no user involved and no user data read&lt;/p&gt;
-&lt;/div&gt; 
-&lt;p&gt;&lt;strong&gt;What this design gives you:&lt;/strong&gt;&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;Identity is proven, not claimed.&lt;/strong&gt; The IdP signs every token. The gateway asks for one fixed audience per backend. The IdP issues tokens only for backends whose owners approved the gateway, and each backend rejects tokens issued for another audience.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;Backends keep their existing token validation.&lt;/strong&gt; Each backend’s owner approves the gateway’s access so it can list their tools.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;No secrets on user devices.&lt;/strong&gt; The Quick connector is a confidential client, and its secret stays inside the Quick service.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;A two-part audit trail.&lt;/strong&gt; &lt;code&gt;sub&lt;/code&gt; says whose data it was, and &lt;code&gt;act&lt;/code&gt; says which applications acted for the user.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;On latency: The token exchange adds a single identity provider round trip, p90 of 60–70 milliseconds on the first request. Exchanged tokens are cached per user and audience, so every subsequent request inside the token lifetime adds nothing. Our budget for the gateway was under one second of added latency for routing and authorization.&lt;/p&gt; 
-&lt;h2 id="governance-keeping-the-tool-surface-small"&gt;Governance: Keeping the tool surface small&lt;/h2&gt; 
-&lt;p&gt;Our firmest governance rule: add a tool only for a new retrieval mechanism. New experiences are composed in the skills layer, and existing tools widen their data coverage instead of splitting into new tools.&lt;/p&gt; 
-&lt;p&gt;Teams request tools shaped to individual use cases. Each added tool creates overlapping descriptions and lowers routing accuracy for users.&lt;/p&gt; 
-&lt;h2 id="being-explicit-about-the-boundary-of-the-source-of-truth"&gt;Being explicit about the boundary of the source of truth&lt;/h2&gt; 
-&lt;p&gt;One practice improved trust more than an accuracy change: we tell users, directly in responses and in enablement material, what each source is authoritative for and what it is not. When users cannot tell which system is canonical, every disagreement between two numbers becomes a trust problem. We treat unclear authority over a number as a defect.&lt;/p&gt; 
-&lt;h2 id="results-and-impact"&gt;Results and impact&lt;/h2&gt; 
-&lt;p&gt;The capabilities behind the single endpoint are the three from the prior posts, each now surfaced as a tool inside the same MCP gateway instead of a separate destination. This MCP serves 35,000 active users, from the chief executive down to regional managers and account managers, and cut business review prep from hours to minutes.&lt;/p&gt; 
-&lt;p&gt;The protocol layer added three outcomes.&lt;/p&gt; 
-&lt;p&gt;Users stopped choosing. They ask, and the right backend answers.&lt;/p&gt; 
-&lt;p&gt;Onboarding collapsed. Before the gateway, adding a backend meant a client-side code change plus a client update pushed to every user. After onboarding to Quick Desktop behind an MCP, it takes one trust approval and one configuration value, without a code change, a client update, or an authorization migration. We went from 14 connectors down to one.&lt;/p&gt; 
-&lt;p&gt;The build was small. The gateway layer took 31 engineering days across infrastructure, authorization, observability, and testing, excluding security review.&lt;/p&gt; 
-&lt;p&gt;To see what that adds up to for a user, picture a regional sales leader prepping for a territory review, with four questions and one conversation to answer all of them.&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;&lt;strong&gt;“How did the region perform against plan last week?”&lt;/strong&gt; The router sees a performance narrative question, reaches the performance insights tool, and returns the governed narrative for the leader’s span of control, already filtered to their scope because their identity traveled with the request.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;“How is my account (account name) doing?”&lt;/strong&gt; This is a customer depth question. It routes to the customer insights tool, which fans out across the knowledge graph, precomputed metrics, and external signals in parallel, returning a synthesized picture in under 30 seconds.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;“Give me the exact year-over-year revenue for (account name), broken out by service line.”&lt;/strong&gt; That is a precision question with a filter nobody templated. It routes to the text-to-SQL tool, and the generated query comes back alongside the number so the leader can verify the source table.&lt;/li&gt; 
- &lt;li&gt;&lt;strong&gt;“What is our pipeline coverage?”&lt;/strong&gt; There is already a dashboard for this that the leader trusts, so the right move is not to recompute it. The dashboard tool finds the sheet and returns the existing chart.&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;Four questions, four different backends, one conversation. The leader named no system, and the exchange took a few minutes rather than the half hour it used to.&lt;/p&gt; 
-&lt;p&gt;What users are saying. The feedback that follows is anonymized by role.&lt;/p&gt; 
-&lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;“One of the biggest things I discovered this year completely shifted our strategy and focus, and I don’t think I would have been able to discover this if I hadn’t had access to this data through Quick.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt; 
-&lt;p&gt;— Senior sales manager&lt;/p&gt; 
-&lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;“I would say that I am saving five to 10 hours a week.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt; 
-&lt;p&gt;— District manager&lt;/p&gt; 
-&lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;“I use AWS Insights MCP almost four hours in a day because it’s become my go-to data extraction. The query-writing part has gone to the MCP.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt; 
-&lt;p&gt;— Sales operations analyst&lt;/p&gt; 
-&lt;blockquote&gt;
- &lt;p&gt;&lt;em&gt;“Those are data points I wouldn’t have been able to get to easily if I didn’t have Insights.”&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt; 
-&lt;p&gt;— Partner territory manager&lt;/p&gt; 
-&lt;h2 id="lessons-learned"&gt;Lessons learned&lt;/h2&gt; 
-&lt;p&gt;Treat distribution as a product with its own architecture and owner. We first treated it as integration glue, which cost several weeks of development and adoption work per new tool.&lt;/p&gt; 
-&lt;p&gt;Put correctness rules where delivery is guaranteed. Attach them to the resource, and use retrieval for discovery only. Apply the same discipline to the tool surface: add tools only for new retrieval mechanisms.&lt;/p&gt; 
-&lt;p&gt;Choose a secure auth model on day one. With header-based auth, anyone who can set the header can impersonate a user. It blocks data-level authorization and tracing actions to the user and their consent. Moving off it later is slow, because every downstream integration must migrate together.&lt;/p&gt; 
-&lt;h2 id="what-comes-next"&gt;What comes next&lt;/h2&gt; 
-&lt;p&gt;Three directions are underway.&lt;/p&gt; 
-&lt;p&gt;Agent-to-agent invocation is the biggest capability the current design unlocks. The identity model already supports it, and we chose the token chaining pattern partly because it extends cleanly to this.&lt;/p&gt; 
-&lt;p&gt;Semantic search over tool descriptions at the gateway will simplify intent-based routing in the skills layer. The current approach works at our tool count today and will create scaling challenges as the number of tools grows.&lt;/p&gt; 
-&lt;p&gt;Proactive anomaly surfacing. Both the performance and customer insights tools are moving from answering questions to surfacing anomalies unprompted, triggered by business calendars and live data changes. Quick already supports scheduled and proactive agents and can push digests. A protocol layer then delivers those notifications to people inside the tools they already use rather than adding one more place to check.&lt;/p&gt; 
-&lt;h2 id="conclusion"&gt;Conclusion&lt;/h2&gt; 
-&lt;p&gt;This post is the next in the series. The ones before it describe how to build good analytics agents, each covering one tool behind the single endpoint:&lt;/p&gt; 
-&lt;ul&gt; 
- &lt;li&gt;Performance insights tool: &lt;a href="https://aws.amazon.com/blogs/machine-learning/how-aws-smgs-uses-an-ai-powered-conversational-assistant-to-transform-business-management-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener"&gt;How AWS SMGS uses an AI-powered conversational assistant to transform business management with Amazon Bedrock AgentCore&lt;/a&gt;&lt;/li&gt; 
- &lt;li&gt;Customer insights tool: &lt;a href="https://aws.amazon.com/blogs/machine-learning/build-unified-intelligence-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener"&gt;Build unified intelligence with Amazon Bedrock AgentCore&lt;/a&gt;&lt;/li&gt; 
- &lt;li&gt;Text-to-SQL tool: &lt;a href="https://aws.amazon.com/blogs/machine-learning/text-to-sql-solution-powered-by-amazon-bedrock/" target="_blank" rel="noopener"&gt;Text-to-SQL solution powered by Amazon Bedrock&lt;/a&gt;&lt;/li&gt; 
-&lt;/ul&gt; 
-&lt;p&gt;This post described the layer that makes those sources usable: a protocol contract, a token exchange, a routing configuration, a set of files that teach a model what a business term means, and the discipline to keep the tool surface small.&lt;/p&gt; 
-&lt;p&gt;If you have dashboards your users trust and AI they cannot find, you already have this problem, whether it has shown up as a complaint yet. The pattern is available today. Expose your agents as MCP servers. Expose your existing dashboards and datasets as tools next to them. Put a gateway in front so your client does not learn their addresses. Deliver domain context where delivery is guaranteed, not just likely. Carry user identity in a signed token so data access stays enforced at every hop. Register the result as a connector in AWS Quick, and your users get one conversation instead of a directory of destinations. To set this up in your own environment, see the &lt;a href="https://docs.aws.amazon.com/quicksight/latest/user/what-is-amazon-quicksight.html" target="_blank" rel="noopener"&gt;AWS Quick documentation&lt;/a&gt; for connector setup and the &lt;a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noopener"&gt;Amazon Bedrock AgentCore documentation&lt;/a&gt; for the gateway and identity flow.&lt;/p&gt; 
-&lt;p&gt;In our experience, the hardest problems in enterprise agentic AI are identity propagation, reliable context delivery, and a small tool surface. Incidents originate there, and those problems decide adoption.&lt;/p&gt; 
-&lt;h3 id="acknowledgments"&gt;Acknowledgments&lt;/h3&gt; 
-&lt;p&gt;Building AWS Insights MCP was a cross-team effort, and it would not have come together without the people listed here.&lt;/p&gt; 
-&lt;p&gt;Thank you to &lt;a href="https://www.linkedin.com/in/sujit-narapareddy/" target="_blank" rel="noopener"&gt;Sujit Narapareddy&lt;/a&gt; (Director, AWS Insights), &lt;a href="https://www.linkedin.com/in/normanbraddock/" target="_blank" rel="noopener"&gt;Norman Braddock&lt;/a&gt; (Sr.&amp;nbsp;Manager, Product Management – Tech), and &lt;a href="https://www.linkedin.com/in/aizazmanzar/" target="_blank" rel="noopener"&gt;Aizaz Manzar&lt;/a&gt; (Director of Product Engineering) for their executive sponsorship and guidance.&lt;/p&gt; 
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/salok19/" target="_blank" rel="noopener"&gt;Alok Singh&lt;/a&gt; (Software Development Engineer III), &lt;a href="https://www.linkedin.com/in/ravichandra-meka/" target="_blank" rel="noopener"&gt;Sai Meka&lt;/a&gt; (Machine Learning Engineer), &lt;a href="https://www.linkedin.com/in/jaysoncarter/" target="_blank" rel="noopener"&gt;Jayson Carter&lt;/a&gt; (Sr.&amp;nbsp;Machine Learning Engineer), &lt;a href="https://www.linkedin.com/in/aswinpvenugopalan/" target="_blank" rel="noopener"&gt;Aswin Palliyali Venugopalan&lt;/a&gt; (Manager III, Data Engineering), &lt;a href="https://www.linkedin.com/in/varunmaduri/" target="_blank" rel="noopener"&gt;Varun Maduri&lt;/a&gt; (Software Development Manager), &lt;a href="https://www.linkedin.com/in/billtran236/" target="_blank" rel="noopener"&gt;Bill Tran&lt;/a&gt; (Data Engineer II), and &lt;a href="https://www.linkedin.com/in/anandprak/" target="_blank" rel="noopener"&gt;AnandPrakash Prabhakaran&lt;/a&gt; (Technical Program Manager) designed and delivered the gateway, identity, and infrastructure layers.&lt;/p&gt; 
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/monicajain27/" target="_blank" rel="noopener"&gt;Monica Jain&lt;/a&gt; (Sr.&amp;nbsp;Product Manager – Tech), &lt;a href="https://www.linkedin.com/in/tyler-durand-tech/" target="_blank" rel="noopener"&gt;Tyler Durand&lt;/a&gt; (Analytics &amp;amp; Insights Lead), &lt;a href="https://www.linkedin.com/in/bhaktir/" target="_blank" rel="noopener"&gt;Bhakti Raichura&lt;/a&gt; (Analytics &amp;amp; Insights Lead), &lt;a href="https://www.linkedin.com/in/chiragpatel939/" target="_blank" rel="noopener"&gt;Chirag Patel&lt;/a&gt; (Product Manager III – Tech), and &lt;a href="https://www.linkedin.com/in/daniel-d-166589123/" target="_blank" rel="noopener"&gt;Daniel Dogbey&lt;/a&gt; (Software Development Engineer II) built the skills, orchestration, and dashboard routing layer.&lt;/p&gt; 
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/anushathatipelli/" target="_blank" rel="noopener"&gt;Anusha Thatipelli&lt;/a&gt; (Product Manager III – Tech), &lt;a href="https://www.linkedin.com/in/aashka-pala-shah-658646114/" target="_blank" rel="noopener"&gt;Aashka Pala&lt;/a&gt; (Product Manager III – Tech), &lt;a href="https://www.linkedin.com/in/monicajain27/" target="_blank" rel="noopener"&gt;Monica Jain&lt;/a&gt; (Sr.&amp;nbsp;Product Manager – Tech), &lt;a href="https://www.linkedin.com/in/chandanasrinivas93/" target="_blank" rel="noopener"&gt;Chandana Srinivas&lt;/a&gt; (Analytics and Insights Lead), and &lt;a href="https://www.linkedin.com/in/matheus-cachoeira-48a14616a/" target="_blank" rel="noopener"&gt;Matheus Cachoeira&lt;/a&gt; (Sr.&amp;nbsp;Product Manager – Tech) built the performance, customer, and text-to-SQL tools behind it.&lt;/p&gt; 
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/yuluhuang/" target="_blank" rel="noopener"&gt;Yulu Huang&lt;/a&gt; (Sr.&amp;nbsp;Product Manager – Tech), &lt;a href="https://www.linkedin.com/in/soumita-das-a30986147/" target="_blank" rel="noopener"&gt;Soumita Das&lt;/a&gt; (Data Engineer), and &lt;a href="https://www.linkedin.com/in/chris-corcoran-4705b833/" target="_blank" rel="noopener"&gt;Chris Corcoran&lt;/a&gt; (Reliability Engineering Leader) built the testing, evaluation, and feedback tooling.&lt;/p&gt; 
-&lt;p&gt;&lt;a href="https://www.linkedin.com/in/shanzaraza/" target="_blank" rel="noopener"&gt;Shanza Raza&lt;/a&gt; (Business Operations Manager) and &lt;a href="https://www.linkedin.com/in/fernanda-vidal-07826978/" target="_blank" rel="noopener"&gt;Fernanda Cunha&lt;/a&gt; (Senior Engagement Manager) led enablement, Train the Trainer, and launch communications.&lt;/p&gt; 
-&lt;hr style="width: 100%"&gt; 
-&lt;h2&gt;About the authors&lt;/h2&gt; 
-&lt;footer&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-4.jpg" alt="Monica Jain" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Monica Jain&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Monica is a Senior Technical Product Manager at AWS Global Sales, driving AI-powered sales intelligence at scale. She leads the development of generative AI and ML-powered data products, including knowledge graphs, AI-augmented analytics, natural language query systems, and recommendation engines, that improve seller productivity and decision-making and give AWS executives and sellers worldwide real-time access to insights.&lt;/p&gt; 
- &lt;/div&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-5.jpg" alt="Sarita Maharia" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Sarita Maharia&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Sarita is a Senior Manager, Product at AWS, driving executive-grade, AI-powered analytics at scale. She led the vision, architecture, and delivery of the insights tool that transformed how AWS leadership makes data-driven decisions, moving the organization from static, manual reporting to dynamic, real-time insights. Leading product and engineering teams, she brought this tool to thousands of users worldwide, from front-line sellers to senior executives.&lt;/p&gt; 
- &lt;/div&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-6.jpg" alt="Akhand Singh" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Akhand Singh&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Akhand is Head of Data Engineering at AWS, leading the data engineering foundation behind AWS Insights. His teams build and operate the pipelines and data systems that power AI-augmented analytics across the Sales, Marketing and Global Services organization.&lt;/p&gt; 
- &lt;/div&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-7.jpg" alt="Alok Singh" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Alok Singh&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Alok is a Senior Software Development Engineer at AWS SMGS, specializing in scalable infrastructure, web services, and AI/ML solutions. With 12+ years of experience, he has architected production-grade systems including an end-to-end ML tool on Amazon SageMaker, agentic AI solutions for AWS sales teams, and a high-scale billing system. His expertise spans distributed systems, cloud architecture, and generative AI.&lt;/p&gt; 
- &lt;/div&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-8.jpg" alt="Sai Meka" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Sai Meka&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Sai is a Machine Learning Engineer at Amazon with 8+ years of experience in AI/ML across multiple industries. He builds scalable, production-grade cloud architectures spanning distributed NLP systems, agentic solutions, MCP architectures, and real-time ML scoring pipelines.&lt;/p&gt; 
- &lt;/div&gt; 
- &lt;div class="blog-author-box" style="padding-top: 2.0em"&gt; 
-  &lt;div class="blog-author-image" style="margin-right: 1.0em"&gt;
-   &lt;img loading="lazy" class="alignnone size-full" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-22240-9.jpg" alt="Shekhar Kopuri" width="100" height="133"&gt;
-  &lt;/div&gt; 
-  &lt;h3 class="lb-h4"&gt;Shekhar Kopuri&lt;/h3&gt; 
-  &lt;p style="overflow: hidden"&gt;Shekhar is Sr.&amp;nbsp;Manager Product, responsible for AI, Business Intelligence, Reporting and Data experiences based on structured data in AWS Quick. Prior to this role, Shekhar led engineering teams that built many analytical experiences in AWS Quick Sight.&lt;/p&gt; 
- &lt;/div&gt; 
-&lt;/footer&gt;</content:encoded>
-					
-		
-		
-			</item>
 	</channel>
 </rss>
 
@@ -4335,7 +4258,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 	<atom:link href="https://azure.microsoft.com/en-us/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://azure.microsoft.com/en-us/blog/</link>
 	<description>Get the latest Azure news, updates, and announcements from the Azure blog. From product updates to hot topics, hear from the Azure experts.</description>
-	<lastBuildDate>Wed, 09 Dec 2026 17:14:08 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 22:11:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -4351,189 +4274,6 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 	<height>32</height>
 </image> 
 	<item>
-		<title>Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</title>
-		<link>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/</link>
-					<comments>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/#respond</comments>
-		
-		<dc:creator><![CDATA[Maneesh Sah]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-				<category><![CDATA[Storage]]></category>
-		<category><![CDATA[AI]]></category>
-		<guid isPermaLink="false">https://azure.microsoft.com/en-us/blog/?p=55747</guid>
-
-					<description><![CDATA[<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>
-<p>The post <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><em>A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.</em></p>
-
-
-
-<p class="wp-block-paragraph">For years, Azure Storage<a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" target="_blank" rel="noopener"></a> has been the file system of Azure, the world’s computer. Now, as AI agents and inference workloads take off, it is also becoming the memory for AI. Agents are stateless, so storage holds the context, state, and knowledge that models and agents rely on to reason and act. At Microsoft Ignite 2026, we introduced the <a href="https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/" target="_blank" rel="noopener"><strong>Azure AI core</strong></a>: a co-engineered foundation in which silicon, compute, storage, and networking work together to improve agent performance, efficiency, security, and control. Storage is a critical part of that system and Ignite this year was one of our strongest showings yet for Azure Storage in terms of innovations, reflecting our commitment to work closely with customers and deliver purpose-built storage shaped by our experience with leading AI labs.</p>
-
-
-
-<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-ac48c7d9 wp-block-buttons-is-layout-flex">
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://azure.microsoft.com/en-us/products/category/storage" target="_blank" rel="noopener noreferrer">Learn more about Azure Storage tools and products</a></div>
-</div>
-
-
-
-<p class="wp-block-paragraph">Before we dive into our latest innovations, it&#8217;s worth clarifying who we are building for. Azure Storage offers block, object, and file storage products for three generations of workloads, and each ask more of storage than the one before. Mission-critical applications, such as databases, virtual machines (VM), and backups, put reliability first. Cloud-native and data platforms, such as data lakes, lakehouse analytics, and HPC, have many engines working across shared data. AI, including training, retrieval, agent memory and state, and inference, is the newest and most demanding. The diagram below shows what each demand of storage.</p>
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a80428&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a80428" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" alt="Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads." src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp" alt='Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads.' class="wp-image-55794 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-768x432.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-300x169.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-809x455.webp 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads.webp 1280w" data-orig-alt="Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads." src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button></figure>
-
-
-
-<p class="wp-block-paragraph">These demands stack up rather than replace one another. AI adds new requirements on top of what mission-critical and cloud-native workloads already need, so we start with AI, where the demands are changing fastest, and then cover cloud-native and mission-critical workloads.</p>
-
-
-
-<h2 id="azure-storage-powers-ai-training-inference-and-agents" class="wp-block-heading">Azure Storage powers AI training, inference, and agents </h2>
-
-
-
-<p class="wp-block-paragraph">AI adds new storage demands at every stage of its lifecycle, on top of the resilience, scale, and performance that mission-critical and cloud-native workloads already need. Training and fine-tuning require throughput and capacity for datasets and checkpoints. Inference requires fresh enterprise data and low-latency retrieval. Agents add durable requirements: context, memory, artifacts, runtime state, and auditable logs. Our investments focus on three priorities: feeding GPUs at scale, fast access to enterprise data, and durable memory and state for agents.</p>
-
-
-
-<p class="wp-block-paragraph">Let&#8217;s start with high throughput to maximize your GPUs. <a href="https://aka.ms/BlobStorageTurboTier" target="_blank" rel="noopener"><strong>Azure Blob Storage Turbo</strong> <strong>Tier</strong></a>, in preview, brings SSD-backed performance to a<strong> <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview" target="_blank" rel="noopener">standard general-purpose v2</a></strong> account with the same API, endpoint, and namespace. Smart placement keeps active data on flash, tiers cooling data to lower-cost HDD-backed storage, with no transaction charges on Turbo data. We are the only cloud provider offering high throughput, low latency, and cost-efficient tiering in a single storageaccount namespace to support a spectrum of AI workloads.</p>
-
-
-
-<p class="wp-block-paragraph">To move data to GPUs with less overhead, <a href="https://aka.ms/bloboverrdmapreview" target="_blank" rel="noopener"><strong>Blob over RDMA</strong></a> Preview, provides a direct path from storage to GPU memory, host memory, or attached NVMe. Azure Blob Storage is the first hyperscale cloud object storage to support NVIDIA GPU Direct Storage<strong>.</strong> In internal testing, it used upto 95% less CPU per gigabyte transferred and delivered up to six times faster transfer, while preserving familiar Blob control APIs. Paired with Blob Turbo, Blob over RDMA boosts performance even further.</p>
-
-
-
-<p class="wp-block-paragraph">Next is fast and secure access to enterprise data. With <a href="https://aka.ms/BlobAcceleratedListing" target="_blank" rel="noopener"><strong>accelerated listing</strong></a>, List Blobs operations with Apache Arrow, are now up to 25 times faster with up to 15 times lower client CPU. <strong><a href="https://aka.ms/sessionauthblog" target="_blank" rel="noopener noreferrer">Session-based authentication</a></strong>, in preview, enables short-lived, scoped sessions for least privilege access for AI retrieval and agentic workloads with repeated read requests. <a href="https://aka.ms/storage/userboundudsasblog" target="_blank" rel="noopener"><strong>User-bound user delegation SAS</strong></a>, now generally available (GA), benefits delegated access scenarios, where an agent is granted time-bound access only for data that it is allowed to access. Recent <a href="https://aka.ms/storage/defenderimprovementsblog" target="_blank" rel="noopener"><strong>Microsoft Defender for Storage</strong></a> improvements targets on-demand malware scanning, and built-in automated remediation, so threats to data-intensive AI workloads are caught and contained sooner. </p>
-
-
-
-<p class="wp-block-paragraph">Inference needs data close to compute. When inference endpoints scale out, each new GPU node can pull the same model weights from remote storage, leaving GPUs idle. <a href="https://aka.ms/StorageDACS" target="_blank" rel="noopener"><strong>Distributed Accelerator for Cloud Storage</strong></a>, a new open-source cache for Kubernetes, pools node-local NVMe into a shared acceleration tier while Blob remains the durable source of truth. With BlobFuse, in preview, new replicas and restarted nodes reuse cached model weights; in a measured scenario, model fetch time dropped from 55 to 16.3 seconds, 3.38 times faster. Context caching lets agents reuse context instead of recomputing it in a key-value (KV) cache on local NVMe. In a demo with a 64K shared prefix, time to first token dropped 16 times and token throughput rose 10 times.</p>
-
-
-
-<p class="wp-block-paragraph">Finally, agents need memory and state that outlasts a session. <a href="https://devblogs.microsoft.com/azure-sdk/using-azure-blob-storage-as-a-durable-filesystem-for-langchain-deep-agents-2/" target="_blank" rel="noopener"><strong>AzureBlobBackend for LangChain Deep Agents</strong></a>, in preview, and Blob mounts in Azure Container Apps Sandboxes, now generally available, let agents persist plans, memories, and outputs so paused or failed work can resume. To manage this data, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/azure-storage-discovery-now-offers-advanced-capacity-insights/4563651" target="_blank" rel="noopener"><strong>Azure Storage Discovery</strong></a> adds advanced capacity insights in preview and egress details in general availability. Azure Storage Actions adds <a href="https://learn.microsoft.com/en-us/azure/storage-actions/storage-tasks/storage-task-mock-run" target="_blank" rel="noopener noreferrer"><strong>Mock Run</strong></a>, now generally available, to preview a task’s impact before changing data.</p>
-
-
-
-<p class="wp-block-paragraph">For customers who prefer familiar POSIX protocol for training and fine-tuning workloads, <a href="https://aka.ms/AMLFSScale" target="_blank" rel="noopener"><strong>Azure Managed Lustre</strong></a> provides namespace scale and fast paths into memory. It now supports up to 120 PiB in one namespace and up to 2.5 TB/s (~5x the previous limits). Online expansion is generally available, so customers can grow capacity while the file system stays mounted, and rebalancing and first-class Azure Kubernetes Service (AKS) support are in preview. In MLPerf Storage v3.0, it delivered 642 GiB/s of checkpoint write, and 490 GiB/s of recovery read, first in public cloud checkpoint bandwidth.</p>
-
-
-
-<h2 id="scaling-storage-for-cloud-native-applications-and-data-platforms" class="wp-block-heading">Scaling storage for cloud-native applications and data platforms</h2>
-
-
-
-<p class="wp-block-paragraph">Cloud-native applications and analytics platforms go beyond large single VMs or databases and have many compute engines that work across the same datasets. Here, requirements shift from single-system resilience to scale and sharing. Our investments focus on two priorities: scaling capacity and performance independently, enabling you to pay for what you need.</p>
-
-
-
-<p class="wp-block-paragraph">Two years ago, we launched Azure Elastic SAN, the first to bring the SAN model to the cloud. As more demanding applications move to Azure, <a href="http://aka.ms/ESANNextGenBlog" target="_blank" rel="noopener"><strong>Azure Elastic SAN Next Generation</strong></a> Preview is built to scale dynamically. Capacity and performance scale independently, so you add one without paying for the other. Quality of Service tiers let you reserve performance for critical applications, and thin provisioning with autoscale grows physical capacity only as data is written, so you can provision for tomorrow and pay for today. The architecture is designed to scale to 1 PiB, 4 million IOPS, and 160 GB/s of aggregate throughput per SAN.</p>
-
-
-
-<p class="wp-block-paragraph">Next, analytics on Azure now spans Microsoft Fabric, Azure Databricks, and Spark, with OneLake giving them a common place to work with data. Customer’s data should not have to move every time their compute changes. Azure Data Lake Storage (ADLS), built for big data analytics and the storage foundation under these engines, is designed around that idea. It is faster: <a href="https://techcommunity.microsoft.com/blog/analyticsonazure/optimize-selective-analytics-reads-in-azure-data-lake-storage-with-abfs-vectored/4564592" target="_blank" rel="noreferrer noopener"><strong>Vectored read</strong></a> in the ABFS driver merges nearby reads and fetches them in parallel, so Spark queries run faster. In Microsoft testing with a TPC-DS-derived workload, queries finished 9 to 12 percent faster, with 15 to 22 percent fewer read calls and 19 to 41 percent lower P99 latency where results vary by workload. It is open: your data stays in one copy, Azure Databricks can read data in OneLake, and ADLS Gen2 data can be shortcut into OneLake.</p>
-
-
-
-<h2 id="migrate-and-optimize-your-mission-critical-workloads-on-azure" class="wp-block-heading">Migrate and optimize your mission-critical workloads on Azure</h2>
-
-
-
-<p class="wp-block-paragraph">Mission-critical applications are the systems a business cannot afford to have slow or unavailable such as the databases behind Epic, SAP HANA, and other transactional systems. Our investments focus on strengthening resilience, delivering comprehensive business continuity and disaster recovery (BCDR) support, and scaling limits to match on-premises environments.</p>
-
-
-
-<p class="wp-block-paragraph">Let’s start with resilience. Azure Disks adds four new capabilities that make recovery faster, simpler, and safer for mission-critical workloads. <a href="https://aka.ms/MultiFDsWithinAZone" target="_blank" rel="noopener"><strong>Multiple storage fault domains</strong></a> within an availability zone, now in preview, let latency-sensitive applications keep their VMs in one zone while spreading VMs and disks across separate fault domains, so a single hardware failure no longer affects every VM. Instant <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/virtual-machines-create-restore-points" target="_blank" rel="noopener"><strong>access through VM restore points</strong></a>, now generally available lets Premium SSD v2 and Ultra Disk restores begin immediately while snapshot data copies in the background, so applications such as Epic can rebuild an environment instantly. Multi-disk crash-consistent snapshots, now in preview, capture all Premium SSD v2 and Ultra Disk disks attached to a VM together without guest-agent orchestration. <a href="https://aka.ms/ImmutableDiskSnapshots" target="_blank" rel="noopener"><strong>Immutable snapshots</strong></a>, also in preview, let you set a retention period that protects recovery points from accidental edits or deletion.</p>
-
-
-
-<p class="wp-block-paragraph">Next is scale. Many customers want to bring large NAS environments to Azure without redesigning them. <a href="https://aka.ms/AzureFilesScalePerformanceBlog" target="_blank" rel="noopener"><strong>Azure Files Scale Performance</strong></a>, in preview on SSD, raises each share to as much as 1 PiB (4x), 1 million IOPS (10x), and 20 GiB/s (2x), giving genomics, seismic processing, HPC, and AI inferencing workloads room to grow on a single namespace. <a href="https://aka.ms/AzureFilesNFSHDD" target="_blank" rel="noopener"><strong>NFS on Standard HDD</strong></a> Preview, brings low-cost storage for general purpose shares, and metadata caching for SMB shares, now GA, speeds logons and file opens for large virtual desktop populations. <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/enhanced-data-protection-for-azure-files/4563333" target="_blank" rel="noopener"><strong>Revert snapshot, Storage Mover replication across regions, and NFS vaulted backup</strong></a>, all in preview, simplify recovery. Microsoft Foundry and Microsoft Copilot connectors let agents use existing file shares, agents on AKS and Azure Container Apps keep files and state across sandbox sessions. For performance-sensitive workloads such as EDA, <a href="https://aka.ms/ANFExtraLV" target="_blank" rel="noopener"><strong>Azure NetApp Files</strong></a> large-volume breakthrough mode (GA), delivering up to 80 GiB/s per volume and 5,340 job sets (1.85x higher performance) in our latest EDA benchmark, with latency near flat at 0.54 ms. Extra-large volumes, in preview, reach 7.2 PiB with cool access.</p>
-
-
-
-<p class="wp-block-paragraph">Finally, creating value starts with knowing your data estate and where each workload belongs. In public preview, NAS assessment in <a href="https://aka.ms/AzureCatalystBlog" target="_blank" rel="noopener"><strong>Azure Catalyst</strong></a> (previously Azure Migrate) inventories Dell PowerScale/Isilon and NetApp ONTAP shares and compares readiness, right-sized configurations, and monthly costs for Azure Files, Azure Blob Storage, and, for NetApp sources, Azure NetApp Files. <a href="https://azure.microsoft.com/en-us/products/storage-mover" target="_blank" rel="noopener"><strong>Azure Storage Mover</strong></a> provides agentless migration from on-premises SMB, Google Cloud Storage, Oracle Cloud, S3-compatible storage, AWS S3, and Amazon FSx, preserving ACLs and timestamps. Partners extend migration support across file, object, SAN, and data lake estates, and the tooling comes at no extra cost.</p>
-
-
-
-<h2 id="storage-partners-for-migration-data-protection-and-ai" class="wp-block-heading">Storage partners for migration, data protection, and AI</h2>
-
-
-
-<p class="wp-block-paragraph">Every customer&#8217;s journey is different, so choice matters across migration and modernization, data protection, and AI infrastructure. Our partners bring familiar SAN and NAS experiences, cyber-resilient backup and recovery, data management, and AI-optimized solutions. At Ignite. <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/azure-native-commvault-cloud-is-now-generally-available/4573783" target="_blank" rel="noopener"><strong>Commvault</strong></a> became an Azure Native service in the Azure portal, VAST Data AI OS general availability on Azure, and Veeam Vault added an Archive Tier. If you are evaluating alternatives to on-premises NAS, SAN, or disk-based data protection <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/surviving-the-storage-apocalypse-with-everpure-cloud-azure-native/4573036" target="_blank" rel="noopener"><strong>Everpure</strong></a>, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/stop-paying-more-for-legacy-scale-out-nas-modernize-to-azure-with-qumulo-/4573030" target="_blank" rel="noopener"><strong>Qumulo</strong></a>, and <a href="https://techcommunity.microsoft.com/blog/AzureStorageBlog/modernizing-on-premises-backup-to-cyber-resilience-with-rubrik-and-azure-storage/4573035" target="_blank" rel="noopener"><strong>Rubrik</strong></a> are now offering free assessment and migration for qualified customers.</p>
-
-
-
-<p class="wp-block-paragraph">For fast reliable access to Enterprise data, <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-overview" target="_blank" rel="noopener"><strong>Blob access points</strong></a> connect partner data on-premises to Azure services without requiring additional copies. Data on supported platforms can appear as a container in your storage account, so Foundry IQ, Azure Machine Learning, and Foundry to read it through familiar Blob APIs, governed by Azure RBAC. Public endpoints are generally available, and private networking is in preview.</p>
-
-
-
-<h2 id="get-started" class="wp-block-heading">Get started</h2>
-
-
-
-<p class="wp-block-paragraph">Great foundations do more than support the applications we know. They make room for what customers will build next. Explore the latest <a href="https://techcommunity.microsoft.com/category/azure/blog/azurestorageblog" target="_blank" rel="noopener"><strong>Azure Storage capabilities</strong></a>, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/discover-and-assess-on-premises-network-attached-storage-nas-shares-using-azure-/4568287" target="_blank" rel="noopener"><strong>plan your migration</strong></a>, and connect with our partner ecosystem and Azure Storage Tech Community. For any questions, reach out at <a href="mailto:azurestoragefeedback@microsoft.com" target="_blank" rel="noopener noreferrer">azurestoragefeedback@microsoft.com</a>.</p>
-
-
-
-<div class="is-style-inline wp-block-bloginabox-theme-promotional">
-	
-<div class="promotional promotional--has-media promotional--media-right">
-	<div class="promotional__wrapper">
-		<div class="promotional__content-wrapper">
-			<div class="promotional__content">
-				
-
-<h2 id="get-started-with-azure-storage" class="wp-block-heading"> Get started with Azure Storage</h2>
-
-
-
-<p class="wp-block-paragraph" id="get-started-with-azure-storage">Secure, high-performance, reliable, and scalable cloud storage.</p>
-
-
-
-<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
-<div class="wp-block-button"><a aria-label="Learn more: Get started with Azure Storage" data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" target="_blank" rel="noopener noreferrer">Learn more</a></div>
-</div>
-
-			</div>
-		</div>
-					<div class="promotional__media-wrapper">
-				<div class="promotional__media">
-											<img decoding="async" width="2448" height="1584" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H.jpg" class="attachment-full size-full" alt="Blue abstract shapes on a blue background." loading="lazy" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H.jpg 2448w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-300x194.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-1024x663.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-768x497.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-1536x994.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-2048x1325.jpg 2048w" sizes="auto, (max-width: 2448px) 100vw, 2448px" />									</div>
-			</div>
-			</div>
-</div>
-</div>
-
-
-
-<p class="wp-block-paragraph"></p>
-<p>The post <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-				<dc:creator><![CDATA[Aung Oo]]></dc:creator>
-	</item>
-		<item>
 		<title>From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</title>
 		<link>https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/</link>
 					<comments>https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/#respond</comments>
@@ -4636,7 +4376,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a85657&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a85657" class="wp-block-image size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1024" height="576" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg" alt="The perceive, reason, act, and manage flowchart. " class="wp-image-55692" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B.jpg 1920w" sizes="(max-width: 1024px) 100vw, 1024px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c8f88b&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c8f88b" class="wp-block-image size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1024" height="576" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg" alt="The perceive, reason, act, and manage flowchart. " class="wp-image-55692" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B.jpg 1920w" sizes="(max-width: 1024px) 100vw, 1024px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4674,7 +4414,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">These capabilities are already taking shape in customer environments. <strong>Unilever</strong>, a global consumer goods company whose products reach 3.7 billion consumers every day, worked with Microsoft and partners, including Accenture, to build a digital twin of an entire factory. Azure IoT Operations contextualizes sensor data to help teams identify bottlenecks, test interventions, and act before issues affect production. Together with our partners, we are excited to help Unilever scale this blueprint across its manufacturing network.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a86499&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a86499" class="wp-block-image size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp" alt="Unilever Physical AI factory operations demo at Ignite." class="wp-image-55654 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c9050f&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c9050f" class="wp-block-image size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp" alt="Unilever Physical AI factory operations demo at Ignite." class="wp-image-55654 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4808,7 +4548,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">This operational visibility is complemented by agent access controls: Oracle AI Database@Azure supports Microsoft Entra authentication and Oracle Deep Data Security, helping agents stay within users’ existing permissions while database calls run through the managed model context protocol (MCP) server and activity remains auditable across your Oracle database estate.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8b781&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8b781" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp" alt="Azure Workload Center for Oracle showing degraded workload health for the Caldova Oracle workload. Copilot summarizes the issue and identifies database services as the cause, while the Run Oracle agent provides workload-aware troubleshooting and resolution options." class="wp-image-55525 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c94d7f&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c94d7f" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp" alt="Azure Workload Center for Oracle showing degraded workload health for the Caldova Oracle workload. Copilot summarizes the issue and identifies database services as the cause, while the Run Oracle agent provides workload-aware troubleshooting and resolution options." class="wp-image-55525 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4848,7 +4588,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">Together, Microsoft and Oracle are bringing intelligence to the workflows that run the business: giving analysts, planners and controllers the power to understand margin changes, analyze shifts in demand, resolve reconciliation issues, and act on supply chain disruptions. Copilot analyzes Oracle transaction data and enriches it with context from <a href="https://www.microsoft.com/en/copilot/features/work-iq" target="_blank" rel="noopener noreferrer">Work IQ</a>, drawn from meetings, email, documents and Teams, to identify exceptions, draft an explanation, and prepare a governed action plan for review. Rather than another dashboard, or disconnected chatbot, this is AI in the flow of work, grounded in systems of record maintained in Oracle AI Database.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8c719&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8c719" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp" alt="Microsoft Excel connected to Oracle Autonomous A I Database, showing country sales data in a worksheet and an A I assistant retrieving and presenting results from the Oracle database." class="wp-image-55496 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c95b79&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c95b79" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp" alt="Microsoft Excel connected to Oracle Autonomous A I Database, showing country sales data in a worksheet and an A I assistant retrieving and presenting results from the Oracle database." class="wp-image-55496 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4884,7 +4624,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">In another scenario, a customer service agent, grounded through <a href="https://azure.microsoft.com/en-us/products/ai-foundry/iq/" target="_blank" rel="noopener noreferrer">Foundry IQ</a>, can answer questions about a policy or an account with supporting citations, and recall the customer history from Oracle-backed memory, retrieve similar past interactions, and responds with context.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8d7fd&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8d7fd" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp" alt="Microsoft Foundry showing an A I agent connected to Oracle A I Database. In the chat, the agent responds to a request for 2025 sales by month with results retrieved directly from the Oracle database." class="wp-image-55495 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c96789&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c96789" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp" alt="Microsoft Foundry showing an A I agent connected to Oracle A I Database. In the chat, the agent responds to a request for 2025 sales by month with results retrieved directly from the Oracle database." class="wp-image-55495 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -5169,7 +4909,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a927c6"></universal-media-player>
+		<universal-media-player id="ump-6b19863c9a6e1"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5183,7 +4923,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a927c6", options);
+				ump("ump-6b19863c9a6e1", options);
 			});
 		</script>
 	</div>
@@ -5535,7 +5275,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a96de8"></universal-media-player>
+		<universal-media-player id="ump-6b19863c9ea3f"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5549,7 +5289,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a96de8", options);
+				ump("ump-6b19863c9ea3f", options);
 			});
 		</script>
 	</div>
@@ -5597,7 +5337,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a9721b"></universal-media-player>
+		<universal-media-player id="ump-6b19863c9eee4"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5611,7 +5351,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a9721b", options);
+				ump("ump-6b19863c9eee4", options);
 			});
 		</script>
 	</div>
@@ -5671,7 +5411,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a97783"></universal-media-player>
+		<universal-media-player id="ump-6b19863c9f42d"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5685,7 +5425,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a97783", options);
+				ump("ump-6b19863c9f42d", options);
 			});
 		</script>
 	</div>
@@ -5787,7 +5527,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a981de"></universal-media-player>
+		<universal-media-player id="ump-6b19863ca0274"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5801,7 +5541,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a981de", options);
+				ump("ump-6b19863ca0274", options);
 			});
 		</script>
 	</div>
@@ -5944,7 +5684,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2a9c824"></universal-media-player>
+		<universal-media-player id="ump-6b19863ca5762"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5958,7 +5698,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2a9c824", options);
+				ump("ump-6b19863ca5762", options);
 			});
 		</script>
 	</div>
@@ -6304,7 +6044,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 										<content:encoded><![CDATA[
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2aa2fdb"></universal-media-player>
+		<universal-media-player id="ump-6b19863caccb3"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -6318,7 +6058,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2aa2fdb", options);
+				ump("ump-6b19863caccb3", options);
 			});
 		</script>
 	</div>
@@ -6423,7 +6163,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">Continuous improvement in <a href="https://ai.azure.com/home" target="_blank" rel="noopener noreferrer">Foundry</a> follows four steps, repeated, so each pass builds on the last: <strong>Establish</strong>, <strong>Identify</strong>, <strong>Optimize</strong>, then <strong>Validate and repeat</strong>.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2aa4642&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2aa4642" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp" alt="Graphic showing four-step continuous improvement cycle in Microsoft Foundry." class="wp-image-55516 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-300x204.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-768x522.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1536x1044.webp 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-2048x1393.webp 2048w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cae54e&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cae54e" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp" alt="Graphic showing four-step continuous improvement cycle in Microsoft Foundry." class="wp-image-55516 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-300x204.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-768x522.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1536x1044.webp 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-2048x1393.webp 2048w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -6498,7 +6238,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2aa56cb&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2aa56cb" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" width="1120" height="630" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/AgentOptimizer-Blog-GIF.gif" alt="Microsoft Foundry Agent Optimizer showing optimization runs that improve agent quality and cost." class="wp-image-55536" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863caf71c&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863caf71c" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" width="1120" height="630" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/AgentOptimizer-Blog-GIF.gif" alt="Microsoft Foundry Agent Optimizer showing optimization runs that improve agent quality and cost." class="wp-image-55536" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -6559,7 +6299,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19ff2aa5c4a"></universal-media-player>
+		<universal-media-player id="ump-6b19863caff14"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -6573,7 +6313,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19ff2aa5c4a", options);
+				ump("ump-6b19863caff14", options);
 			});
 		</script>
 	</div>
@@ -7591,5 +7331,363 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 		
 		
 			</item>
+		<item>
+		<title>Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</title>
+		<link>https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/</link>
+		
+		<dc:creator><![CDATA[Selim Bilgin]]></dc:creator>
+		<pubDate>Thu, 05 Nov 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[Compute]]></category>
+		<guid isPermaLink="false">https://azure.microsoft.com/en-us/blog/?p=54813</guid>
+
+					<description><![CDATA[<p>Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and development.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/">Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<div class="wp-block-bloginabox-theme-post-alert" role="alert" aria-live="polite" data-bi-an="alert">
+	<div class="alert-content">
+		Azure Cobalt 200 VMs is now generally available. <a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/" target="_blank" rel="noreferrer noopener">Read more</a>.	</div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Every Azure chip Microsoft has built started as electronic design automation (EDA) jobs used to design, test, and validate silicon before it is manufactured. This includes simulation sweeps that run for days, verification regressions that fan out across thousands of cores overnight, and physical signoff runs that use hundreds of gigabytes of memory for a single block. Together, these workloads account for hundreds of millions of compute jobs each year. Today we’re sharing early results from our next step in that evolution: running EDA workloads on <a href="https://aka.ms/Cobalt200VMs-GA" id="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noreferrer noopener"><strong>Azure Cobalt 200</strong></a>, Azure’s custom compute infrastructure built on the Arm Neoverse CSS V3. In our silicon design environment, the evaluated EDA workloads ran with <strong>1.30x to 4.15x more performance</strong> than on Cobalt 100 across a range of testing scenarios, from simulation to verification to static timing analysis.</p>
+
+
+
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-ac48c7d9 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noopener noreferrer noreferrer noopener">Learn more about Azure Cobalt 200 VMs</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Traditionally, EDA workloads ran on fixed, on-premise x86 server capacity, sized for peak demand with periods of underutilization. The shift to cloud-based EDA on Microsoft Azure offered a new level of flexibility, scale, and reliability on compute-intensive silicon design workloads. Using <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/cobalt-overview" target="_blank" rel="noreferrer noopener">Azure Cobalt-based virtual machine</a> (VM) instances, silicon engineering teams at Microsoft are experiencing significant performance and efficiency improvements on EDA workloads that Azure customers are seeing across many workloads—optimizing the performance and speed of designing increasingly sophisticated silicon for increasingly complex cloud systems.</p>
+
+
+
+<p class="wp-block-paragraph">In this blog, we highlight results from Cadence Xcelium and Cadence Spectre, Synopsys PrimeTime and Synopsys VCS, and Siemens Calibre tools. Tools enabled on Cobalt 100 ran unmodified in our Cobalt 200 evaluation, allowing us to focus on performance testing rather than functionality.</p>
+
+
+
+<h2 class="wp-block-heading" id="why-cobalt-200-suits-eda">Why Cobalt 200 suits EDA</h2>
+
+
+
+<p class="wp-block-paragraph">EDA spans workloads with very different compute requirements:</p>
+
+
+
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><strong>Circuit and analog simulation</strong> — optimized for highly parallel workloads, with sensitivity to memory behavior.</li>
+
+
+
+<li class="wp-block-list-item"><strong>Functional and formal verification</strong> — throughput-driven, with large numbers of independent jobs running concurrently.</li>
+
+
+
+<li class="wp-block-list-item"><strong>Implementation and signoff</strong> — memory-intensive and bandwidth-sensitive, with long-running jobs.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">For computer-aided design (CAD) managers, predictable per-core performance is essential to planning overnight regressions. Per-core performance measured on a lightly loaded VM does not necessarily hold as concurrency increases. Verification farms need predictable throughput when VMs are heavily loaded.</p>
+
+
+
+<p class="wp-block-paragraph">Cobalt 200 combines physical cores without the overhead of hyperthreading, dedicated 3MB L2 cache per core, and high provisioned memory bandwidth to support concurrent workloads. These core and memory architecture characteristics support strong per-core performance at high utilization. </p>
+
+
+
+<h2 class="wp-block-heading" id="what-we-measured">What we measured</h2>
+
+
+
+<p class="wp-block-paragraph">We tested Cobalt 200 with workloads from several stages of Microsoft’s silicon development flow, including RTL and gate-level simulation, static timing, physical verification, and analog simulation, comparing job completion time with Cobalt 100 and selected x86 Azure VMs.</p>
+
+
+
+<p class="wp-block-paragraph">All tested VMs were configured with the maximum number of cores possible for high throughput<sup> 5</sup>, multiple jobs were concurrently executed on the VM to validate the performance under high load conditions. Throughput is normalized per logical core. For the Cobalt 100, Cobalt 200, and hx176rs configurations, logical cores are also physical cores. </p>
+
+
+
+<h2 class="wp-block-heading" id="consolidated-eda-workload-results">Consolidated EDA workload results</h2>
+
+
+
+<figure class="wp-block-table is-style-stripes"><table class="has-fixed-layout"><thead><tr><th>Workload</th><th>EDA tool</th><th>Measure</th><th>Cobalt 200 result</th></tr></thead><tbody><tr><td><strong>Digital simulation</strong></td><td>Cadence Xcelium<sup>1</sup></td><td>Peak throughput per logical core</td><td><strong>More than 40% higher</strong> than any other tested system</td></tr><tr><td><strong>Digital simulation</strong></td><td>Synopsys VCS<sup>1</sup></td><td>Peak throughput per logical core</td><td><strong>More than 40% higher</strong> than any other tested system</td></tr><tr><td><strong>Analog and mixed-signal simulation</strong></td><td>Cadence Spectre<sup>2</sup></td><td>Throughput per logical core</td><td><strong>38% higher</strong> generation over generation; exceeded tested x86 Azure VMs</td></tr><tr><td><strong>Physical verification</strong></td><td>Siemens Calibre<sup>3</sup> DRC</td><td>Wall time / relative performance</td><td><strong>23% lower</strong> wall time; 1.30× relative performance versus Cobalt 100</td></tr><tr><td><strong>Static timing analysis</strong></td><td>Synopsys PrimeTime<sup>4</sup></td><td>Peak throughput per logical core</td><td><strong>2.0×</strong> Cobalt 100; exceeded tested x86 Azure VMs</td></tr></tbody></table></figure>
+
+
+
+<h2 class="wp-block-heading" id="digital-simulation">Digital simulation</h2>
+
+
+
+<p class="wp-block-paragraph">Cadence Xcelium and Synopsys VCS are tools used to simulate and verify digital designs. RTL simulation is central to functional verification and can consume significant compute capacity as teams run large regression suites. When testing RTL workloads using both simulators, optimally loaded Cobalt 200 systems delivered significantly greater peak throughput than the previous generation. For the workload tested on Xcelium and VCS, Cobalt 200 delivered more than <strong>40% higher throughput per logical core than any other system we tested</strong>.</p>
+
+
+
+<p class="wp-block-paragraph">Throughput is normalized per logical core to account for the VMs’ different core counts.</p>
+
+
+
+<p class="wp-block-paragraph">Cobalt 200 was optimized for EDA workloads through increased cache size and improved memory bandwidth per core. Our results demonstrate that Cobalt 200 design optimizations generate significantly improved performance for logic simulation workloads. </p>
+
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc4ce0&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc4ce0" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="575" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-1024x575.jpg" alt="Bar chart comparing Cadence Xcelium RTL simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 4.15x throughput, compared with 2.89x for x86-A and 1.67x for x86-B, delivering at least 40% higher throughput than x86-A." class="wp-image-54890" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-1024x575.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-768x431.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1.jpg 1132w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button></figure>
+
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc56a7&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc56a7" class="wp-block-image size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="602" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-1024x602.jpg" alt="Bar chart comparing Synopsys VCS RTL simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 2.58x throughput, compared with 1.84x for x86-A and 1.32x for x86-B, delivering at least 40% higher throughput than x86-A." class="wp-image-54885" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-1024x602.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-300x176.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-768x451.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput.jpg 1149w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Figure 1 and 2. Cadence Xcelium RTL and Synopsys VCS simulation throughput for an internal <em>real simulation </em>test case, normalized jobs per hour per logical core; Cobalt 100 = 1.0. </em></figcaption></figure>
+
+
+
+<h2 class="wp-block-heading" id="analog-and-mixed-signal-simulation">Analog and mixed signal simulation</h2>
+
+
+
+<p class="wp-block-paragraph">Cadence Spectre is used for analog and mixed-signal circuit simulation. Analog and mixed-signal circuit simulation workloads differ from RTL simulation and are dominated by multithreaded performance. We tested Cadence Spectre on Cobalt 200 and observed <strong>38% higher throughput per logical core </strong>generation over generation, and delivered 11-52% higher throughput per logical core compared with all other platforms tested. </p>
+
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc6200&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc6200" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="570" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-1024x570.jpg" alt="Bar chart comparing Cadence Spectre analog simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 1.38x throughput, compared with 1.24x for x86-A and 0.91x for x86-B, delivering the highest throughput among the four configurations." class="wp-image-54891" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-1024x570.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-300x167.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-768x427.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1.jpg 1165w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Figure 3. Cadence Spectre analog simulation throughput for an internal test case, normalized jobs per hour per logical core; Cobalt 100 = 1.0. </em></figcaption></figure>
+
+
+
+<p class="wp-block-paragraph">This result shows meaningful progress between Cobalt generations. </p>
+
+
+
+<h2 class="wp-block-heading" id="physical-verification">Physical verification</h2>
+
+
+
+<p class="wp-block-paragraph">Siemens Calibre DRC checks a design’s physical layout against manufacturing design rules before tapeout.</p>
+
+
+
+<p class="wp-block-paragraph">For the Calibre workload we tested DRC against an IP Macro with 16 cores per job, Cobalt 200 completed the run in approximately 23% lower wall time than Cobalt 100, equivalent to 1.30x relative performance. It also outperformed the selected x86 Azure VMs at the same per-job core count.</p>
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc7222&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc7222" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp" alt="Bar chart comparing Siemens Calibre DRC performance using 16 cores, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 1.30x performance, compared with 0.86x for x86-A and 1.08x for x86-B, delivering the highest performance among the four configurations." class="wp-image-54909 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-300x169.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-768x432.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-809x455.webp 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog.webp 1280w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp"><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Figure 4. Siemens Calibre DRC performance for an internal test case using 16 cores per job</em>. Relative performance is Cobalt 100 mean total wall time divided by each platform&rsquo;s mean total wall time; Cobalt 100 = 1.0.</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading" id="static-timing-analysis-on-synopsys-primetime">Static timing analysis on Synopsys PrimeTime</h2>
+
+
+
+<p class="wp-block-paragraph">Synopsys PrimeTime is used for static timing analysis to verify that a design meets its timing requirements. For the PrimeTime workload tested with 16 cores per job, Cobalt 200 delivered 2x the peak throughput per logical core of Cobalt 100 and exceeded the selected x86 Azure VMs. Figure 5 compares each VM platform’s highest measured throughput value, normalized to Cobalt 100.</p>
+
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc7ebf&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc7ebf" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="570" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-1024x570.jpg" alt="Bar chart comparing Synopsys PrimeTime static timing throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 2.03x throughput, compared with 1.45x for x86-A and 1.21x for x86-B, delivering the highest throughput among the four configurations." class="wp-image-54888" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-1024x570.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-300x167.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-768x428.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput.jpg 1144w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button><figcaption class="wp-element-caption"><em>Figure 5. Synopsys PrimeTime peak job throughput for an internal test case, using 16 cores per job and normalized to jobs per hour per logical core; Cobalt 100 = 1.0.</em> </figcaption></figure>
+
+
+
+<h2 class="wp-block-heading" id="more-than-just-an-soc-platform-level-advantages-to-cobalt-200">More than just an SoC: Platform-level advantages to Cobalt 200</h2>
+
+
+
+<p class="wp-block-paragraph">A higher-performance compute SoC only helps if the rest of the platform scales its performance as well. EDA workloads depend on high-bandwidth and low-latency storage and data movement, and demand varies throughout a silicon program. Verification activity can spike before a milestone, while physical verification and signoff activity increase toward tapeout. Demand can fall sharply once those milestones are completed.</p>
+
+
+
+<p class="wp-block-paragraph">Running on Azure pairs Cobalt 200 compute with:</p>
+
+
+
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><strong>Elastic capacity</strong>: provisioning compute capacity for a regression campaign or signoff push, then release it as demand falls. Size for the workload, not the annual peak.</li>
+
+
+
+<li class="wp-block-list-item"><strong>High-performance storage: </strong>supporting the data demands of large design databases, waveform dumps, and physical verification runs.</li>
+
+
+
+<li class="wp-block-list-item"><strong>Global capacity</strong>: aligning deployments with engineering locations, data residency requirements, and regional availability.</li>
+
+
+
+<li class="wp-block-list-item"><strong>Adjacency to Azure AI services</strong>: As agentic and AI-assisted design workflows evolve, proximity between AI inference services and Cobalt 200 compute creates opportunities for tighter integration of AI-powered reasoning with EDA execution. This <strong>reduces</strong> data movement overhead, accelerates iterative design and verification cycles, and enables AI agents to orchestrate complex engineering workflows more efficiently.</li>
+</ul>
+
+
+
+<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Microsoft is a key partner for Cadence, and our collaboration on Cobalt spans multiple generations of Azure silicon. With Cadence EDA workflows now qualified on Cobalt 200, we are extending that collaboration to the latest generation of Azure infrastructure and giving semiconductor teams greater flexibility in how they access and scale compute for demanding design and verification workloads.</p>
+<cite><strong>—Paul Cunningham, Sr. VP &amp; GM, System Verification Group, Cadence</strong></cite></blockquote>
+
+
+
+<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">As semiconductor designs grow increasingly complex, engineering teams face mounting pressure to accelerate silicon development while managing growing compute demands. Executing Siemens EDA solutions on Microsoft Azure Cobalt 200 provides an efficient, scalable platform for demanding verification and signoff workloads. Our collaboration with Microsoft demonstrates the value of matching the right workloads to the right compute architecture to advance silicon innovation.</p>
+<cite><strong>—Craig Johnson, VP of Cloud Solutions, Siemens EDA</strong></cite></blockquote>
+
+
+
+<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">Our longstanding partnership with Microsoft is grounded in a shared commitment to help engineering teams tackle increasingly complex design challenges. We congratulate Microsoft on the impressive performance of Cobalt 200, developed using Synopsys’ comprehensive EDA flow spanning verification, implementation and signoff, together with HAPS hardware prototyping and Synopsys IP. We’re excited to see Cobalt 200 delivering meaningful performance gains generation-on-generation, including more than 40% faster runtimes with Synopsys VCS and 2x per-core throughput with Synopsys PrimeTime. We look forward to continuing our collaboration to help engineering teams advance the next generation of AI silicon.</p>
+<cite><strong>—Sanjay Bali, Senior Vice President of EDA Product Management and Strategy at Synopsys</strong></cite></blockquote>
+
+
+
+<h2 class="wp-block-heading" id="designing-next-generation-cobalt-with-cobalt-200">Designing Next-Generation Cobalt with Cobalt 200</h2>
+
+
+
+<p class="wp-block-paragraph">There’s a virtuous cycle between silicon development and EDA performance: EDA tools helped bring Cobalt 200 to life, and now Cobalt 200 is accelerating those same design and verification workloads for our next-generation Cobalt products. By observing how EDA workloads perform at scale, we gain insights that help shape future generations of Cobalt and Azure compute infrastructure, with each generation helping design and improve the next. </p>
+
+
+
+<h2 class="wp-block-heading" id="what-comes-next">What comes next</h2>
+
+
+
+<p class="wp-block-paragraph">Our early tests show significant progress for EDA on Cobalt 200. Existing Arm-enabled tools ran without workflow changes, and the tested workloads performed competitively against the selected x86 Azure VMs. Xcelium and PrimeTime showed a particularly large improvement over Cobalt 100. Spectre and Calibre which were strong performers on Cobalt 100 also improved generation over generation, and we are working with our EDA partners on further tuning of multiple tools.</p>
+
+
+
+<p class="wp-block-paragraph">We are broadening workload coverage, validating results on a greater scale, and continuing to collaborate with our EDA partners as Cobalt 200 enters general availability.</p>
+
+
+
+<p class="wp-block-paragraph">If you&#8217;re evaluating cloud infrastructure for semiconductor design, we invite you to test your EDA workflows on <a href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noreferrer noopener">Azure Cobalt 200 VMs</a>.</p>
+
+
+
+<ul class="wp-block-list">
+<li class="wp-block-list-item"><em>Learn more about Cobalt at Microsoft Ignite: </em><a href="https://ignite.microsoft.com/en-US/sessions/1787856640202001EbGn-1791588234328001CsHm?source=sessions" target="_blank" rel="noopener noreferrer"><em>Cobalt 200: Delivering Azure&#8217;s Best Performance And Efficiency</em></a></li>
+
+
+
+<li class="wp-block-list-item"><em>Check out <a href="https://aka.ms/silicontosystems" target="_blank" rel="noopener noreferrer">Microsoft’s silicon to system approach to infrastructure</a>.</em></li>
+</ul>
+
+
+
+<div class="is-style-inline wp-block-bloginabox-theme-promotional">
+	
+<div class="promotional promotional--has-media promotional--media-right">
+	<div class="promotional__wrapper">
+		<div class="promotional__content-wrapper">
+			<div class="promotional__content">
+				
+
+<h2 class="wp-block-heading" id="run-next-generation-ai-workloads-with-azure-cobalt-200">Run next-generation AI workloads with Azure Cobalt 200</h2>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a aria-label="Learn more: Run next-generation AI workloads with Azure Cobalt 200" data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noopener noreferrer noreferrer noopener">Learn more</a></div>
+</div>
+
+			</div>
+		</div>
+					<div class="promotional__media-wrapper">
+				<div class="promotional__media">
+											<img decoding="async" width="2560" height="1440" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-scaled.jpg" class="attachment-full size-full" alt="" loading="lazy" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-scaled.jpg 2560w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-2048x1152.jpg 2048w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-809x455.jpg 809w" sizes="auto, (max-width: 2560px) 100vw, 2560px" role="presentation" />									</div>
+			</div>
+			</div>
+</div>
+</div>
+
+
+
+<hr class="wp-block-separator has-alpha-channel-opacity" />
+
+
+
+<p class="has-body-medium-font-size wp-block-paragraph">1. Cadence Xcelium and Synopsys VCS results use an internal RTL simulation test case, concurrently run. Throughput is calculated from mean full-job wall time at the tested concurrency. Each platform’s highest measured throughput is normalized to Cobalt 100. Throughput is normalized as jobs per hour per logical core to account for different VM core counts.</p>
+
+
+
+<p class="has-body-medium-font-size wp-block-paragraph">2. Cadence Spectre results use an internal analog simulation test case, concurrently run with mt=16 per job. Peak throughput is normalized as jobs per hour per logical core to account for different VM core counts. The 38% figure is the measured generation-over-generation throughput improvement from Cobalt 100 to Cobalt 200 for the evaluated workload.</p>
+
+
+
+<p class="has-body-medium-font-size wp-block-paragraph">3. Siemens Calibre DRC results use an internal IP Macro test case, run with mt=16 on a quiet VM. Relative performance is calculated as Cobalt 100 mean total wall time divided by each platform’s mean total wall time.</p>
+
+
+
+<p class="has-body-medium-font-size wp-block-paragraph">4. Synopsys PrimeTime results use an internal static-timing test case, concurrently run with 16 cores per job. Throughput is calculated from mean full-job wall time at the tested concurrency. Each platform’s highest measured throughput per logical core is normalized to Cobalt 100. Throughput is normalized as jobs per hour per logical core to account for different VM core counts.</p>
+
+
+
+<p class="has-body-medium-font-size wp-block-paragraph">5. Results are from internal Microsoft test cases and apply only to the evaluated workloads, software versions, VM configurations, concurrency levels, and test conditions. Tested VMs included Cobalt 100 (96 cores), Cobalt 200 (128 cores), hx176rs (176 cores), and e160adsv7 (160 logical cores, hyperthreading enabled).</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/">Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
+]]></content:encoded>
+					
+		
+		
+				<dc:creator><![CDATA[Silvian Goldenberg]]></dc:creator>
+	</item>
 	</channel>
 </rss>

@@ -1,37 +1,47 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T10:11:08.178345+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T10:32:26.068830+00:00",
   "sectors": {
     "mobile_ap": {
       "sector": "Mobile AP",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "item_count": 1,
-      "generated_at": "2026-12-11T10:11:08.177737+00:00",
+      "generated_at": "2026-12-12T10:32:26.068423+00:00",
       "content": {
         "ko": {
-          "executive_summary": "TSMC Arizona achieved a 100 million unit production milestone for Apple Silicon while simultaneously breaking ground on a fifth fab in Arizona.",
+          "executive_summary": "Samsung과 Verizon이 Intel Xeon 6 SoC 기반의 Samsung vRAN을 활용한 상용 사이트를 성공적으로 런칭했으며, 최대 72코어 구성으로 용량과 에너지 효율성 향상 및 AI 추론/학습 기능을 지원한다.",
           "key_facts": [
-            "TSMC Arizona: 100 million Apple Silicon units produced",
-            "TSMC Arizona: Fifth fab groundbreaking underway"
+            "Samsung Electronics와 Verizon 협력 발표",
+            "Intel Xeon 6 SoC 최대 72코어 탑재",
+            "Samsung vRAN 기반 상용 배포"
           ],
           "implications": [
             {
-              "keyword": "Supply Capacity",
-              "text": "Arizona expansion signals continued scaling to meet Apple's growing demand and potential regional diversification away from Taiwan."
+              "keyword": "소프트웨어 정의 네트워크",
+              "text": "Verizon의 vRAN 도입으로 네트워크 운영의 소프트웨어화 가속화"
+            },
+            {
+              "keyword": "AI 에지 처리",
+              "text": "Intel Xeon 6 기반 vRAN에서 네이티브 AI 추론/학습 기능 지원으로 엣지 AI 활용 확대"
             }
           ],
           "counterpoint": ""
         },
         "en": {
-          "executive_summary": "TSMC Arizona achieved a 100 million unit production milestone for Apple Silicon while simultaneously breaking ground on a fifth fab in Arizona.",
+          "executive_summary": "Samsung and Verizon successfully launched a commercial site using Samsung vRAN based on Intel Xeon 6 SoC, with a maximum 72-core configuration enhancing capacity and energy efficiency while supporting AI inference and training capabilities.",
           "key_facts": [
-            "TSMC Arizona: 100 million Apple Silicon units produced",
-            "TSMC Arizona: Fifth fab groundbreaking underway"
+            "Samsung Electronics and Verizon partnership announcement",
+            "Intel Xeon 6 SoC with up to 72 cores",
+            "Commercial deployment based on Samsung vRAN"
           ],
           "implications": [
             {
-              "keyword": "Supply Capacity",
-              "text": "Arizona expansion signals continued scaling to meet Apple's growing demand and potential regional diversification away from Taiwan."
+              "keyword": "Software-Defined Networking",
+              "text": "Verizon's vRAN adoption accelerates the softwarization of network operations"
+            },
+            {
+              "keyword": "AI Edge Processing",
+              "text": "Intel Xeon 6-based vRAN supports native AI inference and training capabilities, expanding edge AI utilization"
             }
           ],
           "counterpoint": ""
@@ -40,29 +50,127 @@
     },
     "hpc_datacenter": {
       "sector": "HPC·Datacenter",
-      "date": "2026-12-11",
-      "item_count": 2,
-      "generated_at": "2026-12-11T10:11:08.177737+00:00",
+      "date": "2026-12-12",
+      "item_count": 7,
+      "generated_at": "2026-12-12T10:32:26.068423+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "NVIDIA가 한국에 신규 R&D 센터를 개소하고, Arm이 반도체 교육 연합을 출범하는 등 HPC·AI 인재 확보 경쟁이 가열되고 있다. SK Hynix는 2024년 2월 신규 Fab 개폐를 앞두고 대규모 채용 계획을 추진 중이며 일본 도쿄대에서 기술세미나를 개최하여 반도체 인재 교류를 확대 중이다.",
+          "key_facts": [
+            "NVIDIA 한국 신규 R&D 센터 개소",
+            "Arm Semiconductor Education Alliance 출범",
+            "SK Hynix 2024년 2월 Fab 개폐 예정",
+            "SK Hynix 11월 2026명 채용 계획",
+            "SK Hynix 도쿄대 기술세미나 개최"
+          ],
+          "implications": [
+            {
+              "keyword": "글로벌 인재 경쟁",
+              "text": "주요 반도체 기업들의 적극적 인재 채용 및 교육 프로그램 출범으로 기술 인력 확보 경쟁 심화"
+            },
+            {
+              "keyword": "한국-일본 기술 협력",
+              "text": "SK Hynix의 일본 도쿄대 기술세미나를 통한 국제 인재 네트워크 구축"
+            },
+            {
+              "keyword": "생산 능력 확대",
+              "text": "SK Hynix 신규 Fab 개폐에 대비한 대규모 채용으로 미래 생산 역량 강화 준비"
+            }
+          ],
+          "counterpoint": ""
+        },
+        "en": {
+          "executive_summary": "NVIDIA opens a new R&D center in Korea and Arm launches a Semiconductor Education Alliance, intensifying competition for HPC and AI talent. SK Hynix is pursuing large-scale hiring ahead of a planned Fab opening in February 2024, and is expanding semiconductor talent exchange by hosting technical seminars at Tokyo University.",
+          "key_facts": [
+            "NVIDIA opens new R&D center in Korea",
+            "Arm Semiconductor Education Alliance launches",
+            "SK Hynix Fab opening planned for February 2024",
+            "SK Hynix November hiring plan for 2,026 employees",
+            "SK Hynix hosts technical seminar at Tokyo University"
+          ],
+          "implications": [
+            {
+              "keyword": "Global Talent Competition",
+              "text": "Active recruitment and education program launches by major semiconductor companies intensify competition for technical talent"
+            },
+            {
+              "keyword": "Korea-Japan Technology Cooperation",
+              "text": "SK Hynix builds international talent networks through technical seminars at Tokyo University"
+            },
+            {
+              "keyword": "Production Capacity Expansion",
+              "text": "Large-scale hiring in preparation for SK Hynix's new Fab opening strengthens future production capabilities"
+            }
+          ],
+          "counterpoint": ""
+        }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-11",
-      "item_count": 1,
-      "generated_at": "2026-12-11T10:11:08.177737+00:00",
+      "date": "2026-12-12",
+      "item_count": 8,
+      "generated_at": "2026-12-12T10:32:26.068423+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Amazon이 2년 내 NVIDIA 칩 200만 개를 도입하면서도 Trainium 3이 GB300 대비 2배 성능을 보이며 경쟁을 가속화하고 있다. Broadcom의 맞춤형 칩 수요 증가로 Google 고객사 수요 회복 신호가 나타나는 한편, Volkswagen과 Efabless 등이 맞춤형 칩 개발에 나서고 있다.",
+          "key_facts": [
+            "Amazon AWS 2년 내 NVIDIA 칩 200만 개 도입 계획",
+            "Amazon Trainium 3 GB300 대비 2배 성능 달성",
+            "Broadcom 맞춤형 칩 수요 증가로 주가 8% 상승",
+            "Google 고객사 칩 주문량 회복 신호",
+            "Volkswagen 'Lambda 51°' 맞춤형 칩 프로그램 공개",
+            "Efabless 오픈소스 칩 프로토타이핑 플랫폼"
+          ],
+          "implications": [
+            {
+              "keyword": "AI 칩 경쟁 심화",
+              "text": "Amazon의 Trainium과 NVIDIA의 병행 도입으로 AI 가속기 시장의 다중 공급자 전략 확산"
+            },
+            {
+              "keyword": "맞춤형 칩 수요",
+              "text": "Broadcom, Volkswagen, Efabless 등 다양한 업체의 맞춤형 칩 개발 추진으로 비표준 칩 시장 확대"
+            },
+            {
+              "keyword": "NVIDIA 가격 압력",
+              "text": "Trainium 3의 성능 경쟁으로 NVIDIA의 가격 책정 권력 약화"
+            }
+          ],
+          "counterpoint": "Trainium 3이 2배 성능을 보이지만 Amazon은 여전히 NVIDIA 칩을 대규모로 도입 중으로, 고성능 가속기 시장에서 NVIDIA 의존도는 단기간에 감소하지 않을 가능성"
+        },
+        "en": {
+          "executive_summary": "Amazon is accelerating competition by deploying 2 million NVIDIA chips within two years while Trainium 3 demonstrates 2x performance versus GB300. Increased demand for Broadcom's custom chips signals recovery in Google customers' chip orders, while Volkswagen and Efabless are pursuing custom chip development.",
+          "key_facts": [
+            "Amazon AWS plans to adopt 2 million NVIDIA chips within two years",
+            "Amazon Trainium 3 achieves 2x performance versus GB300",
+            "Broadcom custom chip demand increases, stock rises 8%",
+            "Google customers show recovery signals in chip orders",
+            "Volkswagen unveils 'Lambda 51°' custom chip program",
+            "Efabless open-source chip prototyping platform"
+          ],
+          "implications": [
+            {
+              "keyword": "AI Chip Competition Intensification",
+              "text": "Amazon's parallel adoption of Trainium and NVIDIA spreads multi-vendor strategies in the AI accelerator market"
+            },
+            {
+              "keyword": "Custom Chip Demand",
+              "text": "Custom chip development initiatives by Broadcom, Volkswagen, Efabless and others expand the non-standard chip market"
+            },
+            {
+              "keyword": "NVIDIA Price Pressure",
+              "text": "Trainium 3's performance competition weakens NVIDIA's pricing power"
+            }
+          ],
+          "counterpoint": "Despite Trainium 3's 2x performance advantage, Amazon continues large-scale NVIDIA chip adoption, suggesting NVIDIA dependence may not decrease significantly in the near term for the high-performance accelerator market"
+        }
       }
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-11",
-      "item_count": 16,
-      "generated_at": "2026-12-11T10:11:08.177737+00:00",
+      "date": "2026-12-12",
+      "item_count": 6,
+      "generated_at": "2026-12-12T10:32:26.068423+00:00",
       "content": {
         "ko": {},
         "en": {}
@@ -70,9 +178,9 @@
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-11",
-      "item_count": 29,
-      "generated_at": "2026-12-11T10:11:08.177737+00:00",
+      "date": "2026-12-12",
+      "item_count": 7,
+      "generated_at": "2026-12-12T10:32:26.068423+00:00",
       "content": {
         "ko": {},
         "en": {}
