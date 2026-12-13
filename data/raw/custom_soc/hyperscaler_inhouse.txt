@@ -4258,7 +4258,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 	<atom:link href="https://azure.microsoft.com/en-us/blog/feed/" rel="self" type="application/rss+xml" />
 	<link>https://azure.microsoft.com/en-us/blog/</link>
 	<description>Get the latest Azure news, updates, and announcements from the Azure blog. From product updates to hot topics, hear from the Azure experts.</description>
-	<lastBuildDate>Mon, 07 Dec 2026 22:11:05 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 17:14:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -4274,6 +4274,189 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 	<height>32</height>
 </image> 
 	<item>
+		<title>Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</title>
+		<link>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/</link>
+					<comments>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/#respond</comments>
+		
+		<dc:creator><![CDATA[Maneesh Sah]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[Storage]]></category>
+		<category><![CDATA[AI]]></category>
+		<guid isPermaLink="false">https://azure.microsoft.com/en-us/blog/?p=55747</guid>
+
+					<description><![CDATA[<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next.</em></p>
+
+
+
+<p class="wp-block-paragraph">For years, Azure Storage<a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" target="_blank" rel="noopener"></a> has been the file system of Azure, the world’s computer. Now, as AI agents and inference workloads take off, it is also becoming the memory for AI. Agents are stateless, so storage holds the context, state, and knowledge that models and agents rely on to reason and act. At Microsoft Ignite 2026, we introduced the <a href="https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/" target="_blank" rel="noopener"><strong>Azure AI core</strong></a>: a co-engineered foundation in which silicon, compute, storage, and networking work together to improve agent performance, efficiency, security, and control. Storage is a critical part of that system and Ignite this year was one of our strongest showings yet for Azure Storage in terms of innovations, reflecting our commitment to work closely with customers and deliver purpose-built storage shaped by our experience with leading AI labs.</p>
+
+
+
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-ac48c7d9 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://azure.microsoft.com/en-us/products/category/storage" target="_blank" rel="noopener noreferrer">Learn more about Azure Storage tools and products</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">Before we dive into our latest innovations, it&#8217;s worth clarifying who we are building for. Azure Storage offers block, object, and file storage products for three generations of workloads, and each ask more of storage than the one before. Mission-critical applications, such as databases, virtual machines (VM), and backups, put reliability first. Cloud-native and data platforms, such as data lakes, lakehouse analytics, and HPC, have many engines working across shared data. AI, including training, retrieval, agent memory and state, and inference, is the newest and most demanding. The diagram below shows what each demand of storage.</p>
+
+
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a80428&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a80428" class="wp-block-image size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" alt="Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads." src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp" alt='Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads.' class="wp-image-55794 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-768x432.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-300x169.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-809x455.webp 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads.webp 1280w" data-orig-alt="Infographic titled "Storage demands from evolving workloads," comparing scale and performance requirements for cloud infrastructure, data platforms, and AI and agents workloads." src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"><button
+			class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
+			data-wp-init="callbacks.initTriggerButton"
+			data-wp-on--click="actions.showLightbox"
+			data-wp-style--right="state.thisImage.buttonRight"
+			data-wp-style--top="state.thisImage.buttonTop"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button></figure>
+
+
+
+<p class="wp-block-paragraph">These demands stack up rather than replace one another. AI adds new requirements on top of what mission-critical and cloud-native workloads already need, so we start with AI, where the demands are changing fastest, and then cover cloud-native and mission-critical workloads.</p>
+
+
+
+<h2 id="azure-storage-powers-ai-training-inference-and-agents" class="wp-block-heading">Azure Storage powers AI training, inference, and agents </h2>
+
+
+
+<p class="wp-block-paragraph">AI adds new storage demands at every stage of its lifecycle, on top of the resilience, scale, and performance that mission-critical and cloud-native workloads already need. Training and fine-tuning require throughput and capacity for datasets and checkpoints. Inference requires fresh enterprise data and low-latency retrieval. Agents add durable requirements: context, memory, artifacts, runtime state, and auditable logs. Our investments focus on three priorities: feeding GPUs at scale, fast access to enterprise data, and durable memory and state for agents.</p>
+
+
+
+<p class="wp-block-paragraph">Let&#8217;s start with high throughput to maximize your GPUs. <a href="https://aka.ms/BlobStorageTurboTier" target="_blank" rel="noopener"><strong>Azure Blob Storage Turbo</strong> <strong>Tier</strong></a>, in preview, brings SSD-backed performance to a<strong> <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-overview" target="_blank" rel="noopener">standard general-purpose v2</a></strong> account with the same API, endpoint, and namespace. Smart placement keeps active data on flash, tiers cooling data to lower-cost HDD-backed storage, with no transaction charges on Turbo data. We are the only cloud provider offering high throughput, low latency, and cost-efficient tiering in a single storageaccount namespace to support a spectrum of AI workloads.</p>
+
+
+
+<p class="wp-block-paragraph">To move data to GPUs with less overhead, <a href="https://aka.ms/bloboverrdmapreview" target="_blank" rel="noopener"><strong>Blob over RDMA</strong></a> Preview, provides a direct path from storage to GPU memory, host memory, or attached NVMe. Azure Blob Storage is the first hyperscale cloud object storage to support NVIDIA GPU Direct Storage<strong>.</strong> In internal testing, it used upto 95% less CPU per gigabyte transferred and delivered up to six times faster transfer, while preserving familiar Blob control APIs. Paired with Blob Turbo, Blob over RDMA boosts performance even further.</p>
+
+
+
+<p class="wp-block-paragraph">Next is fast and secure access to enterprise data. With <a href="https://aka.ms/BlobAcceleratedListing" target="_blank" rel="noopener"><strong>accelerated listing</strong></a>, List Blobs operations with Apache Arrow, are now up to 25 times faster with up to 15 times lower client CPU. <strong><a href="https://aka.ms/sessionauthblog" target="_blank" rel="noopener noreferrer">Session-based authentication</a></strong>, in preview, enables short-lived, scoped sessions for least privilege access for AI retrieval and agentic workloads with repeated read requests. <a href="https://aka.ms/storage/userboundudsasblog" target="_blank" rel="noopener"><strong>User-bound user delegation SAS</strong></a>, now generally available (GA), benefits delegated access scenarios, where an agent is granted time-bound access only for data that it is allowed to access. Recent <a href="https://aka.ms/storage/defenderimprovementsblog" target="_blank" rel="noopener"><strong>Microsoft Defender for Storage</strong></a> improvements targets on-demand malware scanning, and built-in automated remediation, so threats to data-intensive AI workloads are caught and contained sooner. </p>
+
+
+
+<p class="wp-block-paragraph">Inference needs data close to compute. When inference endpoints scale out, each new GPU node can pull the same model weights from remote storage, leaving GPUs idle. <a href="https://aka.ms/StorageDACS" target="_blank" rel="noopener"><strong>Distributed Accelerator for Cloud Storage</strong></a>, a new open-source cache for Kubernetes, pools node-local NVMe into a shared acceleration tier while Blob remains the durable source of truth. With BlobFuse, in preview, new replicas and restarted nodes reuse cached model weights; in a measured scenario, model fetch time dropped from 55 to 16.3 seconds, 3.38 times faster. Context caching lets agents reuse context instead of recomputing it in a key-value (KV) cache on local NVMe. In a demo with a 64K shared prefix, time to first token dropped 16 times and token throughput rose 10 times.</p>
+
+
+
+<p class="wp-block-paragraph">Finally, agents need memory and state that outlasts a session. <a href="https://devblogs.microsoft.com/azure-sdk/using-azure-blob-storage-as-a-durable-filesystem-for-langchain-deep-agents-2/" target="_blank" rel="noopener"><strong>AzureBlobBackend for LangChain Deep Agents</strong></a>, in preview, and Blob mounts in Azure Container Apps Sandboxes, now generally available, let agents persist plans, memories, and outputs so paused or failed work can resume. To manage this data, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/azure-storage-discovery-now-offers-advanced-capacity-insights/4563651" target="_blank" rel="noopener"><strong>Azure Storage Discovery</strong></a> adds advanced capacity insights in preview and egress details in general availability. Azure Storage Actions adds <a href="https://learn.microsoft.com/en-us/azure/storage-actions/storage-tasks/storage-task-mock-run" target="_blank" rel="noopener noreferrer"><strong>Mock Run</strong></a>, now generally available, to preview a task’s impact before changing data.</p>
+
+
+
+<p class="wp-block-paragraph">For customers who prefer familiar POSIX protocol for training and fine-tuning workloads, <a href="https://aka.ms/AMLFSScale" target="_blank" rel="noopener"><strong>Azure Managed Lustre</strong></a> provides namespace scale and fast paths into memory. It now supports up to 120 PiB in one namespace and up to 2.5 TB/s (~5x the previous limits). Online expansion is generally available, so customers can grow capacity while the file system stays mounted, and rebalancing and first-class Azure Kubernetes Service (AKS) support are in preview. In MLPerf Storage v3.0, it delivered 642 GiB/s of checkpoint write, and 490 GiB/s of recovery read, first in public cloud checkpoint bandwidth.</p>
+
+
+
+<h2 id="scaling-storage-for-cloud-native-applications-and-data-platforms" class="wp-block-heading">Scaling storage for cloud-native applications and data platforms</h2>
+
+
+
+<p class="wp-block-paragraph">Cloud-native applications and analytics platforms go beyond large single VMs or databases and have many compute engines that work across the same datasets. Here, requirements shift from single-system resilience to scale and sharing. Our investments focus on two priorities: scaling capacity and performance independently, enabling you to pay for what you need.</p>
+
+
+
+<p class="wp-block-paragraph">Two years ago, we launched Azure Elastic SAN, the first to bring the SAN model to the cloud. As more demanding applications move to Azure, <a href="http://aka.ms/ESANNextGenBlog" target="_blank" rel="noopener"><strong>Azure Elastic SAN Next Generation</strong></a> Preview is built to scale dynamically. Capacity and performance scale independently, so you add one without paying for the other. Quality of Service tiers let you reserve performance for critical applications, and thin provisioning with autoscale grows physical capacity only as data is written, so you can provision for tomorrow and pay for today. The architecture is designed to scale to 1 PiB, 4 million IOPS, and 160 GB/s of aggregate throughput per SAN.</p>
+
+
+
+<p class="wp-block-paragraph">Next, analytics on Azure now spans Microsoft Fabric, Azure Databricks, and Spark, with OneLake giving them a common place to work with data. Customer’s data should not have to move every time their compute changes. Azure Data Lake Storage (ADLS), built for big data analytics and the storage foundation under these engines, is designed around that idea. It is faster: <a href="https://techcommunity.microsoft.com/blog/analyticsonazure/optimize-selective-analytics-reads-in-azure-data-lake-storage-with-abfs-vectored/4564592" target="_blank" rel="noreferrer noopener"><strong>Vectored read</strong></a> in the ABFS driver merges nearby reads and fetches them in parallel, so Spark queries run faster. In Microsoft testing with a TPC-DS-derived workload, queries finished 9 to 12 percent faster, with 15 to 22 percent fewer read calls and 19 to 41 percent lower P99 latency where results vary by workload. It is open: your data stays in one copy, Azure Databricks can read data in OneLake, and ADLS Gen2 data can be shortcut into OneLake.</p>
+
+
+
+<h2 id="migrate-and-optimize-your-mission-critical-workloads-on-azure" class="wp-block-heading">Migrate and optimize your mission-critical workloads on Azure</h2>
+
+
+
+<p class="wp-block-paragraph">Mission-critical applications are the systems a business cannot afford to have slow or unavailable such as the databases behind Epic, SAP HANA, and other transactional systems. Our investments focus on strengthening resilience, delivering comprehensive business continuity and disaster recovery (BCDR) support, and scaling limits to match on-premises environments.</p>
+
+
+
+<p class="wp-block-paragraph">Let’s start with resilience. Azure Disks adds four new capabilities that make recovery faster, simpler, and safer for mission-critical workloads. <a href="https://aka.ms/MultiFDsWithinAZone" target="_blank" rel="noopener"><strong>Multiple storage fault domains</strong></a> within an availability zone, now in preview, let latency-sensitive applications keep their VMs in one zone while spreading VMs and disks across separate fault domains, so a single hardware failure no longer affects every VM. Instant <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/virtual-machines-create-restore-points" target="_blank" rel="noopener"><strong>access through VM restore points</strong></a>, now generally available lets Premium SSD v2 and Ultra Disk restores begin immediately while snapshot data copies in the background, so applications such as Epic can rebuild an environment instantly. Multi-disk crash-consistent snapshots, now in preview, capture all Premium SSD v2 and Ultra Disk disks attached to a VM together without guest-agent orchestration. <a href="https://aka.ms/ImmutableDiskSnapshots" target="_blank" rel="noopener"><strong>Immutable snapshots</strong></a>, also in preview, let you set a retention period that protects recovery points from accidental edits or deletion.</p>
+
+
+
+<p class="wp-block-paragraph">Next is scale. Many customers want to bring large NAS environments to Azure without redesigning them. <a href="https://aka.ms/AzureFilesScalePerformanceBlog" target="_blank" rel="noopener"><strong>Azure Files Scale Performance</strong></a>, in preview on SSD, raises each share to as much as 1 PiB (4x), 1 million IOPS (10x), and 20 GiB/s (2x), giving genomics, seismic processing, HPC, and AI inferencing workloads room to grow on a single namespace. <a href="https://aka.ms/AzureFilesNFSHDD" target="_blank" rel="noopener"><strong>NFS on Standard HDD</strong></a> Preview, brings low-cost storage for general purpose shares, and metadata caching for SMB shares, now GA, speeds logons and file opens for large virtual desktop populations. <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/enhanced-data-protection-for-azure-files/4563333" target="_blank" rel="noopener"><strong>Revert snapshot, Storage Mover replication across regions, and NFS vaulted backup</strong></a>, all in preview, simplify recovery. Microsoft Foundry and Microsoft Copilot connectors let agents use existing file shares, agents on AKS and Azure Container Apps keep files and state across sandbox sessions. For performance-sensitive workloads such as EDA, <a href="https://aka.ms/ANFExtraLV" target="_blank" rel="noopener"><strong>Azure NetApp Files</strong></a> large-volume breakthrough mode (GA), delivering up to 80 GiB/s per volume and 5,340 job sets (1.85x higher performance) in our latest EDA benchmark, with latency near flat at 0.54 ms. Extra-large volumes, in preview, reach 7.2 PiB with cool access.</p>
+
+
+
+<p class="wp-block-paragraph">Finally, creating value starts with knowing your data estate and where each workload belongs. In public preview, NAS assessment in <a href="https://aka.ms/AzureCatalystBlog" target="_blank" rel="noopener"><strong>Azure Catalyst</strong></a> (previously Azure Migrate) inventories Dell PowerScale/Isilon and NetApp ONTAP shares and compares readiness, right-sized configurations, and monthly costs for Azure Files, Azure Blob Storage, and, for NetApp sources, Azure NetApp Files. <a href="https://azure.microsoft.com/en-us/products/storage-mover" target="_blank" rel="noopener"><strong>Azure Storage Mover</strong></a> provides agentless migration from on-premises SMB, Google Cloud Storage, Oracle Cloud, S3-compatible storage, AWS S3, and Amazon FSx, preserving ACLs and timestamps. Partners extend migration support across file, object, SAN, and data lake estates, and the tooling comes at no extra cost.</p>
+
+
+
+<h2 id="storage-partners-for-migration-data-protection-and-ai" class="wp-block-heading">Storage partners for migration, data protection, and AI</h2>
+
+
+
+<p class="wp-block-paragraph">Every customer&#8217;s journey is different, so choice matters across migration and modernization, data protection, and AI infrastructure. Our partners bring familiar SAN and NAS experiences, cyber-resilient backup and recovery, data management, and AI-optimized solutions. At Ignite. <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/azure-native-commvault-cloud-is-now-generally-available/4573783" target="_blank" rel="noopener"><strong>Commvault</strong></a> became an Azure Native service in the Azure portal, VAST Data AI OS general availability on Azure, and Veeam Vault added an Archive Tier. If you are evaluating alternatives to on-premises NAS, SAN, or disk-based data protection <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/surviving-the-storage-apocalypse-with-everpure-cloud-azure-native/4573036" target="_blank" rel="noopener"><strong>Everpure</strong></a>, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/stop-paying-more-for-legacy-scale-out-nas-modernize-to-azure-with-qumulo-/4573030" target="_blank" rel="noopener"><strong>Qumulo</strong></a>, and <a href="https://techcommunity.microsoft.com/blog/AzureStorageBlog/modernizing-on-premises-backup-to-cyber-resilience-with-rubrik-and-azure-storage/4573035" target="_blank" rel="noopener"><strong>Rubrik</strong></a> are now offering free assessment and migration for qualified customers.</p>
+
+
+
+<p class="wp-block-paragraph">For fast reliable access to Enterprise data, <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/blob-access-points-overview" target="_blank" rel="noopener"><strong>Blob access points</strong></a> connect partner data on-premises to Azure services without requiring additional copies. Data on supported platforms can appear as a container in your storage account, so Foundry IQ, Azure Machine Learning, and Foundry to read it through familiar Blob APIs, governed by Azure RBAC. Public endpoints are generally available, and private networking is in preview.</p>
+
+
+
+<h2 id="get-started" class="wp-block-heading">Get started</h2>
+
+
+
+<p class="wp-block-paragraph">Great foundations do more than support the applications we know. They make room for what customers will build next. Explore the latest <a href="https://techcommunity.microsoft.com/category/azure/blog/azurestorageblog" target="_blank" rel="noopener"><strong>Azure Storage capabilities</strong></a>, <a href="https://techcommunity.microsoft.com/blog/azurestorageblog/discover-and-assess-on-premises-network-attached-storage-nas-shares-using-azure-/4568287" target="_blank" rel="noopener"><strong>plan your migration</strong></a>, and connect with our partner ecosystem and Azure Storage Tech Community. For any questions, reach out at <a href="mailto:azurestoragefeedback@microsoft.com" target="_blank" rel="noopener noreferrer">azurestoragefeedback@microsoft.com</a>.</p>
+
+
+
+<div class="is-style-inline wp-block-bloginabox-theme-promotional">
+	
+<div class="promotional promotional--has-media promotional--media-right">
+	<div class="promotional__wrapper">
+		<div class="promotional__content-wrapper">
+			<div class="promotional__content">
+				
+
+<h2 id="get-started-with-azure-storage" class="wp-block-heading"> Get started with Azure Storage</h2>
+
+
+
+<p class="wp-block-paragraph" id="get-started-with-azure-storage">Secure, high-performance, reliable, and scalable cloud storage.</p>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a aria-label="Learn more: Get started with Azure Storage" data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction" target="_blank" rel="noopener noreferrer">Learn more</a></div>
+</div>
+
+			</div>
+		</div>
+					<div class="promotional__media-wrapper">
+				<div class="promotional__media">
+											<img decoding="async" width="2448" height="1584" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H.jpg" class="attachment-full size-full" alt="Blue abstract shapes on a blue background." loading="lazy" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H.jpg 2448w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-300x194.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-1024x663.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-768x497.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-1536x994.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/09/FY26AE-Azure-Composite-EnergyBlue-010-H-2048x1325.jpg 2048w" sizes="auto, (max-width: 2448px) 100vw, 2448px" />									</div>
+			</div>
+			</div>
+</div>
+</div>
+
+
+
+<p class="wp-block-paragraph"></p>
+<p>The post <a href="https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+				<dc:creator><![CDATA[Aung Oo]]></dc:creator>
+	</item>
+		<item>
 		<title>From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</title>
 		<link>https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/</link>
 					<comments>https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/#respond</comments>
@@ -4376,7 +4559,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c8f88b&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c8f88b" class="wp-block-image size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1024" height="576" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg" alt="The perceive, reason, act, and manage flowchart. " class="wp-image-55692" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B.jpg 1920w" sizes="(max-width: 1024px) 100vw, 1024px" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a85657&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a85657" class="wp-block-image size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1024" height="576" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg" alt="The perceive, reason, act, and manage flowchart. " class="wp-image-55692" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B.jpg 1920w" sizes="(max-width: 1024px) 100vw, 1024px" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4414,7 +4597,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">These capabilities are already taking shape in customer environments. <strong>Unilever</strong>, a global consumer goods company whose products reach 3.7 billion consumers every day, worked with Microsoft and partners, including Accenture, to build a digital twin of an entire factory. Azure IoT Operations contextualizes sensor data to help teams identify bottlenecks, test interventions, and act before issues affect production. Together with our partners, we are excited to help Unilever scale this blueprint across its manufacturing network.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c9050f&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c9050f" class="wp-block-image size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp" alt="Unilever Physical AI factory operations demo at Ignite." class="wp-image-55654 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a86499&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a86499" class="wp-block-image size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp" alt="Unilever Physical AI factory operations demo at Ignite." class="wp-image-55654 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/image.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4548,7 +4731,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">This operational visibility is complemented by agent access controls: Oracle AI Database@Azure supports Microsoft Entra authentication and Oracle Deep Data Security, helping agents stay within users’ existing permissions while database calls run through the managed model context protocol (MCP) server and activity remains auditable across your Oracle database estate.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c94d7f&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c94d7f" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp" alt="Azure Workload Center for Oracle showing degraded workload health for the Caldova Oracle workload. Copilot summarizes the issue and identifies database services as the cause, while the Run Oracle agent provides workload-aware troubleshooting and resolution options." class="wp-image-55525 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8b781&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8b781" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp" alt="Azure Workload Center for Oracle showing degraded workload health for the Caldova Oracle workload. Copilot summarizes the issue and identifies database services as the cause, while the Run Oracle agent provides workload-aware troubleshooting and resolution options." class="wp-image-55525 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/azure_workload_health_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4588,7 +4771,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">Together, Microsoft and Oracle are bringing intelligence to the workflows that run the business: giving analysts, planners and controllers the power to understand margin changes, analyze shifts in demand, resolve reconciliation issues, and act on supply chain disruptions. Copilot analyzes Oracle transaction data and enriches it with context from <a href="https://www.microsoft.com/en/copilot/features/work-iq" target="_blank" rel="noopener noreferrer">Work IQ</a>, drawn from meetings, email, documents and Teams, to identify exceptions, draft an explanation, and prepare a governed action plan for review. Rather than another dashboard, or disconnected chatbot, this is AI in the flow of work, grounded in systems of record maintained in Oracle AI Database.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c95b79&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c95b79" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp" alt="Microsoft Excel connected to Oracle Autonomous A I Database, showing country sales data in a worksheet and an A I assistant retrieving and presenting results from the Oracle database." class="wp-image-55496 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8c719&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8c719" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp" alt="Microsoft Excel connected to Oracle Autonomous A I Database, showing country sales data in a worksheet and an A I assistant retrieving and presenting results from the Oracle database." class="wp-image-55496 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/3_Excel_Addin_AI_Assistant_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4624,7 +4807,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">In another scenario, a customer service agent, grounded through <a href="https://azure.microsoft.com/en-us/products/ai-foundry/iq/" target="_blank" rel="noopener noreferrer">Foundry IQ</a>, can answer questions about a policy or an account with supporting citations, and recall the customer history from Oracle-backed memory, retrieve similar past interactions, and responds with context.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863c96789&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863c96789" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp" alt="Microsoft Foundry showing an A I agent connected to Oracle A I Database. In the chat, the agent responds to a request for 2025 sales by month with results retrieved directly from the Oracle database." class="wp-image-55495 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2a8d7fd&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2a8d7fd" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp" alt="Microsoft Foundry showing an A I agent connected to Oracle A I Database. In the chat, the agent responds to a request for 2025 sales by month with results retrieved directly from the Oracle database." class="wp-image-55495 webp-format" srcset="" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/foundry1_highlight_upscaled.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -4909,7 +5092,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863c9a6e1"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a927c6"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -4923,7 +5106,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863c9a6e1", options);
+				ump("ump-6b19ff2a927c6", options);
 			});
 		</script>
 	</div>
@@ -5275,7 +5458,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863c9ea3f"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a96de8"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5289,7 +5472,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863c9ea3f", options);
+				ump("ump-6b19ff2a96de8", options);
 			});
 		</script>
 	</div>
@@ -5337,7 +5520,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863c9eee4"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a9721b"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5351,7 +5534,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863c9eee4", options);
+				ump("ump-6b19ff2a9721b", options);
 			});
 		</script>
 	</div>
@@ -5411,7 +5594,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863c9f42d"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a97783"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5425,7 +5608,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863c9f42d", options);
+				ump("ump-6b19ff2a97783", options);
 			});
 		</script>
 	</div>
@@ -5527,7 +5710,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863ca0274"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a981de"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5541,7 +5724,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863ca0274", options);
+				ump("ump-6b19ff2a981de", options);
 			});
 		</script>
 	</div>
@@ -5684,7 +5867,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863ca5762"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2a9c824"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -5698,7 +5881,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863ca5762", options);
+				ump("ump-6b19ff2a9c824", options);
 			});
 		</script>
 	</div>
@@ -6044,7 +6227,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 										<content:encoded><![CDATA[
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863caccb3"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2aa2fdb"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -6058,7 +6241,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863caccb3", options);
+				ump("ump-6b19ff2aa2fdb", options);
 			});
 		</script>
 	</div>
@@ -6163,7 +6346,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 <p class="wp-block-paragraph">Continuous improvement in <a href="https://ai.azure.com/home" target="_blank" rel="noopener noreferrer">Foundry</a> follows four steps, repeated, so each pass builds on the last: <strong>Establish</strong>, <strong>Identify</strong>, <strong>Optimize</strong>, then <strong>Validate and repeat</strong>.</p>
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cae54e&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cae54e" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp" alt="Graphic showing four-step continuous improvement cycle in Microsoft Foundry." class="wp-image-55516 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-300x204.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-768x522.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1536x1044.webp 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-2048x1393.webp 2048w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp"><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2aa4642&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2aa4642" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp" alt="Graphic showing four-step continuous improvement cycle in Microsoft Foundry." class="wp-image-55516 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-300x204.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-768x522.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1536x1044.webp 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-2048x1393.webp 2048w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp"><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -6238,7 +6421,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 
 
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863caf71c&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863caf71c" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" width="1120" height="630" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/AgentOptimizer-Blog-GIF.gif" alt="Microsoft Foundry Agent Optimizer showing optimization runs that improve agent quality and cost." class="wp-image-55536" /><button
+<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19ff2aa56cb&quot;}" data-wp-interactive="core/image" data-wp-key="6b19ff2aa56cb" class="wp-block-image aligncenter size-full wp-lightbox-container"><img decoding="async" width="1120" height="630" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/AgentOptimizer-Blog-GIF.gif" alt="Microsoft Foundry Agent Optimizer showing optimization runs that improve agent quality and cost." class="wp-image-55536" /><button
 			class="lightbox-trigger"
 			type="button"
 			aria-haspopup="dialog"
@@ -6299,7 +6482,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 
 <figure class="wp-block-bloginabox-theme-ump-embed wp-block-msx-ump-embed" class="wp-block-bloginabox-theme-ump-embed" data-bi-mto="true" role="presentation">
 	<div class="wp-block-embed__wrapper">
-		<universal-media-player id="ump-6b19863caff14"></universal-media-player>
+		<universal-media-player id="ump-6b19ff2aa5c4a"></universal-media-player>
 		<script type="module">
 			const currentTheme =
 				localStorage.getItem('blogInABoxCurrentTheme') ||
@@ -6313,7 +6496,7 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 			}
 
 			document.addEventListener('DOMContentLoaded', () => {
-				ump("ump-6b19863caff14", options);
+				ump("ump-6b19ff2aa5c4a", options);
 			});
 		</script>
 	</div>
@@ -7331,363 +7514,5 @@ CACHE 1 hit / 1 miss (50%) · raster: 1/1 · vision: 0/1&lt;/code&gt;&lt;/pre&gt
 		
 		
 			</item>
-		<item>
-		<title>Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</title>
-		<link>https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/</link>
-		
-		<dc:creator><![CDATA[Selim Bilgin]]></dc:creator>
-		<pubDate>Thu, 05 Nov 2026 16:00:00 +0000</pubDate>
-				<category><![CDATA[Compute]]></category>
-		<guid isPermaLink="false">https://azure.microsoft.com/en-us/blog/?p=54813</guid>
-
-					<description><![CDATA[<p>Discover how Microsoft is accelerating electronic design automation (EDA) workloads with Azure Cobalt 200 VMs. Explore early performance results demonstrating faster simulation, verification, and static timing analysis, along with the benefits of scalable cloud infrastructure for silicon design and development.</p>
-<p>The post <a href="https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/">Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[
-<div class="wp-block-bloginabox-theme-post-alert" role="alert" aria-live="polite" data-bi-an="alert">
-	<div class="alert-content">
-		Azure Cobalt 200 VMs is now generally available. <a href="https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/" target="_blank" rel="noreferrer noopener">Read more</a>.	</div>
-</div>
-
-
-
-<p class="wp-block-paragraph">Every Azure chip Microsoft has built started as electronic design automation (EDA) jobs used to design, test, and validate silicon before it is manufactured. This includes simulation sweeps that run for days, verification regressions that fan out across thousands of cores overnight, and physical signoff runs that use hundreds of gigabytes of memory for a single block. Together, these workloads account for hundreds of millions of compute jobs each year. Today we’re sharing early results from our next step in that evolution: running EDA workloads on <a href="https://aka.ms/Cobalt200VMs-GA" id="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noreferrer noopener"><strong>Azure Cobalt 200</strong></a>, Azure’s custom compute infrastructure built on the Arm Neoverse CSS V3. In our silicon design environment, the evaluated EDA workloads ran with <strong>1.30x to 4.15x more performance</strong> than on Cobalt 100 across a range of testing scenarios, from simulation to verification to static timing analysis.</p>
-
-
-
-<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-ac48c7d9 wp-block-buttons-is-layout-flex">
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noopener noreferrer noreferrer noopener">Learn more about Azure Cobalt 200 VMs</a></div>
-</div>
-
-
-
-<p class="wp-block-paragraph">Traditionally, EDA workloads ran on fixed, on-premise x86 server capacity, sized for peak demand with periods of underutilization. The shift to cloud-based EDA on Microsoft Azure offered a new level of flexibility, scale, and reliability on compute-intensive silicon design workloads. Using <a href="https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/cobalt-overview" target="_blank" rel="noreferrer noopener">Azure Cobalt-based virtual machine</a> (VM) instances, silicon engineering teams at Microsoft are experiencing significant performance and efficiency improvements on EDA workloads that Azure customers are seeing across many workloads—optimizing the performance and speed of designing increasingly sophisticated silicon for increasingly complex cloud systems.</p>
-
-
-
-<p class="wp-block-paragraph">In this blog, we highlight results from Cadence Xcelium and Cadence Spectre, Synopsys PrimeTime and Synopsys VCS, and Siemens Calibre tools. Tools enabled on Cobalt 100 ran unmodified in our Cobalt 200 evaluation, allowing us to focus on performance testing rather than functionality.</p>
-
-
-
-<h2 class="wp-block-heading" id="why-cobalt-200-suits-eda">Why Cobalt 200 suits EDA</h2>
-
-
-
-<p class="wp-block-paragraph">EDA spans workloads with very different compute requirements:</p>
-
-
-
-<ul class="wp-block-list">
-<li class="wp-block-list-item"><strong>Circuit and analog simulation</strong> — optimized for highly parallel workloads, with sensitivity to memory behavior.</li>
-
-
-
-<li class="wp-block-list-item"><strong>Functional and formal verification</strong> — throughput-driven, with large numbers of independent jobs running concurrently.</li>
-
-
-
-<li class="wp-block-list-item"><strong>Implementation and signoff</strong> — memory-intensive and bandwidth-sensitive, with long-running jobs.</li>
-</ul>
-
-
-
-<p class="wp-block-paragraph">For computer-aided design (CAD) managers, predictable per-core performance is essential to planning overnight regressions. Per-core performance measured on a lightly loaded VM does not necessarily hold as concurrency increases. Verification farms need predictable throughput when VMs are heavily loaded.</p>
-
-
-
-<p class="wp-block-paragraph">Cobalt 200 combines physical cores without the overhead of hyperthreading, dedicated 3MB L2 cache per core, and high provisioned memory bandwidth to support concurrent workloads. These core and memory architecture characteristics support strong per-core performance at high utilization. </p>
-
-
-
-<h2 class="wp-block-heading" id="what-we-measured">What we measured</h2>
-
-
-
-<p class="wp-block-paragraph">We tested Cobalt 200 with workloads from several stages of Microsoft’s silicon development flow, including RTL and gate-level simulation, static timing, physical verification, and analog simulation, comparing job completion time with Cobalt 100 and selected x86 Azure VMs.</p>
-
-
-
-<p class="wp-block-paragraph">All tested VMs were configured with the maximum number of cores possible for high throughput<sup> 5</sup>, multiple jobs were concurrently executed on the VM to validate the performance under high load conditions. Throughput is normalized per logical core. For the Cobalt 100, Cobalt 200, and hx176rs configurations, logical cores are also physical cores. </p>
-
-
-
-<h2 class="wp-block-heading" id="consolidated-eda-workload-results">Consolidated EDA workload results</h2>
-
-
-
-<figure class="wp-block-table is-style-stripes"><table class="has-fixed-layout"><thead><tr><th>Workload</th><th>EDA tool</th><th>Measure</th><th>Cobalt 200 result</th></tr></thead><tbody><tr><td><strong>Digital simulation</strong></td><td>Cadence Xcelium<sup>1</sup></td><td>Peak throughput per logical core</td><td><strong>More than 40% higher</strong> than any other tested system</td></tr><tr><td><strong>Digital simulation</strong></td><td>Synopsys VCS<sup>1</sup></td><td>Peak throughput per logical core</td><td><strong>More than 40% higher</strong> than any other tested system</td></tr><tr><td><strong>Analog and mixed-signal simulation</strong></td><td>Cadence Spectre<sup>2</sup></td><td>Throughput per logical core</td><td><strong>38% higher</strong> generation over generation; exceeded tested x86 Azure VMs</td></tr><tr><td><strong>Physical verification</strong></td><td>Siemens Calibre<sup>3</sup> DRC</td><td>Wall time / relative performance</td><td><strong>23% lower</strong> wall time; 1.30× relative performance versus Cobalt 100</td></tr><tr><td><strong>Static timing analysis</strong></td><td>Synopsys PrimeTime<sup>4</sup></td><td>Peak throughput per logical core</td><td><strong>2.0×</strong> Cobalt 100; exceeded tested x86 Azure VMs</td></tr></tbody></table></figure>
-
-
-
-<h2 class="wp-block-heading" id="digital-simulation">Digital simulation</h2>
-
-
-
-<p class="wp-block-paragraph">Cadence Xcelium and Synopsys VCS are tools used to simulate and verify digital designs. RTL simulation is central to functional verification and can consume significant compute capacity as teams run large regression suites. When testing RTL workloads using both simulators, optimally loaded Cobalt 200 systems delivered significantly greater peak throughput than the previous generation. For the workload tested on Xcelium and VCS, Cobalt 200 delivered more than <strong>40% higher throughput per logical core than any other system we tested</strong>.</p>
-
-
-
-<p class="wp-block-paragraph">Throughput is normalized per logical core to account for the VMs’ different core counts.</p>
-
-
-
-<p class="wp-block-paragraph">Cobalt 200 was optimized for EDA workloads through increased cache size and improved memory bandwidth per core. Our results demonstrate that Cobalt 200 design optimizations generate significantly improved performance for logic simulation workloads. </p>
-
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc4ce0&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc4ce0" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="575" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-1024x575.jpg" alt="Bar chart comparing Cadence Xcelium RTL simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 4.15x throughput, compared with 2.89x for x86-A and 1.67x for x86-B, delivering at least 40% higher throughput than x86-A." class="wp-image-54890" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-1024x575.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-768x431.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1-809x455.jpg 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Xcelium-RTLSimulation-Throughput-1.jpg 1132w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button></figure>
-
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc56a7&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc56a7" class="wp-block-image size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="602" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-1024x602.jpg" alt="Bar chart comparing Synopsys VCS RTL simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 2.58x throughput, compared with 1.84x for x86-A and 1.32x for x86-B, delivering at least 40% higher throughput than x86-A." class="wp-image-54885" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-1024x602.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-300x176.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput-768x451.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-VCS-RTL-Simulation-Throughput.jpg 1149w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption"><em>Figure 1 and 2. Cadence Xcelium RTL and Synopsys VCS simulation throughput for an internal <em>real simulation </em>test case, normalized jobs per hour per logical core; Cobalt 100 = 1.0. </em></figcaption></figure>
-
-
-
-<h2 class="wp-block-heading" id="analog-and-mixed-signal-simulation">Analog and mixed signal simulation</h2>
-
-
-
-<p class="wp-block-paragraph">Cadence Spectre is used for analog and mixed-signal circuit simulation. Analog and mixed-signal circuit simulation workloads differ from RTL simulation and are dominated by multithreaded performance. We tested Cadence Spectre on Cobalt 200 and observed <strong>38% higher throughput per logical core </strong>generation over generation, and delivered 11-52% higher throughput per logical core compared with all other platforms tested. </p>
-
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc6200&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc6200" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="570" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-1024x570.jpg" alt="Bar chart comparing Cadence Spectre analog simulation throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 1.38x throughput, compared with 1.24x for x86-A and 0.91x for x86-B, delivering the highest throughput among the four configurations." class="wp-image-54891" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-1024x570.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-300x167.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1-768x427.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Cadence-Spectre-Analog-Simulation-Throughput-1.jpg 1165w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption"><em>Figure 3. Cadence Spectre analog simulation throughput for an internal test case, normalized jobs per hour per logical core; Cobalt 100 = 1.0. </em></figcaption></figure>
-
-
-
-<p class="wp-block-paragraph">This result shows meaningful progress between Cobalt generations. </p>
-
-
-
-<h2 class="wp-block-heading" id="physical-verification">Physical verification</h2>
-
-
-
-<p class="wp-block-paragraph">Siemens Calibre DRC checks a design’s physical layout against manufacturing design rules before tapeout.</p>
-
-
-
-<p class="wp-block-paragraph">For the Calibre workload we tested DRC against an IP Macro with 16 cores per job, Cobalt 200 completed the run in approximately 23% lower wall time than Cobalt 100, equivalent to 1.30x relative performance. It also outperformed the selected x86 Azure VMs at the same per-job core count.</p>
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc7222&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc7222" class="wp-block-image aligncenter size-large wp-lightbox-container"><img decoding="async" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp" alt="Bar chart comparing Siemens Calibre DRC performance using 16 cores, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 1.30x performance, compared with 0.86x for x86-A and 1.08x for x86-B, delivering the highest performance among the four configurations." class="wp-image-54909 webp-format" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-300x169.webp 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-768x432.webp 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-809x455.webp 809w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog.webp 1280w" data-orig-src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/261102_Cobalt-EDA_Blog-1024x576.webp"><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption"><em>Figure 4. Siemens Calibre DRC performance for an internal test case using 16 cores per job</em>. Relative performance is Cobalt 100 mean total wall time divided by each platform&rsquo;s mean total wall time; Cobalt 100 = 1.0.</figcaption></figure>
-
-
-
-<h2 class="wp-block-heading" id="static-timing-analysis-on-synopsys-primetime">Static timing analysis on Synopsys PrimeTime</h2>
-
-
-
-<p class="wp-block-paragraph">Synopsys PrimeTime is used for static timing analysis to verify that a design meets its timing requirements. For the PrimeTime workload tested with 16 cores per job, Cobalt 200 delivered 2x the peak throughput per logical core of Cobalt 100 and exceeded the selected x86 Azure VMs. Figure 5 compares each VM platform’s highest measured throughput value, normalized to Cobalt 100.</p>
-
-
-
-<figure data-wp-context="{&quot;imageId&quot;:&quot;6b19863cc7ebf&quot;}" data-wp-interactive="core/image" data-wp-key="6b19863cc7ebf" class="wp-block-image aligncenter size-large wp-lightbox-container"><img loading="lazy" decoding="async" width="1024" height="570" data-wp-class--hide="state.isContentHidden" data-wp-class--show="state.isContentVisible" data-wp-init="callbacks.setButtonStyles" data-wp-on--click="actions.showLightbox" data-wp-on--load="callbacks.setButtonStyles" data-wp-on--pointerdown="actions.preloadImage" data-wp-on--pointerenter="actions.preloadImageWithDelay" data-wp-on--pointerleave="actions.cancelPreload" data-wp-on-window--resize="callbacks.setButtonStyles" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-1024x570.jpg" alt="Bar chart comparing Synopsys PrimeTime static timing throughput, normalized to Azure Cobalt 100. Azure Cobalt 200 achieves 2.03x throughput, compared with 1.45x for x86-A and 1.21x for x86-B, delivering the highest throughput among the four configurations." class="wp-image-54888" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-1024x570.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-300x167.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput-768x428.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Synopsys-PrimeTime-Static-Timing-Throughput.jpg 1144w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><button
-			class="lightbox-trigger"
-			type="button"
-			aria-haspopup="dialog"
-			data-wp-bind--aria-label="state.thisImage.triggerButtonAriaLabel"
-			data-wp-init="callbacks.initTriggerButton"
-			data-wp-on--click="actions.showLightbox"
-			data-wp-style--right="state.thisImage.buttonRight"
-			data-wp-style--top="state.thisImage.buttonTop"
-		>
-			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
-				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
-			</svg>
-		</button><figcaption class="wp-element-caption"><em>Figure 5. Synopsys PrimeTime peak job throughput for an internal test case, using 16 cores per job and normalized to jobs per hour per logical core; Cobalt 100 = 1.0.</em> </figcaption></figure>
-
-
-
-<h2 class="wp-block-heading" id="more-than-just-an-soc-platform-level-advantages-to-cobalt-200">More than just an SoC: Platform-level advantages to Cobalt 200</h2>
-
-
-
-<p class="wp-block-paragraph">A higher-performance compute SoC only helps if the rest of the platform scales its performance as well. EDA workloads depend on high-bandwidth and low-latency storage and data movement, and demand varies throughout a silicon program. Verification activity can spike before a milestone, while physical verification and signoff activity increase toward tapeout. Demand can fall sharply once those milestones are completed.</p>
-
-
-
-<p class="wp-block-paragraph">Running on Azure pairs Cobalt 200 compute with:</p>
-
-
-
-<ul class="wp-block-list">
-<li class="wp-block-list-item"><strong>Elastic capacity</strong>: provisioning compute capacity for a regression campaign or signoff push, then release it as demand falls. Size for the workload, not the annual peak.</li>
-
-
-
-<li class="wp-block-list-item"><strong>High-performance storage: </strong>supporting the data demands of large design databases, waveform dumps, and physical verification runs.</li>
-
-
-
-<li class="wp-block-list-item"><strong>Global capacity</strong>: aligning deployments with engineering locations, data residency requirements, and regional availability.</li>
-
-
-
-<li class="wp-block-list-item"><strong>Adjacency to Azure AI services</strong>: As agentic and AI-assisted design workflows evolve, proximity between AI inference services and Cobalt 200 compute creates opportunities for tighter integration of AI-powered reasoning with EDA execution. This <strong>reduces</strong> data movement overhead, accelerates iterative design and verification cycles, and enables AI agents to orchestrate complex engineering workflows more efficiently.</li>
-</ul>
-
-
-
-<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">Microsoft is a key partner for Cadence, and our collaboration on Cobalt spans multiple generations of Azure silicon. With Cadence EDA workflows now qualified on Cobalt 200, we are extending that collaboration to the latest generation of Azure infrastructure and giving semiconductor teams greater flexibility in how they access and scale compute for demanding design and verification workloads.</p>
-<cite><strong>—Paul Cunningham, Sr. VP &amp; GM, System Verification Group, Cadence</strong></cite></blockquote>
-
-
-
-<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">As semiconductor designs grow increasingly complex, engineering teams face mounting pressure to accelerate silicon development while managing growing compute demands. Executing Siemens EDA solutions on Microsoft Azure Cobalt 200 provides an efficient, scalable platform for demanding verification and signoff workloads. Our collaboration with Microsoft demonstrates the value of matching the right workloads to the right compute architecture to advance silicon innovation.</p>
-<cite><strong>—Craig Johnson, VP of Cloud Solutions, Siemens EDA</strong></cite></blockquote>
-
-
-
-<blockquote class="wp-block-quote has-quote-default-font-size is-layout-flow wp-block-quote-is-layout-flow">
-<p class="wp-block-paragraph">Our longstanding partnership with Microsoft is grounded in a shared commitment to help engineering teams tackle increasingly complex design challenges. We congratulate Microsoft on the impressive performance of Cobalt 200, developed using Synopsys’ comprehensive EDA flow spanning verification, implementation and signoff, together with HAPS hardware prototyping and Synopsys IP. We’re excited to see Cobalt 200 delivering meaningful performance gains generation-on-generation, including more than 40% faster runtimes with Synopsys VCS and 2x per-core throughput with Synopsys PrimeTime. We look forward to continuing our collaboration to help engineering teams advance the next generation of AI silicon.</p>
-<cite><strong>—Sanjay Bali, Senior Vice President of EDA Product Management and Strategy at Synopsys</strong></cite></blockquote>
-
-
-
-<h2 class="wp-block-heading" id="designing-next-generation-cobalt-with-cobalt-200">Designing Next-Generation Cobalt with Cobalt 200</h2>
-
-
-
-<p class="wp-block-paragraph">There’s a virtuous cycle between silicon development and EDA performance: EDA tools helped bring Cobalt 200 to life, and now Cobalt 200 is accelerating those same design and verification workloads for our next-generation Cobalt products. By observing how EDA workloads perform at scale, we gain insights that help shape future generations of Cobalt and Azure compute infrastructure, with each generation helping design and improve the next. </p>
-
-
-
-<h2 class="wp-block-heading" id="what-comes-next">What comes next</h2>
-
-
-
-<p class="wp-block-paragraph">Our early tests show significant progress for EDA on Cobalt 200. Existing Arm-enabled tools ran without workflow changes, and the tested workloads performed competitively against the selected x86 Azure VMs. Xcelium and PrimeTime showed a particularly large improvement over Cobalt 100. Spectre and Calibre which were strong performers on Cobalt 100 also improved generation over generation, and we are working with our EDA partners on further tuning of multiple tools.</p>
-
-
-
-<p class="wp-block-paragraph">We are broadening workload coverage, validating results on a greater scale, and continuing to collaborate with our EDA partners as Cobalt 200 enters general availability.</p>
-
-
-
-<p class="wp-block-paragraph">If you&#8217;re evaluating cloud infrastructure for semiconductor design, we invite you to test your EDA workflows on <a href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noreferrer noopener">Azure Cobalt 200 VMs</a>.</p>
-
-
-
-<ul class="wp-block-list">
-<li class="wp-block-list-item"><em>Learn more about Cobalt at Microsoft Ignite: </em><a href="https://ignite.microsoft.com/en-US/sessions/1787856640202001EbGn-1791588234328001CsHm?source=sessions" target="_blank" rel="noopener noreferrer"><em>Cobalt 200: Delivering Azure&#8217;s Best Performance And Efficiency</em></a></li>
-
-
-
-<li class="wp-block-list-item"><em>Check out <a href="https://aka.ms/silicontosystems" target="_blank" rel="noopener noreferrer">Microsoft’s silicon to system approach to infrastructure</a>.</em></li>
-</ul>
-
-
-
-<div class="is-style-inline wp-block-bloginabox-theme-promotional">
-	
-<div class="promotional promotional--has-media promotional--media-right">
-	<div class="promotional__wrapper">
-		<div class="promotional__content-wrapper">
-			<div class="promotional__content">
-				
-
-<h2 class="wp-block-heading" id="run-next-generation-ai-workloads-with-azure-cobalt-200">Run next-generation AI workloads with Azure Cobalt 200</h2>
-
-
-
-<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
-<div class="wp-block-button"><a aria-label="Learn more: Run next-generation AI workloads with Azure Cobalt 200" data-bi-an="Global CTA" data-bi-ct="cta link" data-bi-id="cta-block" class="wp-block-button__link wp-element-button" href="https://aka.ms/Cobalt200VMs-GA" target="_blank" rel="noopener noreferrer noreferrer noopener">Learn more</a></div>
-</div>
-
-			</div>
-		</div>
-					<div class="promotional__media-wrapper">
-				<div class="promotional__media">
-											<img decoding="async" width="2560" height="1440" src="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-scaled.jpg" class="attachment-full size-full" alt="" loading="lazy" srcset="https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-scaled.jpg 2560w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-300x169.jpg 300w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-1024x576.jpg 1024w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-768x432.jpg 768w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-1536x864.jpg 1536w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-2048x1152.jpg 2048w, https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Infrastructure-Dark-809x455.jpg 809w" sizes="auto, (max-width: 2560px) 100vw, 2560px" role="presentation" />									</div>
-			</div>
-			</div>
-</div>
-</div>
-
-
-
-<hr class="wp-block-separator has-alpha-channel-opacity" />
-
-
-
-<p class="has-body-medium-font-size wp-block-paragraph">1. Cadence Xcelium and Synopsys VCS results use an internal RTL simulation test case, concurrently run. Throughput is calculated from mean full-job wall time at the tested concurrency. Each platform’s highest measured throughput is normalized to Cobalt 100. Throughput is normalized as jobs per hour per logical core to account for different VM core counts.</p>
-
-
-
-<p class="has-body-medium-font-size wp-block-paragraph">2. Cadence Spectre results use an internal analog simulation test case, concurrently run with mt=16 per job. Peak throughput is normalized as jobs per hour per logical core to account for different VM core counts. The 38% figure is the measured generation-over-generation throughput improvement from Cobalt 100 to Cobalt 200 for the evaluated workload.</p>
-
-
-
-<p class="has-body-medium-font-size wp-block-paragraph">3. Siemens Calibre DRC results use an internal IP Macro test case, run with mt=16 on a quiet VM. Relative performance is calculated as Cobalt 100 mean total wall time divided by each platform’s mean total wall time.</p>
-
-
-
-<p class="has-body-medium-font-size wp-block-paragraph">4. Synopsys PrimeTime results use an internal static-timing test case, concurrently run with 16 cores per job. Throughput is calculated from mean full-job wall time at the tested concurrency. Each platform’s highest measured throughput per logical core is normalized to Cobalt 100. Throughput is normalized as jobs per hour per logical core to account for different VM core counts.</p>
-
-
-
-<p class="has-body-medium-font-size wp-block-paragraph">5. Results are from internal Microsoft test cases and apply only to the evaluated workloads, software versions, VM configurations, concurrency levels, and test conditions. Tested VMs included Cobalt 100 (96 cores), Cobalt 200 (128 cores), hx176rs (176 cores), and e160adsv7 (160 logical cores, hyperthreading enabled).</p>
-<p>The post <a href="https://azure.microsoft.com/en-us/blog/designing-azure-silicon-on-azure-silicon-eda-workloads-on-cobalt-200/">Designing Azure silicon on Azure silicon: EDA workloads on Cobalt 200</a> appeared first on <a href="https://azure.microsoft.com/en-us/blog">Microsoft Azure Blog</a>.</p>
-]]></content:encoded>
-					
-		
-		
-				<dc:creator><![CDATA[Silvian Goldenberg]]></dc:creator>
-	</item>
 	</channel>
 </rss>
