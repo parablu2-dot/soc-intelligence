@@ -1,275 +1,89 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T08:30:11.042908+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:00:25.480229+00:00",
   "sectors": {
     "mobile_ap": {
       "sector": "Mobile AP",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "item_count": 3,
-      "generated_at": "2026-12-13T08:30:11.042570+00:00",
+      "generated_at": "2026-12-14T09:00:25.479902+00:00",
       "content": {
         "ko": {
-          "executive_summary": "Qualcomm drops on-package memory from Snapdragon 8 Elite Extreme Gen 7, shifting to bare-die laptop layout with potential 250mAh battery capacity trade-off. Samsung Electronics convenes a global strategy meeting to address chipflation concerns.",
+          "executive_summary": "차세대 Snapdragon 칩셋의 배터리 용량 감소 가능성이 보도되었으며, SMIC 공동창립자가 미국 장비 규제로 인해 중국이 TSMC 대비 5-6년 뒤처져 있다고 언급했다. 감각 친화형 모드와 같은 접근성 기능이 모바일 소비 경험을 개선하고 있다.",
           "key_facts": [
-            "Snapdragon 8 Elite Extreme Gen 7: on-package memory removal for bare-die design",
-            "Potential battery capacity impact: 250mAh reduction",
-            "Samsung Electronics global strategy meeting on chipflation response"
+            "Snapdragon 차세대 칩셋의 배터리 용량 감소 예상",
+            "SMIC, 미국 장비 규제로 인해 TSMC 대비 5-6년 격차 보유",
+            "SMIC 공동창립자의 발언에 따르면 최고 시점 대비 1년에서 5-6년으로 격차 확대"
           ],
           "implications": [
             {
-              "keyword": "Design Trade-offs",
-              "text": "Dropping on-package memory reduces die area and cost but introduces battery efficiency penalty, forcing OEMs to choose between form factor and endurance."
+              "keyword": "배터리 효율성",
+              "text": "다음 세대 Snapdragon 칩셋이 배터리 용량을 줄일 수 있으며, 이는 전력 효율성 향상이나 폼팩터 변화를 시사"
             },
             {
-              "keyword": "Chipflation Pressure",
-              "text": "Samsung's strategic response indicates sustained pricing pressure across the mobile SoC ecosystem despite recent market recovery."
+              "keyword": "지정학적 위험",
+              "text": "미국 반도체 장비 규제가 중국 칩메이커의 기술 경쟁력 격차를 심화시키고 있으며, 이는 글로벌 공급망 재구성을 가속화"
+            },
+            {
+              "keyword": "접근성",
+              "text": "감각 친화형 모드 같은 포용적 기능이 모바일 플랫폼의 소비 경험 차별화 요소로 부상"
             }
           ],
-          "counterpoint": "Impact of bare-die approach on thermals, signal integrity, and manufacturing yields remains unclear."
+          "counterpoint": "배터리 용량 감소 보도는 헤드라인 단계이며, 실제 출시 제품의 최종 사양은 아직 미정"
         },
         "en": {
-          "executive_summary": "Qualcomm drops on-package memory from Snapdragon 8 Elite Extreme Gen 7, shifting to bare-die laptop layout with potential 250mAh battery capacity trade-off. Samsung Electronics convenes a global strategy meeting to address chipflation concerns.",
+          "executive_summary": "Reports suggest next-generation Snapdragon chipsets may have reduced battery capacity, while an SMIC co-founder noted that China lags TSMC by 5-6 years due to U.S. equipment regulations. Accessibility features such as sensory-friendly modes are improving mobile consumption experiences.",
           "key_facts": [
-            "Snapdragon 8 Elite Extreme Gen 7: on-package memory removal for bare-die design",
-            "Potential battery capacity impact: 250mAh reduction",
-            "Samsung Electronics global strategy meeting on chipflation response"
+            "Next-generation Snapdragon chipset expected to have reduced battery capacity",
+            "SMIC lags TSMC by 5-6 years due to U.S. equipment restrictions",
+            "According to SMIC co-founder, gap has widened from 1 year at peak to 5-6 years"
           ],
           "implications": [
             {
-              "keyword": "Design Trade-offs",
-              "text": "Dropping on-package memory reduces die area and cost but introduces battery efficiency penalty, forcing OEMs to choose between form factor and endurance."
+              "keyword": "Battery Efficiency",
+              "text": "Next-generation Snapdragon chipsets may reduce battery capacity, suggesting improved power efficiency or form factor changes."
             },
             {
-              "keyword": "Chipflation Pressure",
-              "text": "Samsung's strategic response indicates sustained pricing pressure across the mobile SoC ecosystem despite recent market recovery."
+              "keyword": "Geopolitical Risk",
+              "text": "U.S. semiconductor equipment restrictions are widening the technology competitiveness gap for Chinese chipmakers, accelerating global supply chain reconfiguration."
+            },
+            {
+              "keyword": "Accessibility",
+              "text": "Inclusive features such as sensory-friendly modes are emerging as a differentiating factor in mobile platform consumption experiences."
             }
           ],
-          "counterpoint": "Impact of bare-die approach on thermals, signal integrity, and manufacturing yields remains unclear."
+          "counterpoint": "Battery capacity reduction reports are at the headline stage; final specifications of actual shipped products remain undetermined."
         }
       }
     },
     "hpc_datacenter": {
       "sector": "HPC·Datacenter",
-      "date": "2026-12-13",
-      "item_count": 5,
-      "generated_at": "2026-12-13T08:30:11.042570+00:00",
+      "date": "2026-12-14",
+      "item_count": 2,
+      "generated_at": "2026-12-14T09:00:25.479902+00:00",
       "content": {
-        "ko": {
-          "executive_summary": "Samsung and SK Hynix accelerate AI talent hiring to address global shortages; SK Hynix has produced 36 employees through Polytechnic Cheongju campus training in three years. Tesla sues a former employee over Project Dojo intellectual property theft, while Samsung faces competition from TSMC and TeraFab in talent acquisition.",
-          "key_facts": [
-            "SK Hynix produced 36 hires from Polytechnic Cheongju campus over 3 years",
-            "Samsung and SK Hynix both scaling AI talent recruitment efforts",
-            "Tesla IP lawsuit filed against former employee regarding Project Dojo",
-            "Samsung competes with TSMC and TeraFab for chip design talent",
-            "Taiwan-based firm establishes chip design center in Indiana"
-          ],
-          "implications": [
-            {
-              "keyword": "Talent War Escalation",
-              "text": "Korean memory and AI chipmakers are aggressively recruiting and developing domestic pipelines, signaling critical skill gaps in AI hardware design and optimization."
-            },
-            {
-              "keyword": "IP Protection",
-              "text": "Tesla's litigation underscores rising sensitivity around AI accelerator technology (Dojo) as competitive advantage, mirroring foundry-level concerns."
-            },
-            {
-              "keyword": "Geographic Diversification",
-              "text": "Taiwan firm's Indiana design center reflects shift in chip design footprint toward US locales, reducing geographic concentration."
-            }
-          ],
-          "counterpoint": "Domestic training pipeline maturity and international talent repatriation success rates are unquantified."
-        },
-        "en": {
-          "executive_summary": "Samsung and SK Hynix accelerate AI talent hiring to address global shortages; SK Hynix has produced 36 employees through Polytechnic Cheongju campus training in three years. Tesla sues a former employee over Project Dojo intellectual property theft, while Samsung faces competition from TSMC and TeraFab in talent acquisition.",
-          "key_facts": [
-            "SK Hynix produced 36 hires from Polytechnic Cheongju campus over 3 years",
-            "Samsung and SK Hynix both scaling AI talent recruitment efforts",
-            "Tesla IP lawsuit filed against former employee regarding Project Dojo",
-            "Samsung competes with TSMC and TeraFab for chip design talent",
-            "Taiwan-based firm establishes chip design center in Indiana"
-          ],
-          "implications": [
-            {
-              "keyword": "Talent War Escalation",
-              "text": "Korean memory and AI chipmakers are aggressively recruiting and developing domestic pipelines, signaling critical skill gaps in AI hardware design and optimization."
-            },
-            {
-              "keyword": "IP Protection",
-              "text": "Tesla's litigation underscores rising sensitivity around AI accelerator technology (Dojo) as competitive advantage, mirroring foundry-level concerns."
-            },
-            {
-              "keyword": "Geographic Diversification",
-              "text": "Taiwan firm's Indiana design center reflects shift in chip design footprint toward US locales, reducing geographic concentration."
-            }
-          ],
-          "counterpoint": "Domestic training pipeline maturity and international talent repatriation success rates are unquantified."
-        }
+        "ko": {},
+        "en": {}
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-13",
-      "item_count": 2,
-      "generated_at": "2026-12-13T08:30:11.042570+00:00",
+      "date": "2026-12-14",
+      "item_count": 10,
+      "generated_at": "2026-12-14T09:00:25.479902+00:00",
       "content": {
-        "ko": {
-          "executive_summary": "A hobbyist successfully taped out an Ethernet Switch ASIC in 4 days, demonstrating compressed design cycles. AWS Trainium now has LLM inference engine support via Covex-neuron on vLLM.",
-          "key_facts": [
-            "Hobbyist-designed Ethernet Switch ASIC: 4-day tape-out cycle",
-            "Covex-neuron: LLM inference engine for AWS Trainium built on vLLM"
-          ],
-          "implications": [
-            {
-              "keyword": "Design Democratization",
-              "text": "Rapid ASIC tape-out indicates maturation of open-source RTL, PDK access, and EDA tooling, lowering barriers for custom silicon beyond traditional fabs."
-            },
-            {
-              "keyword": "AI Accelerator Software Stack",
-              "text": "Covex-neuron extends AWS Trainium software ecosystem, closing gaps in LLM inference optimization and competing with NVIDIA-centric software dominance."
-            }
-          ],
-          "counterpoint": "Hobbyist design lacks production metrics (yield, timing closure verification); Covex-neuron adoption and performance vs. established frameworks unclear."
-        },
-        "en": {
-          "executive_summary": "A hobbyist successfully taped out an Ethernet Switch ASIC in 4 days, demonstrating compressed design cycles. AWS Trainium now has LLM inference engine support via Covex-neuron on vLLM.",
-          "key_facts": [
-            "Hobbyist-designed Ethernet Switch ASIC: 4-day tape-out cycle",
-            "Covex-neuron: LLM inference engine for AWS Trainium built on vLLM"
-          ],
-          "implications": [
-            {
-              "keyword": "Design Democratization",
-              "text": "Rapid ASIC tape-out indicates maturation of open-source RTL, PDK access, and EDA tooling, lowering barriers for custom silicon beyond traditional fabs."
-            },
-            {
-              "keyword": "AI Accelerator Software Stack",
-              "text": "Covex-neuron extends AWS Trainium software ecosystem, closing gaps in LLM inference optimization and competing with NVIDIA-centric software dominance."
-            }
-          ],
-          "counterpoint": "Hobbyist design lacks production metrics (yield, timing closure verification); Covex-neuron adoption and performance vs. established frameworks unclear."
-        }
+        "ko": {},
+        "en": {}
       }
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-13",
-      "item_count": 6,
-      "generated_at": "2026-12-13T08:30:11.042570+00:00",
+      "date": "2026-12-14",
+      "item_count": 10,
+      "generated_at": "2026-12-14T09:00:25.479902+00:00",
       "content": {
-        "ko": {
-          "executive_summary": "Broadcom and Japanese material supplier Topan are building a glass substrate pilot line in Singapore for AI chip packaging, challenging Samsung Electro-Mechanics' supply monopoly. HP and Lenovo raise North American PC prices 5-10% starting mid-December due to sustained memory and CPU/GPU cost pressures. Hana Micron completes 2.5D packaging technology development this month with three domestic and international customers in testing phase, targeting 2028 commercialization.",
-          "key_facts": [
-            "Broadcom-Topan joint venture: glass substrate pilot line launch in Singapore (next year)",
-            "HP price increase: 5-10% effective December 14th, North American market",
-            "Lenovo price adjustment effective December 15th for select enterprise notebooks/desktops",
-            "Samsung Electro-Mechanics faces direct competition from Topan",
-            "Hana Micron: 2.5D packaging development completion this month, 3 customer partners testing",
-            "Hana Micron 2.5D commercialization target: 2028",
-            "South Korea semiconductor exports exceeded $1 trillion USD in 2026"
-          ],
-          "implications": [
-            {
-              "keyword": "Advanced Packaging Supply Chain",
-              "text": "Glass substrate pilot diversifies supply away from Samsung Electro-Mechanics and directly targets AI chip packaging bottleneck; successful ramp threatens incumbent OSAT consolidation."
-            },
-            {
-              "keyword": "Memory-Driven Price Inflation",
-              "text": "PC OEM price increases reflect protracted memory cost elevation beyond transient market swings, signaling structural demand-supply imbalance in DRAM/NAND."
-            },
-            {
-              "keyword": "Korean OSAT Competitive Entry",
-              "text": "Hana Micron's 2.5D technology with three customer references positions Korea as credible advanced packaging alternative to US/Taiwan-centric ecosystem by 2028."
-            }
-          ],
-          "counterpoint": "Topan glass substrate pilot timeline and volume ramp feasibility unproven; Hana Micron 2028 commercialization faces yield and cost competitiveness risks against TSMC/ASE incumbents."
-        },
-        "en": {
-          "executive_summary": "Broadcom and Japanese material supplier Topan are building a glass substrate pilot line in Singapore for AI chip packaging, challenging Samsung Electro-Mechanics' supply monopoly. HP and Lenovo raise North American PC prices 5-10% starting mid-December due to sustained memory and CPU/GPU cost pressures. Hana Micron completes 2.5D packaging technology development this month with three domestic and international customers in testing phase, targeting 2028 commercialization.",
-          "key_facts": [
-            "Broadcom-Topan joint venture: glass substrate pilot line launch in Singapore (next year)",
-            "HP price increase: 5-10% effective December 14th, North American market",
-            "Lenovo price adjustment effective December 15th for select enterprise notebooks/desktops",
-            "Samsung Electro-Mechanics faces direct competition from Topan",
-            "Hana Micron: 2.5D packaging development completion this month, 3 customer partners testing",
-            "Hana Micron 2.5D commercialization target: 2028",
-            "South Korea semiconductor exports exceeded $1 trillion USD in 2026"
-          ],
-          "implications": [
-            {
-              "keyword": "Advanced Packaging Supply Chain",
-              "text": "Glass substrate pilot diversifies supply away from Samsung Electro-Mechanics and directly targets AI chip packaging bottleneck; successful ramp threatens incumbent OSAT consolidation."
-            },
-            {
-              "keyword": "Memory-Driven Price Inflation",
-              "text": "PC OEM price increases reflect protracted memory cost elevation beyond transient market swings, signaling structural demand-supply imbalance in DRAM/NAND."
-            },
-            {
-              "keyword": "Korean OSAT Competitive Entry",
-              "text": "Hana Micron's 2.5D technology with three customer references positions Korea as credible advanced packaging alternative to US/Taiwan-centric ecosystem by 2028."
-            }
-          ],
-          "counterpoint": "Topan glass substrate pilot timeline and volume ramp feasibility unproven; Hana Micron 2028 commercialization faces yield and cost competitiveness risks against TSMC/ASE incumbents."
-        }
-      }
-    },
-    "packaging": {
-      "sector": "Packaging",
-      "date": "2026-12-13",
-      "item_count": 5,
-      "generated_at": "2026-12-13T08:30:11.042570+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "SK Hynix receives GSA Asia-Pacific award for second consecutive year, affirming packaging excellence. KLA projects global chip equipment market will exceed $200 billion by 2027 and expects KLA to outgrow market rate. Advantest launches ACS Edge 4.0 with agentic AI for semiconductor test cells. Samsung considers 300 billion won investment in domestic AI fabless chipmaker Rebellion.",
-          "key_facts": [
-            "SK Hynix: GSA Asia-Pacific Semiconductor Award, 2nd consecutive year",
-            "KLA 2027 chip equipment market forecast: exceeding $200 billion USD",
-            "KLA expects to outgrow $200B+ market segment",
-            "Advantest ACS Edge 4.0: agentic AI integration in test cells",
-            "BE Semiconductor (BESI) potentially 55% undervalued post-Applied Materials partnership",
-            "Samsung potential investment in Rebellion: 300 billion won"
-          ],
-          "implications": [
-            {
-              "keyword": "Advanced Equipment Demand",
-              "text": "KLA's $200B+ market projection by 2027 reflects sustained capital intensity in advanced node and advanced packaging, with KLA outgrowth signaling concentration in inspection/metrology."
-            },
-            {
-              "keyword": "AI-Driven Test Automation",
-              "text": "Advantest's agentic AI in test cells indicates automation of test engineering workflows, reducing manual intervention and cost per unit tested."
-            },
-            {
-              "keyword": "Domestic AI Chip Ecosystem Building",
-              "text": "Samsung's 300 billion won Rebellion investment signals vertical integration into fabless AI chip design, reducing reliance on external design partners."
-            }
-          ],
-          "counterpoint": "BESI valuation thesis and Rebellion's commercialization readiness/market differentiation versus established AI chip designers remain unvalidated."
-        },
-        "en": {
-          "executive_summary": "SK Hynix receives GSA Asia-Pacific award for second consecutive year, affirming packaging excellence. KLA projects global chip equipment market will exceed $200 billion by 2027 and expects KLA to outgrow market rate. Advantest launches ACS Edge 4.0 with agentic AI for semiconductor test cells. Samsung considers 300 billion won investment in domestic AI fabless chipmaker Rebellion.",
-          "key_facts": [
-            "SK Hynix: GSA Asia-Pacific Semiconductor Award, 2nd consecutive year",
-            "KLA 2027 chip equipment market forecast: exceeding $200 billion USD",
-            "KLA expects to outgrow $200B+ market segment",
-            "Advantest ACS Edge 4.0: agentic AI integration in test cells",
-            "BE Semiconductor (BESI) potentially 55% undervalued post-Applied Materials partnership",
-            "Samsung potential investment in Rebellion: 300 billion won"
-          ],
-          "implications": [
-            {
-              "keyword": "Advanced Equipment Demand",
-              "text": "KLA's $200B+ market projection by 2027 reflects sustained capital intensity in advanced node and advanced packaging, with KLA outgrowth signaling concentration in inspection/metrology."
-            },
-            {
-              "keyword": "AI-Driven Test Automation",
-              "text": "Advantest's agentic AI in test cells indicates automation of test engineering workflows, reducing manual intervention and cost per unit tested."
-            },
-            {
-              "keyword": "Domestic AI Chip Ecosystem Building",
-              "text": "Samsung's 300 billion won Rebellion investment signals vertical integration into fabless AI chip design, reducing reliance on external design partners."
-            }
-          ],
-          "counterpoint": "BESI valuation thesis and Rebellion's commercialization readiness/market differentiation versus established AI chip designers remain unvalidated."
-        }
+        "ko": {},
+        "en": {}
       }
     }
   }

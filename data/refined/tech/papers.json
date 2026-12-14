@@ -2,6 +2,383 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "An average-atom formulation of angular-dependent potentials for random alloys",
+    "url": "https://arxiv.org/abs/2612.18981v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Average-atom interatomic potentials describe random substitutional alloys by effective host atoms, making configurationally averaged properties accessible without extensive sampling. We derive an average-atom formulation of angular-dependent potentials for independent site occupations at fixed atomic positions, describing average sites and real atoms within one model. The pair and angular energies are averaged exactly, including an additional pair interaction arising from occupation fluctuations",
+    "authors": [
+      "Joni Kaipainen",
+      "Lassi Linnala",
+      "Anssi Laukkanen",
+      "Tatu Pinomaa"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+    "url": "https://arxiv.org/abs/2612.18973v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover accuracy in ViTs through AxM-aware retraining, but retraining LLMs is prohibitively expensive. To address this, we propose TAME, a training-free AxM error compensation technique. TAME intr",
+    "authors": [
+      "Chang Meng",
+      "Xiangfei Hu",
+      "Yuyang Ye",
+      "Nirvana Meratnia"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.stat-mech",
+    "title": "MixIsoBench: An Open Library of Mixture Isotherm Models for Automated and Reproducible Prediction of Binary Gas Adsorption",
+    "url": "https://arxiv.org/abs/2612.18801v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "The design of adsorption processes for gas separation requires the component loadings of gas mixtures at all temperatures, pressures, and compositions in the bed. Binary adsorption data are scarce, so these loadings are usually predicted from pure-component isotherms with one of many mixture isotherm models, each published with its own pure-component isotherm equation, fitting procedure, and notation. Without binary data, it is not known which model is more accurate for a given adsorbent. Here, ",
+    "authors": [
+      "Yongchul G. Chung",
+      "Tyler R. Josephson"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+    "url": "https://arxiv.org/abs/2612.18788v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in ",
+    "authors": [
+      "Huanyu Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface",
+    "url": "https://arxiv.org/abs/2612.18786v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Understanding how excitons relax at organic-metal interfaces is key to designing efficient hybrid semiconductor devices. Here we combine differential reflectance and time-resolved two-photon photoemission of alpha-sexithiophene films on Au(111) and model the exciton dynamics within a rate-equation framework that includes interfacial charge and energy transfer, long-range Förster migration, and exciton-exciton annihilation. By fitting interface- and bulk-related processes, we disentangle the comp",
+    "authors": [
+      "Wibke Bronsch",
+      "Kristof Zielke",
+      "Malte Wansleben",
+      "Sebastian Baum",
+      "Ebrahim Ghanbari",
+      "Thorsten Wagner",
+      "Cornelius Gahl",
+      "Martin Weinelt"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.comp-ph",
+    "title": "Machine-learned molecular dynamics on a photonic processor",
+    "url": "https://arxiv.org/abs/2612.18783v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Machine-learned interatomic potentials give near-quantum accuracy in molecular dynamics, but every femtosecond time step requires a full network evaluation, which limits the accessible timescales. Photonic processors promise fast and energy-efficient matrix products, yet it is unknown whether simulations, in which every output becomes the next input, tolerate their analog errors, and what speed-up can potentially be expected. Here we run molecular dynamics with neural-network potentials evaluate",
+    "authors": [
+      "Pascal Friederich"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Axilicon: Lean 4 Framework for Multi-Level Hardware Verification",
+    "url": "https://arxiv.org/abs/2612.18767v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "A chip reaches tape-out on a checklist: simulation coverage, property checks, an RTL-to-gate equivalence check, a CDC review, timing and layout checks. Each item is a PASS from one tool about one form of the design, and no tool turns the list into one claim that the netlist meets its specification. Axilicon proves that claim in the Lean 4 proof assistant. It runs alongside the open-source LibreLane flow, and its compiler, the Lean Chip Engine, translates Yosys netlists into executable Lean model",
+    "authors": [
+      "Bhuvanesh S Kayarabettu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.SD",
+    "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+    "url": "https://arxiv.org/abs/2612.18764v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluated across public benchmarks, three ARM Cortex-M33 BK7258 boards in two enclosures, and bit-exact Cor",
+    "authors": [
+      "Yanbo Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "A 1.8-V Second-Order VCO Delta-Sigma ADC with Linear V-to-I and On-Chip Sinc^3 CIC in 130-nm CMOS",
+    "url": "https://arxiv.org/abs/2612.18739v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "We present a 1.8-V pseudo-differential second-order continuous-time VCO Delta-Sigma ADC in SkyWater 130-nm CMOS designed, laid out, and signed off with minimal human guidance using four AI models (Gemini 4 Neon, MiniMax M4, Claude Opus 5.5, and Claude Fable 5.2) driving open-source EDA and showcase workflows under Git, without GUI-based manual layout. Built inside a single Tiny Tapeout 1x2 analog tile (0.036 mm^2, 50 kHz bandwidth, 20 MHz clock), the chip addresses the core linearity and stabili",
+    "authors": [
+      "Zhishuai Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.PF",
+    "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
+    "url": "https://arxiv.org/abs/2612.18701v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor, and cuBLAS fallbacks from GPU code execution: every instruction executed on the GPU is generated, ",
+    "authors": [
+      "Qingyang Lucas Fang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Quantitative mapping of light-induced charge redistribution by differential electron holography",
+    "url": "https://arxiv.org/abs/2612.18680v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "The function of semiconductor devices is governed by how charge redistributes within them during operation, yet this redistribution remains hard to visualize and characterize quantitatively. Here, we present differential electron holography, which employs continuous-wave illumination as a differential contrast mechanism to map charge redistribution. Through it, we expose local imperfections in device functionality, providing information otherwise hidden in conventional phase imaging. We demonstr",
+    "authors": [
+      "Walter J. Schaap",
+      "Michael Schnedler",
+      "Janghyun Jo",
+      "Arthur Niedermayr",
+      "Rotem Elimelech",
+      "Michael Yannai",
+      "Raphael Dahan",
+      "Charlotte Vogt",
+      "Stewart A. Koppell",
+      "Mark A. Kasevich",
+      "Amir H. Tavabi",
+      "Rafal E. Dunin-Borkowski",
+      "Yonatan Israel",
+      "Ido Kaminer"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Electronic observables at scale from learned non-orthogonal Hamiltonians",
+    "url": "https://arxiv.org/abs/2612.18676v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Machine-learned electronic-structure models can generate realistic Hamiltonians for systems containing millions of atoms, but converting these operators into physical observables remains computationally challenging. Here we introduce RSATB, a diagonalization-free framework for general observable extraction from non-orthogonal LCAO Hamiltonians. First, RSATB constructs a reusable graph-local inverse-overlap factor that substantially accelerates repeated metric operations during stochastic propaga",
+    "authors": [
+      "Zhanghao Zhouyin",
+      "Louis Rossignol",
+      "Qiangqiang Gu",
+      "Hong Guo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Beyond Arithmetic Averaging: Comparator-Aware Evaluation of Adaptive Routing for Wearable Heart-Rate Estimation",
+    "url": "https://arxiv.org/abs/2612.18566v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "When a wearable heart-rate router outperforms arithmetic averaging, that comparison alone cannot show whether segment-wise selection adds value beyond a stronger fixed estimator. We present a comparator-aware offline evaluation protocol comparing five procedures on labeled held-out segments: the arithmetic-mean baseline, fixed learned bilateral fusion, the audited lower-quantile router, a training-selected policy, and a label-informed oracle. We apply it to the Multi-posture Asymmetry-aware Inte",
+    "authors": [
+      "Jaden Moon",
+      "Yu Yvonne Wu",
+      "Andrew T. Campbell"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+    "url": "https://arxiv.org/abs/2612.18491v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for this access pattern requires block-granular indexed addressing with contiguous transfers across configurable block lengths. However, memory operations in vector ISAs, including Arm SVE, Intel AVX2, and RVV, are not tailo",
+    "authors": [
+      "Bowen Wang",
+      "Diyou Shen",
+      "Chi Zhang",
+      "Angelo Garofalo",
+      "Luca Benini"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.ET",
+    "title": "The Simplex Potts Machine for Combinatorial Optimization",
+    "url": "https://arxiv.org/abs/2612.18439v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Combinatorial optimization (CO) lies at the core of numerous scientific and industrial challenges. Ising machines (IMs) are promising hardware accelerators for CO, but they rely on binary decision variables. In contrast, many complex CO problems are naturally expressed with variables that take on $k>2$ categorical states. Typical examples are scheduling, resource allocation, and the traveling salesperson problem. This mismatch motivated the introduction of Potts machines (PMs) as multi-state ext",
+    "authors": [
+      "Robbe De Prins",
+      "Siebe Arnout",
+      "Karim Khalil",
+      "Gertjan Coudyzer",
+      "Thomas Van Vaerenbergh",
+      "Peter Bienstman"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Impact of Mn doping on the structural, transport, and electronic properties of CoSn Kagome semimetal",
+    "url": "https://arxiv.org/abs/2612.18398v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "The unique electronic structure of hole-doped CoSn Kagome semimetals has attracted considerable interest owing to their novel transport properties. Here, we have investigated the structural, transport, and electronic properties of Co$_{1-x}$Mn$_x$Sn single crystals ($x$ = 0.01, 0.05, and 0.08), where Mn atoms act as hole doping at the Co atomic site. Increasing $x$ expands the Kagome lattice without inducing any temperature-dependent structural phase transition. The temperature-dependent resisti",
+    "authors": [
+      "Rajesh Kumar Sahu",
+      "Sanskar Mishra",
+      "Palash Kumar Dey",
+      "Amrendra Kumar",
+      "Pabitra Sahu",
+      "M. N. Singh",
+      "Archna Sagdeo",
+      "Rashmi Singh",
+      "Prashant Shahi",
+      "C. Kamal",
+      "Soma Banik"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Global Geometry Optimization of Thermoelectric MetaLegs working at Maximum Performance",
+    "url": "https://arxiv.org/abs/2612.18331v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "The geometrical design of thermoelectric (TE) legs provides an additional route to controlling performance beyond intrinsic material optimization. A recent study of bare TE metamaterials established an optimal geometry criterion under convective conditions, based on the balance between internal heat conduction and external convection. Here, the geometry-dependent performance and optimization of TE MetaLegs, comprising a geometry-modulated metamaterial and two metallic contacts, are investigated.",
+    "authors": [
+      "Xanthippi Zianni"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Moiré valence band replicas extending over the entire Brillouin zone of WSe$_2$/WS$_2$",
+    "url": "https://arxiv.org/abs/2612.18296v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "We report a combined experimental and theoretical investigation of the electronic structure of WSe$_2$/WS$_2$ heterobilayers with twist angles of 1.8$^{\\circ}$ and 2.8$^{\\circ}$. Using $μ$-focused ARPES, we resolve replicas of the interlayer hybridized $Γ$ valley and of the WSe$_2$-derived K-valley at the top of the valence band. We show how the seemingly irregular momentum-space locations of these features derive from the periodicity and orientation of the emergent moiré superlattice determined",
+    "authors": [
+      "Gianmarco Gatti",
+      "Dario Rossi",
+      "Julia Issing",
+      "Michael Straub",
+      "Salony Mandloi",
+      "Yann Alexanian",
+      "Peter Neu",
+      "Sense Jan van der Molen",
+      "Timur K. Kim",
+      "Matthew D. Watson",
+      "Cephise Cacho",
+      "Ignacio Gutiérrez-Lezama",
+      "Alberto Morpurgo",
+      "Anna Tamai",
+      "Louk Rademaker",
+      "Felix Baumberger"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Controlled Nucleation and Growth of Buried Ferroelectric Domains Using Silicon-Compatible Technology",
+    "url": "https://arxiv.org/abs/2612.18262v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Ferroelectrics have become essential for next-generation energy-efficient oxide electronics. Their functionality is intricately linked to their ferroelectric domain structure, highlighting the critical role of domain engineering. However, with current techniques, domains must nucleate first at the surface before propagating toward the inside of the ferroelectric, limiting the accessible device designs and hence performances. Here, we achieve the nucleation and growth of buried ferroelectric doma",
+    "authors": [
+      "Joachim Montouss{é}",
+      "Micka Bah",
+      "Kevin Alhada-Lahbabi",
+      "Kevin Nadaud",
+      "Silvana Mercone",
+      "Alexis Drouin",
+      "Brice Gautier",
+      "Didier Landru",
+      "Guillaume F Nataf"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Influence of Pore-Size Distribution on Mechanical Properties of Porous NiTi Alloys",
+    "url": "https://arxiv.org/abs/2612.18260v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Porous materials differ fundamentally from monolithic solids because their mechanical properties depend critically not only on chemical composition and synthesis/testing conditions but also on pore and solid-matrix morphology. Mechanical tests were performed for the porous NiTi samples with different porosity, during which the Young's modulus, the yield strength and the ultimate tensile strength were determined. A generalized model was proposed that describes the mechanical properties of porous ",
+    "authors": [
+      "B. N. Galimzyanov",
+      "G. A. Nikiforov",
+      "S. G. Anikeev",
+      "N. V. Artyukhova",
+      "A. V. Mokshin"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Magnonic Electron Micro-Optics for Ultrafast Transmission Electron Microscopy",
+    "url": "https://arxiv.org/abs/2612.18152v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Ultrafast transmission electron microscopy (UTEM) combines sub-nanometer spatial resolution with femtosecond temporal resolution and has emerged as a powerful dynamic imaging technique for studying ultrafast transient processes on atomic length scales. Here, we present an approach to achieve sub-nanosecond time resolution in UTEM using a $μ$m-sized magnetic deflector. The electron-beam chopper can be tuned into magnetic-resonance operation, enabling beam deflection at frequencies of several GHz.",
+    "authors": [
+      "Johannes Schultz",
+      "Max Herzog",
+      "Axel Lubk",
+      "Alexey Alfonsov",
+      "Nicolas Gauquelin",
+      "Jo Verbeeck",
+      "Ivan Soldatov"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.DC",
+    "title": "Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool",
+    "url": "https://arxiv.org/abs/2612.18092v1",
+    "published_date": "2026-12-11",
+    "source": "arXiv",
+    "summary": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. We argue that weight synchronization should be treated as a weight sharing problem, not a weight tran",
+    "authors": [
+      "Xi Wang",
+      "Yizhuo Liang",
+      "Taeyoon Kim",
+      "Vinicius Petrucci",
+      "Felippe Vieira Zacarias",
+      "Myeongjae Jeon",
+      "Seo Jin Park",
+      "Dong Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.mes-hall",
     "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
     "url": "https://arxiv.org/abs/2612.17341v1",
