@@ -2,6 +2,213 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "eess.SP",
+    "title": "A Fixed-Point Characterization of Embedded Incremental SVD for Streaming Sensor Data",
+    "url": "https://arxiv.org/abs/2612.22752v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Embedded sensing systems increasingly require SVD-grade signal processing for denoising, compression, and subspace tracking under tight latency, power, and memory constraints. Deployment on MCUs, FPGAs, and ASICs is impeded by the computational and latency cost of recomputing a full SVD for every window. This work develops fixed-point incremental variants of Brand-style iSVD, together with rank-thresholding policies for reduced-rank maintenance and a drift-aware forgetting strategy that avoids e",
+    "authors": [
+      "Brian Shimabukuro"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication",
+    "url": "https://arxiv.org/abs/2612.22645v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Bit-slicing for GEMM computation has become a widely adopted technique for accelerating quantized DNNs, replacing costly integer multiplications with lightweight shift-and-add operations and naturally exposing bit-level sparsity. However, bit-level sparsity alone typically eliminates only about half of the additions. Although prior studies have attempted to go beyond this limit through comprehensive reuse of partial sums across all exposed bit-vector patterns, this approach requires costly routi",
+    "authors": [
+      "Yuta Nagahara",
+      "Takuto Nakamori",
+      "Yuki Ichikawa",
+      "Hikari Otsuka",
+      "Tatsuya Kaneko",
+      "Thiem Van Chu",
+      "Masato Motomura",
+      "Daichi Fujiki"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.comp-ph",
+    "title": "Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour",
+    "url": "https://arxiv.org/abs/2612.22582v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "We introduce polyconvex quantum constitutive networks (QCNs), a framework for learning nonlinear hyperelastic material behaviour while satisfying constitutive admissibility conditions by construction. Expectation values of a parametrised two-qubit circuit are used to learn the positive curvatures of scalar energy potentials associated with the first and second invariants of the right Cauchy-Green tensor. Integration of these curvatures and a reference-state correction yield an objective, isotrop",
+    "authors": [
+      "Ameya Rege"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",
+    "url": "https://arxiv.org/abs/2612.22502v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress has been made toward high-precision and scalable analog matrix inversion, there remains a lack of comprehensive tools for evaluating architectural performance, especially in the presence of hardware non-idealities. We present AMISim, a circuit-to-system modeling framework for high-precision and scalable analog INV architectures. AMISim integrates circuit-level and ",
+    "authors": [
+      "Junbin Long",
+      "Saitao Zhang",
+      "Zhong Sun"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.supr-con",
+    "title": "Interstitial Fe tuned electronic and magnetic landscape of Fe$_{1+δ}$Se",
+    "url": "https://arxiv.org/abs/2612.22484v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "A recent experiment reported ambient-pressure superconductivity at 30 K in Fe$_{1.11}$Se [M. Yang et al., J. Am. Chem. Soc. 148, 6695 (2026)], challenging the conventional view that even 3% excess Fe suppresses superconductivity in bulk FeSe. To clarify the relationship between interstitial Fe concentration and superconductivity in Fe$_{1+δ}$Se, we systematically investigate its electronic and magnetic structures for $δ= 0$, 0.0625, 0.1250, and 0.1875 via a closed-loop workflow combining density",
+    "authors": [
+      "Jing Jiang",
+      "Yu-Qi Wang",
+      "Jun Fan",
+      "Zi-Feng Pan",
+      "Zhong-Yi Lu",
+      "Kai Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Chirality without polarity: symmetry-driven second-order optical responses between penta-B$_2$P polymorphs",
+    "url": "https://arxiv.org/abs/2612.22386v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Stacking a pentagonal B$_2$P motif into three dimensions yields two nearly degenerate bulk polymorphs with the same local bonding but different long-range symmetry: chiral $P4_12_12$ and centrosymmetric $P2_1/c$. Both are semiconductors that transform near 20~GPa into a denser metallic phase, and a large kinetic barrier keeps the chiral phase metastable beyond its stability field. Although their space groups differ, the presence or absence of inversion decides the second-order optical response. ",
+    "authors": [
+      "J. W. González",
+      "M. Pacheco",
+      "J. D. Correa"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators",
+    "url": "https://arxiv.org/abs/2612.22383v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "The rapid proliferation of Large Language Models (LLMs) imposes unprecedented demands on LLM accelerators, contributing to a growing share of global environmental footprints. While emerging hybrid bonding technologies offer a promising pathway toward high-bandwidth, energy-efficient computing, their end-to-end environmental impact remains poorly understood. To address this gap, we present MOCHA, the first lifecycle carbon modeling framework designed specifically for hybrid-bonded LLM accelerator",
+    "authors": [
+      "Hongbang Wu",
+      "Yuan Xie",
+      "Chen Bai",
+      "Wei Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Growth-temperature control of phonon transport in scandium nitride thin films beyond finite-size effects",
+    "url": "https://arxiv.org/abs/2612.22245v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Controlling phonon-mediated heat transport in semiconductor thin films requires understanding the interplay between finite dimensions and microstructural disorder. In scandium nitride, reported thermal conductivities vary widely even at comparable thicknesses. We combine temperature-dependent time-domain thermoreflectance, first-principles coupled electron-phonon Boltzmann transport calculations and electron microscopy to distinguish these effects. For films grown at 1000 $^\\circ$C, room-tempera",
+    "authors": [
+      "Pouria Emtenani",
+      "Jamal Abou Haibeh",
+      "Shazan Ahmad Bhat",
+      "Moritz Metschl",
+      "Felix Nippert",
+      "Duc V. Dinh",
+      "Qichen Song",
+      "Mikel Gómez Ruiz",
+      "Jonas Lähnemann",
+      "Jonas Rose",
+      "Tolga Wagner",
+      "Ines Häusler",
+      "Hüseyin Çelik",
+      "Christoph T. Koch",
+      "Gregor Koblmüller",
+      "Christian Thomsen",
+      "Samuel Huberman",
+      "Markus R. Wagner"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Correlated Rayleigh Fading Modeling and Evaluation of Near-Field XL-MIMO Systems",
+    "url": "https://arxiv.org/abs/2612.22156v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Traditional wireless communication systems have predominantly operated in the far-field region of antenna arrays. However, the deployment of extremely large multiple-input multiple-output (XL-MIMO) arrays is expected to shift future wireless communication toward the radiative near-field, which may extend over distances of several hundred meters. This transition introduces new challenges and opportunities for improving wireless network capacity. One major challenge is the absence of stochastic ch",
+    "authors": [
+      "Mahmoud Zaher",
+      "Emil Björnson"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Grassmannian Signaling and Superposition Coding for Noncoherent MIMO Hierarchical Modulation",
+    "url": "https://arxiv.org/abs/2612.22053v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "This work presents a novel hierarchical constellation design for multiple-input multiple-output (MIMO) noncoherent communications, where neither the transmitter nor the receiver has channel state information (CSI). The proposed approach combines Grassmannian signaling with superposition coding to design a communication scheme organized into layers with different levels of protection (error performance). This structure is particularly attractive for applications supporting multiple quality levels",
+    "authors": [
+      "Álvaro Pendás-Recondo",
+      "Enrique Pendás-Recondo",
+      "Rafael González Ayestarán",
+      "Jesús Alberto López-Fernández"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Contrasting orbital and Zeeman responses of $s$- and $p$-shell excitonic transitions in a single GaAlAs quantum dot",
+    "url": "https://arxiv.org/abs/2612.21984v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "We investigate the high-field magneto-optical response of two neutral excitonic emission lines in a single GaAlAs/AlAs quantum dot (QD): the exciton (X) line, originating from the ground $s$ shell, and the triexciton (3X) line, involving emission from the $p$ shell. Microphotoluminescence measured in the Faraday geometry up to 19~T reveals markedly different orbital and Zeeman responses of these two excitonic emissions. The mean energy of the X line increases monotonically with field, whereas th",
+    "authors": [
+      "Maciej R. Molas",
+      "Aurelien A. L. Nicolet",
+      "Marek Potemski",
+      "Adam Babiński"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+    "url": "https://arxiv.org/abs/2612.21977v1",
+    "published_date": "2026-12-14",
+    "source": "arXiv",
+    "summary": "Smartphones are ubiquitous interfaces for everyday human-computer interaction, motivating natural and responsive conversational AI. Full-duplex omni-modal models enable continuous audiovisual perception while generating speech, but executing these models entirely on smartphones remains challenging due to resource contention across heterogeneous processors, redundant work on latency-critical paths, and inefficient execution on mobile hardware. We present an open-source, fully on-device MiniCPM-o ",
+    "authors": [
+      "Hailong Zou",
+      "Kaiwen Lin",
+      "Maoliang Li",
+      "Taohong Han",
+      "Jiayu Chen",
+      "Zihao Zheng",
+      "Jiawei Yang",
+      "Haoze Chi",
+      "Xiang Chen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.mtrl-sci",
     "title": "An average-atom formulation of angular-dependent potentials for random alloys",
     "url": "https://arxiv.org/abs/2612.18981v1",

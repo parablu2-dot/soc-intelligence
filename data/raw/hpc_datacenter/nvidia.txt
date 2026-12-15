@@ -12,7 +12,7 @@
 	<atom:link href="https://blogs.nvidia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://blogs.nvidia.com/</link>
 	<description></description>
-	<lastBuildDate>Thu, 10 Dec 2026 17:00:20 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 19:55:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,64 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 	<item>
+		<title>What Should Companies Invest in When AI Models Keep Getting Better?</title>
+		<link>https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</link>
+		
+		<dc:creator><![CDATA[Joey Conway]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 17:00:57 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Agentic AI]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Inference]]></category>
+		<category><![CDATA[Nemotron]]></category>
+		<category><![CDATA[Nemotron Labs]]></category>
+		<category><![CDATA[NVIDIA NeMo]]></category>
+		<category><![CDATA[Open Source]]></category>
+		<guid isPermaLink="false">https://blogs.nvidia.com/?p=100562</guid>
+
+					<description><![CDATA[Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]]]></description>
+										<content:encoded><![CDATA[<div id="bsf_rt_marker"></div><p><i><span style="font-weight: 400">Editor’s note: This post is part of the</span></i><a href="https://blogs.nvidia.com/blog/tag/nemotron-labs/"> <i><span style="font-weight: 400">Nemotron Labs</span></i></a><i><span style="font-weight: 400"> blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents.</span></i><i><span style="font-weight: 400"> </span></i></p>
+<p><span style="font-weight: 400">Models improve every few months, giving product teams a better foundation to build with. Putting a stronger model to work, however, depends on how well it’s adapted to a company’s own data, tasks and workflows.</span></p>
+<p><span style="font-weight: 400">That’s why, as models grow more complex and keep evolving, a company’s knowledge, evaluations and workflows become its most valuable assets for post-training an <a target="_blank" href="https://www.nvidia.com/en-us/glossary/open-models/">open model</a> to improve accuracy and lower costs. </span></p>
+<p><span style="font-weight: 400">Those assets grow richer as models change, and open models let companies put them to work with more control over capability, costs, model risks and deployment. </span></p>
+<h3><b>Shape Intelligence Around the Business </b></h3>
+<p><span style="font-weight: 400">Enterprise agents already work as <a target="_blank" href="https://www.youtube.com/watch?v=Np0afRWtdp8">systems of models</a>: One plans a task, another reads a document or image, and another carries out a familiar action across company tools. The best model for each job is the one tuned to do that job well.</span></p>
+<p><span style="font-weight: 400"><a target="_blank" href="https://www.nvidia.com/en-us/glossary/frontier-models/">Frontier models</a> are strongest on difficult <a target="_blank" href="https://www.nvidia.com/en-us/glossary/ai-reasoning/">reasoning</a> tasks. Open models excel at frequent, well-defined tasks by providing the ability to be adapted to any workflow. Many agents pair the two. The choice comes down to quality, cost and speed for each task. </span></p>
+<p><span style="font-weight: 400">Open models give businesses flexibility on where a model runs, where data’s processed, how it’s adapted and when a new version enters production. A company’s internal evaluations make it possible to test each choice as new models arrive. </span></p>
+<p><span style="font-weight: 400">Companies are putting those evaluations to work and achieving great results: </span></p>
+<ul>
+<li style="font-weight: 400"><a target="_blank" href="https://www.glean.com/blog/waldo-launch"><span style="font-weight: 400">Glean</span></a> <span style="font-weight: 400">pairs its post-trained </span><a target="_blank" href="https://developer.nvidia.com/topics/ai/nemotron"><span style="font-weight: 400">NVIDIA Nemotron</span></a><span style="font-weight: 400"> open model for search with frontier models, reporting about 50% lower latency and 25% fewer tokens across the workflow.</span></li>
+<li style="font-weight: 400"><a target="_blank" href="https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-best-offense-builds-best-defense/"><span style="font-weight: 400">CrowdStrike’s </span><span style="font-weight: 400">SafeMind</span><span style="font-weight: 400"> agentic co-evolution uses </span></a><span style="font-weight: 400">Nemotron 3 Ultra to coordinate the agent workflow and orchestration, and a post-trained Nemotron 3 Super model writes cybersecurity-threat detections. The system then checks those detections against attack telemetry and clean data. Each model does the job it suits, and the checks keep the output trustworthy.</span></li>
+</ul>
+<h3><b>Specialize Where It Pays Back </b></h3>
+<p><span style="font-weight: 400"><a target="_blank" href="https://www.nvidia.com/en-us/glossary/specialized-ai/">Specializing</a> a model starts with a clear definition of its job and a way to measure how well it’s done.</span></p>
+<p><span style="font-weight: 400">Start with a task that happens often, or matters enough, to justify the effort. Define what success looks like and measure the current approach. Then improve the instructions, information and the tools the model works with. If it keeps making the same mistake, test whether post-training helps.</span></p>
+<ul>
+<li style="font-weight: 400"><a target="_blank" href="https://scale.com/blog/scale-partners-with-nvidia"><span style="font-weight: 400">Scale AI and Skydance</span></a><span style="font-weight: 400"> report that a post-trained Nemotron model matched the accuracy of Skydance’s production frontier model on vendor credit memos, delivering responses 5x faster and with about 40x lower inference costs. </span></li>
+<li style="font-weight: 400"><a target="_blank" href="https://www.coderabbit.ai/blog/teaching-nvidia-nemotron-3-5-lightning-to-route-code-reviews"><span style="font-weight: 400">CodeRabbit and Baseten</span></a> <span style="font-weight: 400">customized Nemotron 3.5 Lightning for code-review routing in under three hours of experimentation for less than $100. </span></li>
+<li style="font-weight: 400"><a target="_blank" href="https://www.harvey.ai/blog/fine-tuning-retrieval-models-for-legal-research"><span style="font-weight: 400">Trajectory and Harvey</span></a><span style="font-weight: 400"> fine-tuned Nemotron retriever models — Nemotron 3.5 Embed 8B and Nemotron 3.5 Rerank 8B — for legal research. The research agent cited over 30% more relevant cases with similar token usage while lowering cost per relevant citation.</span></li>
+</ul>
+<h3><b>Keep Agents Learning on the Job </b></h3>
+<p><span style="font-weight: 400">An employee doesn’t stop learning after onboarding. They get feedback on their work, coaching on mistakes and new context as the business changes, and they continue to improve based on these to stay relevant and skillful. </span></p>
+<p><span style="font-weight: 400"><a target="_blank" href="https://www.nvidia.com/en-us/glossary/ai-agents/">Agents</a> need the same, and the pace matters. Business needs shift and better models arrive every few months, so a model tuned once can drift from the work it was built for. The longer it goes without an update, the wider the gap grows.</span></p>
+<p><a target="_blank" href="https://shopify.engineering/open-model-task-experts"><span style="font-weight: 400">Shopify</span></a><span style="font-weight: 400"> builds that habit into Sidekick, its AI commerce assistant, which treats specialization as an ongoing process. Each night, it reviews a sample of Sidekick’s production GraphQL conversations, turns failures and human corrections into training examples, and tests the next Nemotron checkpoint against the same quality standard. Across six rounds of post-training, the Nemotron-based model’s task score (accuracy) rose from about 37 to over 74, above the frontier model’s 73 and the inference cost was reduced by 90%.</span></p>
+<p><span style="font-weight: 400">In </span><span style="font-weight: 400">CrowdStrike’s</span> <a target="_blank" href="https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-best-offense-builds-best-defense/#the-loop-that-makes-it-work"><span style="font-weight: 400">SafeMind workflows, </span></a><span style="font-weight: 400">described earlier</span><span style="font-weight: 400">, whenever the defensive agent stops a simulated attack, SafeMind adds the new detections to its test environment. The next round tests whether the updated defenses still hold, and the cycle repeats as SafeMind validates new detections for continuous improvements.</span></p>
+<p><span style="font-weight: 400">Companies that see consistently improving results share the same four practices:</span></p>
+<ul>
+<li style="font-weight: 400"><b>Evaluations</b><span style="font-weight: 400"> are the performance standard. Built from real work, with a set of training tasks, give a baseline for the current system and a way to test future models. </span></li>
+<li style="font-weight: 400"><b>Observability</b><span style="font-weight: 400"> is the review of the work. It captures the agent’s steps, tool calls, results, costs and human corrections in enough detail to see where a task failed. </span></li>
+<li style="font-weight: 400"><b>A review process</b><span style="font-weight: 400"> is the coaching. It protects sensitive information and turns verified failures into better instructions, tools, evaluations or training data. </span></li>
+<li style="font-weight: 400"><b>Post-deployment monitoring</b><span style="font-weight: 400"> is the regular check-in. It tracks quality, latency, token use and cost per successful task, with a team that owns drift, version testing and update decisions. </span></li>
+</ul>
+<p><span style="font-weight: 400">How often to update depends on how fast the work changes and how much production feedback arrives. Teams can start with a regular cadence for reviewing results and refreshing the model, then shorten it as the loop proves itself. The </span><a target="_blank" href="https://docs.nvidia.com/nemo/gym/about"><span style="font-weight: 400">NVIDIA NeMo Gym</span></a><span style="font-weight: 400"> and </span><a target="_blank" href="https://docs.nvidia.com/nemo/rl/latest/index.html"><span style="font-weight: 400">NeMo RL</span></a><span style="font-weight: 400"> libraries turn evaluation and post-training into repeatable <a target="_blank" href="https://www.nvidia.com/en-us/glossary/ai-infrastructure/">infrastructure</a>, so each round doesn’t start from scratch.</span></p>
+<p><span style="font-weight: 400">Evaluations like these help a company improve its current specialist model and show whether a newer base model is ready for production work. Getting started is easier because the foundation is fully open, with </span><a target="_blank" href="https://huggingface.co/nvidia"><span style="font-weight: 400">Nemotron models on Hugging Face</span></a><span style="font-weight: 400">, </span><a target="_blank" href="https://www.nvidia.com/en-us/ai-data-science/products/nemo/"><span style="font-weight: 400">NeMo open tools</span></a><span style="font-weight: 400">, post-training partners and ecosystem innovation from the </span><a target="_blank" href="https://nvidianews.nvidia.com/news/nvidia-launches-nemotron-coalition-of-leading-global-ai-labs-to-advance-open-frontier-models"><span style="font-weight: 400">NVIDIA Nemotron Coalition</span></a><span style="font-weight: 400">. </span></p>
+<p><i><span style="font-weight: 400">Learn more about </span></i><a target="_blank" href="https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/"><i><span style="font-weight: 400">NVIDIA Nemotron</span></i></a><i><span style="font-weight: 400"> open models and try them at </span></i><a target="_blank" href="https://build.nvidia.com"><i><span style="font-weight: 400">build.nvidia.com</span></i></a><i><span style="font-weight: 400">.</span></i></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
 		<link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link>
 		
@@ -779,9 +837,9 @@ The DOE-led national push to speed up American science with super intelligence h
 		<pubDate>Tue, 01 Dec 2026 23:13:57 +0000</pubDate>
 				<category><![CDATA[AI]]></category>
 		<category><![CDATA[Agentic AI]]></category>
+		<category><![CDATA[AI Safety and Security]]></category>
 		<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[Cosmos]]></category>
-		<category><![CDATA[Cybersecurity]]></category>
 		<category><![CDATA[Events]]></category>
 		<category><![CDATA[GTC 2026]]></category>
 		<category><![CDATA[Isaac]]></category>
@@ -852,7 +910,7 @@ The DOE-led national push to speed up American science with super intelligence h
 				<category><![CDATA[AI]]></category>
 		<category><![CDATA[AI Infrastructure]]></category>
 		<category><![CDATA[Agentic AI]]></category>
-		<category><![CDATA[Cybersecurity]]></category>
+		<category><![CDATA[AI Safety and Security]]></category>
 		<category><![CDATA[GTC 2026]]></category>
 		<category><![CDATA[Open Source]]></category>
 		<category><![CDATA[OpenShell]]></category>
@@ -1230,67 +1288,6 @@ The DOE-led national push to speed up American science with super intelligence h
 				<media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg" type="image/jpeg" width="1920" height="1080">
 			<media:thumbnail url="https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450.jpg" width="842" height="450" />
 			<media:title type="html"><![CDATA[NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources]]></media:title>
-			<media:description type="html"></media:description>
-		</media:content>
-	</item>
-		<item>
-		<title>Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research</title>
-		<link>https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/</link>
-		
-		<dc:creator><![CDATA[Rory Kelleher]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 10:00:26 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[Robotics]]></category>
-		<category><![CDATA[Agentic AI]]></category>
-		<category><![CDATA[AI for Good]]></category>
-		<category><![CDATA[Cosmos]]></category>
-		<category><![CDATA[GTC 2026]]></category>
-		<category><![CDATA[Healthcare and Life Sciences]]></category>
-		<category><![CDATA[Nemotron]]></category>
-		<category><![CDATA[Physical AI]]></category>
-		<category><![CDATA[Public Sector]]></category>
-		<guid isPermaLink="false">https://blogs.nvidia.com/?p=100194</guid>
-
-					<description><![CDATA[NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&#8230;]]]></description>
-										<content:encoded><![CDATA[<div id="bsf_rt_marker"></div><p><span style="font-weight: 400;">NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. </span></p>
-<p><span style="font-weight: 400;">Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics.</span></p>
-<h2><b>Bringing Specialized Stroke Care Closer to Patients</b></h2>
-<p><span style="font-weight: 400;">For someone having a stroke, reaching specialized care quickly can make a lasting difference. </span><span style="font-weight: 400;">Stroke care is a race against the clock, where every 10-minute delay in treatment adds roughly $10,000 in healthcare costs. Yet half of Americans live more than an hour from a hospital equipped to perform a thrombectomy, the procedure used to remove the blood clot causing the most severe strokes. A stroke is just one example of a time-sensitive condition where specialized care isn’t always within reach.</span></p>
-<div style="margin: 0 !important; padding: 0 !important; text-align: center; line-height: 1;"><a style="display: inline-flex; align-items: center; justify-content: center; margin: 0 !important; padding: 10px !important; background-color: #76b900; color: #ffffff !important; font-family: 'NVIDIA Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; line-height: 1 !important; text-align: center; text-decoration: none !important; white-space: nowrap; vertical-align: top;" href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/">Read All NVIDIA GTC Washington, D.C., News</a></div>
-<p>&nbsp;</p>
-<p><span style="font-weight: 400;">Announced today, NVIDIA is collaborating with </span><span style="font-weight: 400;">Advanced Research Projects Agency for Health, (ARPA-H),</span><span style="font-weight: 400;"> to support its Autonomous Interventions and Robotics program, which  develops  robotic solutions that bring specialized interventions closer to patients. </span></p>
-<p><span style="font-weight: 400;">The collaboration gives </span><span style="font-weight: 400;">ARPA-H’s</span><span style="font-weight: 400;"> teams access to NVIDIA Isaac for Healthcare, a set of tools to train and test robots before physical trials. The Newton physics engine and NVIDIA Isaac Lab framework provides GPU-accelerated, physics-based simulation frameworks that let developers train and evaluate robotic policies with reinforcement learning at scale.</span></p>
-<h2><b>Designing Better Medicines </b></h2>
-<p><span style="font-weight: 400;">Open models are helping scientists design potential new treatments for patients facing severe disease.</span></p>
-<p><span style="font-weight: 400;">NVIDIA CodonFM, a new open model available through NVIDIA BioNeMo, helps improve the genetic instructions that tell cells to produce the protein that gives them their targeting ability.</span></p>
-<p><span style="font-weight: 400;">In early tests using CodonFM, modified immune cells made more of the targeting protein and killed the cells they were designed to attack. </span></p>
-<p><span style="font-weight: 400;">Therna Biosciences</span><span style="font-weight: 400;"> is using CodonFM — along with NVIDIA Nemotron, a family of open AI models — to design individualized RNA medicines for patients without treatment options. Its AI agent platform has identified promising treatment candidates for patients with a rare neurological disorder and a rare lung condition.</span></p>
-<p><span style="font-weight: 400;">Ansa Biotechnologies </span><span style="font-weight: 400;">provides advanced technologies for DNA synthesis for therapeutic design, agriculture and vaccines. Through a collaboration with NVIDIA, Ansa synthesized challenging sequences designed by CodonFM which enabled the team to validate that AI-led designs can produce 2-4x as much protein as their natural counterparts.</span></p>
-<h2><b>AI Agents Help Researchers Trace the Causes of Disease</b></h2>
-<p><span style="font-weight: 400;">Researchers are developing AI agents to investigate questions about disease and direct lab experiments.</span></p>
-<p><span style="font-weight: 400;">Verily Health</span><span style="font-weight: 400;"> today announced it is developing the AI Research Assistant with NVIDIA Agent Toolkit to help scientists investigate the causes of disease and uncover insights that could advance personalized care. The assistant is part of Verily Pre , Verily’s Governed Health Intelligence Platform, providing a Trusted Agentic Environment for biomedical research.</span></p>
-<p><span style="font-weight: 400;">With the toolkit, agents can help investigate a researcher’s questions about disease risk, identify genetic changes worth studying and gather supporting scientific evidence. Researchers can then review the findings and choose the next study. </span></p>
-<p><span style="font-weight: 400;">Governance is built into Verily Pre and travels with the data, so an agent can only do what the researcher running it is authorized it to do, with all of its work reviewable. The OpenShell secure runtime will add a layer of protection, giving agents controlled access to the tools and data they need to conduct research tasks.</span></p>
-<h2><b>Connecting Scientific Questions With Laboratory Instruments</b></h2>
-<p><span style="font-weight: 400;">Moving from a scientific question to an experiment means translating research plans into instructions for laboratory instruments. </span><span style="font-weight: 400;">Danaher, Medra</span><span style="font-weight: 400;"> and </span><span style="font-weight: 400;">Tecan</span><span style="font-weight: 400;"> are using Nemotron and OpenShell to turn research plans into instructions for lab instruments.</span></p>
-<p><span style="font-weight: 400;">Danaher</span><span style="font-weight: 400;"> is developing a workflow in which </span><span style="font-weight: 400;">Anthropic’</span><span style="font-weight: 400;">s Claude agent directs a </span><span style="font-weight: 400;">Leica Microsystems microscope</span><span style="font-weight: 400;">, uses its imaging capabilities, reviews the resulting images and selects what to examine next. </span><span style="font-weight: 400;">Anthropic’</span><span style="font-weight: 400;">s Model Hardware Standard (MHS), now in research preview, is a shared specification for AI agents to safely operate physical devices such as scientific instruments and industrial equipment. Scientists can describe an experiment in natural language, and agents can sequence the steps across connected instruments. </span></p>
-<p><span style="font-weight: 400;">Using MHS with OpenShell, laboratories can deploy agents in isolated sandboxes, set and enforce permissions for access to research data and tools, and keep an auditable record of agent activity. </span></p>
-<p><span style="font-weight: 400;">Medra’</span><span style="font-weight: 400;">s AI Experimentalist agent interprets its own experimental data, considers why an experiment failed and chooses what to try next, executing each run with Physical AI in MedraLab 001, the largest 24/7 autonomous lab in the United States. In early results, the agent adjusted conditions after a failed PCR run — a technique that copies DNA so scientists can study genes — and raised the success rate from 34% to 78% in one iteration. The agent also directed three consecutive runs of an automated bacterial gene-editing experiment using CRISPR, each exceeding a predefined measure of editing performance.</span></p>
-<p><span style="font-weight: 400;">Tecan</span><span style="font-weight: 400;"> has demonstrated AI agents directing its Fluent laboratory automation platform. The team also used OpenShell to track and control agentic activities over the network.</span></p>
-<h2><b>Building Toward Round-the-Clock Robotic Research</b></h2>
-<p><span style="font-weight: 400;">Robotics labs are pursuing more efficient testing, which means faster results and more iteration.</span></p>
-<p><span style="font-weight: 400;">Xaira</span><span style="font-weight: 400;"> is developing robots that move samples between lab instruments to support drug discovery. Using camera images, a fine-tuned </span><a target="_blank" href="https://www.nvidia.com/en-us/ai/cosmos/"><span style="font-weight: 400;">NVIDIA Cosmos</span></a><span style="font-weight: 400;"> open world model helps the robots check whether a sample plate has been picked up or an instrument drawer has opened before proceeding. These checks are designed to catch handling errors and support reliable, round-the-clock experimentation.</span></p>
-<p><span style="font-weight: 400;">Lila Sciences</span><span style="font-weight: 400;"> is connecting scientific AI with robotic labs through Iris, its scientific agent, which links experimental planning with automated equipment and uses results to guide further research. NVIDIA Cosmos and Isaac technologies support robotic perception and handling, while simulation helps develop and test robotic systems before physical deployment.</span></p>
-<p><i>Livestream the NVIDIA GTC Washington, D.C., </i><i><span draggable="true"><a href="https://www.nvidia.com/gtc/dc/spotlight-sessions/" target="_blank" rel="noopener noreferrer">spotlight sessions</a></span></i><i> from NVIDIA leaders and </i><i><span draggable="true"><a href="https://www.nvidia.com/gtc/dc/session-catalog/?" target="_blank" rel="noopener noreferrer">explore sessions</a></span></i><i>.</i></p>
-<div style="margin: 0 !important; padding: 0 !important; text-align: center; line-height: 1;"><a style="display: inline-flex; align-items: center; justify-content: center; margin: 0 !important; padding: 10px !important; background-color: #76b900; color: #ffffff !important; font-family: 'NVIDIA Sans', Arial, sans-serif; font-size: 16px; font-weight: bold; line-height: 1 !important; text-align: center; text-decoration: none !important; white-space: nowrap; vertical-align: top;" href="https://blogs.nvidia.com/gtc-washington-dc-2026-news/">Read All NVIDIA GTC Washington, D.C., News</a></div>
-<p>&nbsp;</p>
-]]></content:encoded>
-					
-		
-		
-				<media:content url="https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg" type="image/jpeg" width="1920" height="1080">
-			<media:thumbnail url="https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1-842x450.jpg" width="842" height="450" />
-			<media:title type="html"><![CDATA[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research]]></media:title>
 			<media:description type="html"></media:description>
 		</media:content>
 	</item>
