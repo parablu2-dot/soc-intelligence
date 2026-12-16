@@ -2,6 +2,296 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.NE",
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "url": "https://arxiv.org/abs/2612.25084v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity. Although full-scale CA3 models have demonstrated robust cell-assembly formation and retrieval, whether these functions persist in highly reduced network",
+    "authors": [
+      "Ribka Tiruneh",
+      "Joseph A. Kilgore",
+      "Gina C. Adam"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Unconventional Magnetism at Crystal Surfaces and under Electric Fields",
+    "url": "https://arxiv.org/abs/2612.24767v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Compensated magnets can host nonrelativistic, momentum-dependent spin textures, yet bulk magnetic symmetries often forbid spin polarization at generic momenta. Here we develop a unified spin-space-group framework to classify these textures in the bulk, on momentum planes transverse to an electric field, and at ideal crystal surfaces. The resulting subgroup hierarchy determines the allowed spin dimensionality, momentum parity, and lowest-order harmonics in each independent spin channel. Applying ",
+    "authors": [
+      "Ziyin Song",
+      "Zhong Fang",
+      "Hongming Weng",
+      "Xun-Jiang Luo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Reducing Photonic Accelerator Reprogramming by Aligning Consecutive Matrix Decompositions",
+    "url": "https://arxiv.org/abs/2612.24764v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Photonic accelerators can perform a matrix-vector multiplication (MVM) in nanoseconds using a mesh of Mach-Zehnder interferometers (MZIs). However, in wireless multiple-input multiple-output (MIMO) and radar processing, matrices change frequently, requiring repeated mesh reconfiguration. Programming a new matrix may involve updating hundreds of thermo-optic phase shifters through a limited number of electrical drivers. With each phase shifter taking microseconds to settle, reconfiguration can do",
+    "authors": [
+      "Ali Suvizi",
+      "Srinija Ramichetty",
+      "Ege Dogan",
+      "Ilgaz Kuscu",
+      "Suresh Subramaniam",
+      "Guru Venkataramani"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+    "url": "https://arxiv.org/abs/2612.24686v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked over many passes or spread over many accelerators with",
+    "authors": [
+      "Hannah Atmer",
+      "Stefanos Kaxiras"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Dark Exciton Dynamics in Rutile TiO2",
+    "url": "https://arxiv.org/abs/2612.24594v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Weakly bound dark excitons remain largely inaccessible because of their vanishing oscillator strength and substantial spectral overlap with the free-carrier continuum. Here we directly resolve dark exciton dynamics in rutile TiO2 using time-resolved terahertz (THz) spectroscopy, which probes excitons through their electric-dipole-allowed intra-excitonic transitions. Following photoexcitation, the complex photoconductivity evolves from a predominantly Drude response to one featuring a Lorentz osc",
+    "authors": [
+      "Jiamin Wang",
+      "Lei Gao",
+      "Hai I. Wang",
+      "Mischa Bonn",
+      "Ye Yang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "TMRX: An Automated Triple Modular Redundancy eXpansion Framework",
+    "url": "https://arxiv.org/abs/2612.24570v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "TMR is widely used to harden hardware against single-event effects (SEEs) in safety-critical domains. However, applying it to a complete SoC raises two challenges. Different modules require TMR at different granularities, from logic-level replication to the replication of entire macros, which makes manual insertion labor-intensive and error-prone. Moreover, synthesis merges the functionally equivalent replicas unless constraints are added, which degrade optimization quality. Existing automation ",
+    "authors": [
+      "Felix Niederer",
+      "Chen Wu",
+      "Michael Rogenmoser",
+      "Philippe Sauter",
+      "Angelo Garofalo",
+      "Luca Benini"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SPoTT: Spatio-Temporal Point Cloud Modeling for Transient Thermal Analysis in 3D/3.5D ICs with Physics-Guided Learning",
+    "url": "https://arxiv.org/abs/2612.24533v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Accurate transient thermal analysis is critical for reliability and design optimization in modern 3D/3.5D ICs. However, existing methods either rely on computationally expensive numerical solvers or learning-based models that assume structured grids or static mappings, limiting applicability to irregular 3D geometries and dynamic behavior. In this work, we introduce SPoTT, a physics-guided spatio-temporal point cloud framework for transient thermal analysis in 3D/3.5D ICs. We formulate temperatu",
+    "authors": [
+      "Yao Lu",
+      "Qijun Zhang",
+      "Ziyan Guo",
+      "Mengming Li",
+      "Yugao Zhu",
+      "Bing Li",
+      "Darong Huang",
+      "Zhiyao Xie"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+    "url": "https://arxiv.org/abs/2612.24477v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DRAM and SSD. Meanwhile, compute express link (CXL) has emerged as a cache-coherent interconnect that decouples memory from compute; it enables diverse memory media in a CXL memory pool, opening a new architectural path for PMem. However, migrating non-volatile ",
+    "authors": [
+      "Yanjing Wang",
+      "Lizhou Wu",
+      "Hanzhi Xun",
+      "Yang Ou",
+      "Zicong Wang",
+      "Dezun Dong",
+      "Wei Chen",
+      "Zhiguang Chen",
+      "Yinjin Fu",
+      "Mingche Lai",
+      "Nong Xiao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Rethinking the amplified spontaneous emission threshold in semiconductor thin films",
+    "url": "https://arxiv.org/abs/2612.24453v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "In the race towards electrically driven lasers based on organic semiconductors, hybrid perovskites, or colloidal quantum dots, the Amplified Spontaneous Emission (ASE) threshold is widely used to evaluate the lasing potential and guide material development. However, the lack of a rigorous physical definition limits its reliability as a quantitative figure of merit and may lead to erroneous measurements. Here we combine experiments on organic semiconductors with predictive numerical modeling to e",
+    "authors": [
+      "Georg Merklin",
+      "Enzo Jean-Woldemar",
+      "Isabelle Hantonne",
+      "Fabrice Mathevet",
+      "Chihaya Adachi",
+      "Arnaud Jollivet",
+      "Sébastien Forget",
+      "Sébastien Chénais"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Current Induced Magnetic Octupole in Centrosymmetric Altermagnets",
+    "url": "https://arxiv.org/abs/2612.24417v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Spin magnetic octupole has attracted significant recent attention in altermagnetism, but how to electrically manipulate it remains a critical challenge. Due to the nonlocal nature of octupole, how to formulate current-induced octupole is a fundamental question in the theory of Bloch electrons. Here, we establish the basic formula for the field-corrected spin octupole moment of a Bloch electron, and reveal the underlying band geometric origin. Based on these results, we propose the theory for non",
+    "authors": [
+      "Wei Du",
+      "Xukun Feng",
+      "Jin Cao",
+      "Qian Niu",
+      "Shengyuan A. Yang",
+      "Cong Xiao",
+      "X. C. Xie"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Two Roads, One Ruler: A Fisher-Information Perspective on Statistical and Learning-Based Approaches to Image Recognition",
+    "url": "https://arxiv.org/abs/2612.24395v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Conventional statistical signal processing and modern deep learning are usually taught as two separate subjects, and the success of learned classifiers is often read as a refutation of the classical theory. We argue instead that they are two ways of choosing a probability model, and that the Fisher information is the single ruler by which both are measured. Read as an estimation statement it gives the Cramér--Rao inequality; read as a decision statement it gives the matched-filter separation $d'",
+    "authors": [
+      "Zeyu Tao",
+      "Jinxin Huang",
+      "Jianting Feng"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements",
+    "url": "https://arxiv.org/abs/2612.24245v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Pretrained universal machine-learning interatomic potentials (MLIPs) exhibit poor coverage for heavy and superheavy elements (SHEs), while suitable DFT pseudopotentials for such elements also remain scarce. This motivates the development of targeted, narrowly scoped MLIPs trained from scratch on small, carefully curated datasets. As a first step, we construct and validate an MLIP workflow from scratch for Hg, the lighter group-12 homologue of copernicium, using a single Hg adatom on graphene as ",
+    "authors": [
+      "Shiladitya Karmakar",
+      "Miroslav Iliaš",
+      "Dipayan Sen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Parity-Time Symmetric Brewster Metasurfaces",
+    "url": "https://arxiv.org/abs/2612.24150v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Parity-time symmetry and the Brewster effect provide distinct mechanisms for reflectionless wave control, yet their interplay in metasurfaces remains largely unexplored. Here, we propose parity-time symmetric Brewster metasurfaces that support exceptional points and diabolic points in the presence of material loss and gain. The interplay between loss and gain gives rise to exceptional points associated with unidirectional reflectionlessness and enhanced sensitivity to refractive-index perturbati",
+    "authors": [
+      "Baiyu Gan",
+      "Boyuan Chang",
+      "Xiangyi Duan",
+      "Jie Luo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Harvesting Epsilon-Near-Zero Hyperbolicity of Anisotropic Crystals at Extreme Ultraviolet Frequencies",
+    "url": "https://arxiv.org/abs/2612.24021v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Harvesting natural hyperbolic dispersion in the extreme ultraviolet (XUV) region (15-25 eV) presents formidable challenges due to extreme epsilon-near-zero compression and strong interband absorption tails. Here, we introduce a generalized Lyddane-Sachs-Teller framework to extract and decode XUV hyperbolicity in anisotropic bulk semiconductors simulated from quantum-mechanical first-principles methods. Taking orthorhombic GeSe and layered $β$-CuI as prototypical platforms, we uncover a fundament",
+    "authors": [
+      "Domenico Corona",
+      "Michael Seifert",
+      "Caterina Cocchi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters",
+    "url": "https://arxiv.org/abs/2612.24012v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Interconnect provisioning is a first-order design problem for prefill/decode-disaggregated Mixture-of-Experts (MoE) serving, yet aggregate communication costs do not identify the limiting resource or the optimization that addresses it. We introduce boundness, a per-node attribution of wall-clock time to compute, memory, network transmission, network latency, and synchronization. A trace-driven discrete-event fabric simulator computes this attribution using published microbenchmarks, with wafer r",
+    "authors": [
+      "Renzo Andri",
+      "Ahmet Caner Yüzügüler",
+      "Donato Francesco Falcone",
+      "Lukas Cavigelli"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.OS",
+    "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+    "url": "https://arxiv.org/abs/2612.23957v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "High GPU demands and expenses cause operators to frequently co-locate applications to improve GPU utilization. There is currently no effective method to arbitrate the PCIe link, which connects the GPU and CPU, across applications --- a critical point of contention when applications use large CPU memory to store data and stream across PCIe.\n  We present PACE, PCIe Arbitration for Co-located Execution, which divides PCIe bandwidth across concurrent GPU applications. Arbitrating PCIe is difficult, ",
+    "authors": [
+      "Aditya K Kamath",
+      "Arvind Krishnamurthy",
+      "Simon Peter"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "An AI scientist for verifiable wireless communications research",
+    "url": "https://arxiv.org/abs/2612.23943v1",
+    "published_date": "2026-12-15",
+    "source": "arXiv",
+    "summary": "Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. Here we present WiScientist, a wireless AI scientist that autonomously identifies open problems in the literature, conducts studies, and produces manuscripts accompanied by code, numerical data, and verification records. WiScientist supports optimization-based system design and performance analysis using statistical channel models and site-s",
+    "authors": [
+      "Yuan Guo",
+      "Zixiang Ren",
+      "Xianghao Yu",
+      "Han Hu",
+      "Liang Hong",
+      "Jie Xu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "eess.SP",
     "title": "A Fixed-Point Characterization of Embedded Incremental SVD for Streaming Sensor Data",
     "url": "https://arxiv.org/abs/2612.22752v1",
