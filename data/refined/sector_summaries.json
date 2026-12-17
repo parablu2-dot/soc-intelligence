@@ -1,189 +1,61 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T09:18:28.223396+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T01:25:22.762049+00:00",
   "sectors": {
-    "mobile_ap": {
-      "sector": "Mobile AP",
-      "date": "2026-12-16",
-      "item_count": 1,
-      "generated_at": "2026-12-16T09:18:28.222855+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "Qualcomm completed its acquisition of aiMotive, integrating autonomous driving and ADAS software capabilities into the Snapdragon Ride platform for automotive applications.",
-          "key_facts": [
-            "Qualcomm acquired aiMotive",
-            "Integration with Snapdragon Ride platform for ADAS and automated driving"
-          ],
-          "implications": [
-            {
-              "keyword": "자동주행 역량 강화",
-              "text": "Snapdragon Ride 플랫폼에 aiMotive의 ADAS/자율주행 소프트웨어 통합으로 자동차 반도체 솔루션 경쟁력 강화"
-            }
-          ],
-          "counterpoint": ""
-        },
-        "en": {
-          "executive_summary": "Qualcomm completed its acquisition of aiMotive, integrating autonomous driving and ADAS software capabilities into the Snapdragon Ride platform for automotive applications.",
-          "key_facts": [
-            "Qualcomm acquired aiMotive",
-            "Integration with Snapdragon Ride platform for ADAS and automated driving"
-          ],
-          "implications": [
-            {
-              "keyword": "Autonomous driving capability enhancement",
-              "text": "Integration of aiMotive's ADAS/autonomous driving software into Snapdragon Ride platform strengthens competitive advantage in automotive semiconductor solutions"
-            }
-          ],
-          "counterpoint": ""
-        }
-      }
-    },
-    "hpc_datacenter": {
-      "sector": "HPC·Datacenter",
-      "date": "2026-12-16",
-      "item_count": 3,
-      "generated_at": "2026-12-16T09:18:28.222855+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "SK Hynix is addressing industry talent shortage through expanded hiring and training programs, while Tesla is aggressively recruiting AI engineers at premium compensation levels ($318,000 salary range).",
-          "key_facts": [
-            "SK Hynix expanding semiconductor talent recruitment and development programs",
-            "Tesla hiring for AI positions with compensation up to $318,000",
-            "SK Hynix implementing half-day intensive interviews and AI collaboration interviews"
-          ],
-          "implications": [
-            {
-              "keyword": "인재 경쟁 심화",
-              "text": "AI/반도체 인재에 대한 기업 간 경쟁 가속화, 급여 인상 및 채용 프로세스 혁신 추진"
-            },
-            {
-              "keyword": "공급망 안정화",
-              "text": "SK Hynix의 협력사 인력난 해소 움직임은 반도체 생산 공급망 안정화를 위한 전략적 대응"
-            }
-          ],
-          "counterpoint": ""
-        },
-        "en": {
-          "executive_summary": "SK Hynix is addressing industry talent shortage through expanded hiring and training programs, while Tesla is aggressively recruiting AI engineers at premium compensation levels ($318,000 salary range).",
-          "key_facts": [
-            "SK Hynix expanding semiconductor talent recruitment and development programs",
-            "Tesla hiring for AI positions with compensation up to $318,000",
-            "SK Hynix implementing half-day intensive interviews and AI collaboration interviews"
-          ],
-          "implications": [
-            {
-              "keyword": "Intensifying talent competition",
-              "text": "Accelerated competition among companies for AI/semiconductor talent, driving salary increases and innovation in recruitment processes"
-            },
-            {
-              "keyword": "Supply chain stabilization",
-              "text": "SK Hynix's initiatives to resolve supplier workforce shortages represent a strategic response to stabilize semiconductor production supply chains"
-            }
-          ],
-          "counterpoint": ""
-        }
-      }
-    },
-    "custom_soc": {
-      "sector": "Custom SoC",
-      "date": "2026-12-16",
-      "item_count": 12,
-      "generated_at": "2026-12-16T09:18:28.222855+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "OpenAI's Jalapeno AI chip demonstrates 17X power efficiency advantage over Nvidia's Vera Rubin in benchmarks, while Google TPU v10 may employ dual-source packaging (Intel EMIB and TSMC CoWoS) through MediaTek. Amazon Bedrock Guardrails expanded with four new policy effects for AI safety controls.",
-          "key_facts": [
-            "OpenAI Jalapeno beats Nvidia Vera Rubin by 17X on power efficiency (SemiAnalysis benchmark)",
-            "Google TPU v10 potentially using Intel EMIB mixed with TSMC CoWoS packaging via MediaTek",
-            "Amazon Bedrock Guardrails added redactInput, redactOutput, suppressOutput, interruptOutput effects",
-            "Amazon Trainium 3 shipments not expected to regain momentum until after Q1 2027",
-            "Nvidia provides extended payment terms to key customers (up to 364 days for Amazon; unspecified for others)",
-            "Taiwan chip designers establishing cluster in Fukuoka, Japan",
-            "ASI developing ultra-low-power ASICs for implantable medical devices",
-            "AWS Trainium supporting Open Telco model fine-tuning and serving",
-            "Google possible investment talks with Nscale tied to chip purchases"
-          ],
-          "implications": [
-            {
-              "keyword": "파워 효율성 경쟁",
-              "text": "OpenAI의 Jalapeno 칩이 엔비디아 경쟁 모델 대비 17배 우수한 전력 효율 입증, AI 칩 설계 경쟁 가속화"
-            },
-            {
-              "keyword": "패키징 다원화",
-              "text": "Google TPU v10의 Intel EMIB + TSMC CoWoS 조합 사용 고려, 보급망 다각화 및 경쟁 심화"
-            },
-            {
-              "keyword": "AI 안전 정책 강화",
-              "text": "Amazon Bedrock의 정책 효과 확대로 생성 AI 모델의 출력 제어 및 안전장치 고도화"
-            },
-            {
-              "keyword": "지급 조건 완화",
-              "text": "엔비디아의 주요 고객 대상 연장된 결제 기간 제공은 AI 칩 수요 경쟁 심화 및 고객 확보 압력 반영"
-            },
-            {
-              "keyword": "지역 클러스터링",
-              "text": "대만 반도체 설계사의 일본 후쿠오카 진출은 공급망 다원화 및 일본 반도체 생태계 강화 움직임"
-            }
-          ],
-          "counterpoint": "Amazon Trainium 3 모멘텀 회복 지연 (Q1 2027 이후)은 AI 가속기 시장의 수급 불균형 지속 가능성 시사"
-        },
-        "en": {
-          "executive_summary": "OpenAI's Jalapeno AI chip demonstrates 17X power efficiency advantage over Nvidia's Vera Rubin in benchmarks, while Google TPU v10 may employ dual-source packaging (Intel EMIB and TSMC CoWoS) through MediaTek. Amazon Bedrock Guardrails expanded with four new policy effects for AI safety controls.",
-          "key_facts": [
-            "OpenAI Jalapeno beats Nvidia Vera Rubin by 17X on power efficiency (SemiAnalysis benchmark)",
-            "Google TPU v10 potentially using Intel EMIB mixed with TSMC CoWoS packaging via MediaTek",
-            "Amazon Bedrock Guardrails added redactInput, redactOutput, suppressOutput, interruptOutput effects",
-            "Amazon Trainium 3 shipments not expected to regain momentum until after Q1 2027",
-            "Nvidia provides extended payment terms to key customers (up to 364 days for Amazon; unspecified for others)",
-            "Taiwan chip designers establishing cluster in Fukuoka, Japan",
-            "ASI developing ultra-low-power ASICs for implantable medical devices",
-            "AWS Trainium supporting Open Telco model fine-tuning and serving",
-            "Google possible investment talks with Nscale tied to chip purchases"
-          ],
-          "implications": [
-            {
-              "keyword": "Power efficiency competition",
-              "text": "OpenAI's Jalapeno chip demonstrates 17X superior power efficiency compared to Nvidia's competing model, accelerating AI chip design competition"
-            },
-            {
-              "keyword": "Packaging diversification",
-              "text": "Google TPU v10's consideration of Intel EMIB + TSMC CoWoS combination reflects supply chain diversification and intensifying competition"
-            },
-            {
-              "keyword": "AI safety policy strengthening",
-              "text": "Expansion of Amazon Bedrock's policy effects enables enhanced output control and safety mechanisms for generative AI models"
-            },
-            {
-              "keyword": "Payment terms relaxation",
-              "text": "Nvidia's provision of extended payment periods to key customers reflects intensified AI chip demand competition and pressure to secure customers"
-            },
-            {
-              "keyword": "Regional clustering",
-              "text": "Taiwan chip designers' entry into Fukuoka, Japan represents supply chain diversification and efforts to strengthen Japan's semiconductor ecosystem"
-            }
-          ],
-          "counterpoint": "Delayed momentum recovery for Amazon Trainium 3 (after Q1 2027) suggests potential persistent supply-demand imbalance in the AI accelerator market"
-        }
-      }
-    },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-16",
-      "item_count": 16,
-      "generated_at": "2026-12-16T09:18:28.222855+00:00",
+      "date": "2026-12-17",
+      "item_count": 5,
+      "generated_at": "2026-12-17T01:25:22.761929+00:00",
       "content": {
-        "ko": {},
-        "en": {}
-      }
-    },
-    "packaging": {
-      "sector": "Packaging",
-      "date": "2026-12-16",
-      "item_count": 19,
-      "generated_at": "2026-12-16T09:18:28.222855+00:00",
-      "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "TSMC는 텍사스 고급 반도체 팹 구축 및 운영 계획을 발표하며 미국 확장을 지속하고 있으며, Samsung은 고성능 모바일 NAND 시장을 겨냥한 40% 전력 효율 개선의 UFS 5.0을 공개했다. NSA의 양자 내성 암호화 추진은 칩 및 네트워킹 벤더들에게 새로운 기술 요구사항을 제시하고 있다.",
+          "key_facts": [
+            "Samsung UFS 5.0: 40% 전력 효율 향상",
+            "TSMC: 텍사스 고급 반도체 팹 구축 계획",
+            "NSA: 양자 내성 암호화 추진 가속화",
+            "TSMC 2026년 5월 매출 보고"
+          ],
+          "implications": [
+            {
+              "keyword": "모바일 메모리 경쟁",
+              "text": "Samsung의 UFS 5.0 고효율 기술은 프리미엄 스마트폰 및 엣지 디바이스 성능 차별화의 핵심 경쟁 요소가 될 것"
+            },
+            {
+              "keyword": "지정학적 공급망",
+              "text": "TSMC의 텍사스 팹 확장은 미국 반도체 자급률 강화 및 동맹국 중심의 공급망 재구성 추세 심화"
+            },
+            {
+              "keyword": "보안 표준화",
+              "text": "NSA의 양자 내성 암호화 의무화로 향후 칩 설계 및 네트워킹 인프라에 암호화 엔진 통합 비용 증가 전망"
+            }
+          ],
+          "counterpoint": "TSMC의 미국 팹 구축은 높은 자본 투자와 운영 비용으로 인해 비용 경쟁력 우위 약화 가능성이 있음"
+        },
+        "en": {
+          "executive_summary": "TSMC is continuing its U.S. expansion by announcing plans to build and operate an advanced semiconductor fab in Texas, while Samsung has unveiled UFS 5.0 with 40% power efficiency improvement targeting the high-performance mobile NAND market. The NSA's push for quantum-resistant cryptography is presenting new technical requirements to chip and networking vendors.",
+          "key_facts": [
+            "Samsung UFS 5.0: 40% power efficiency improvement",
+            "TSMC: Plans to build advanced semiconductor fab in Texas",
+            "NSA: Accelerating push for quantum-resistant cryptography",
+            "TSMC reports revenue in May 2026"
+          ],
+          "implications": [
+            {
+              "keyword": "Mobile memory competition",
+              "text": "Samsung's UFS 5.0 high-efficiency technology will become a key competitive differentiator for premium smartphone and edge device performance"
+            },
+            {
+              "keyword": "Geopolitical supply chain",
+              "text": "TSMC's Texas fab expansion reinforces the trend of strengthening U.S. semiconductor self-sufficiency and reconfiguring supply chains around allied nations"
+            },
+            {
+              "keyword": "Security standardization",
+              "text": "NSA's mandate for quantum-resistant cryptography is expected to increase costs of integrating cryptographic engines into future chip design and networking infrastructure"
+            }
+          ],
+          "counterpoint": "TSMC's U.S. fab construction may weaken cost competitiveness advantages due to high capital investment and operational expenses"
+        }
       }
     }
   }
