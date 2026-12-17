@@ -2,6 +2,289 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.AR",
+    "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+    "url": "https://arxiv.org/abs/2612.27039v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert pre",
+    "authors": [
+      "Abhishek Tyagi",
+      "Bharadwaj Veeravalli",
+      "Xuanyao Fong"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
+    "url": "https://arxiv.org/abs/2612.26952v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "The same large language model (LLM), quantized to the same Microscaling (MX) floating-point format, produces different inference results on NVIDIA Hopper and Blackwell GPUs. Using cross-architecture emulation, we demonstrate that the matrix multiply-accumulate (MMA) accumulation microarchitecture alone (all left as implementation-defined in the Open Compute Project (OCP) MX specification) is the sole source of these deterministic inference score discrepancies. Emulated MMA configurations on diff",
+    "authors": [
+      "Jongyeop Kim",
+      "Chaeyeon Kim",
+      "Jeongwoo Park"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+    "url": "https://arxiv.org/abs/2612.26931v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing laye",
+    "authors": [
+      "Yi-Chun Hung",
+      "Ting-Wei Hsu",
+      "Qimin Yan",
+      "Arun Bansil"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Stereodynamics of hydrogen atoms scattering off hydrogen-covered tungsten surfaces",
+    "url": "https://arxiv.org/abs/2612.26876v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "We investigate energy transfer during the scattering of H atoms from hydrogen-covered W(110) and W(100) surfaces using quasi-classical molecular dynamics simulations including electronic friction. The effects of incident energy, polar and azimuthal incidence angles, and hydrogen coverage are systematically explored. While increasing coverage suppresses deep scattering on W(110), the more open W(100) surface exhibits broader energy-loss distributions and a non-monotonic coverage dependence. At gr",
+    "authors": [
+      "Raidel Martin-Barrios",
+      "Raúl Bombín",
+      "Oihana Galparsoro",
+      "Cédric Crespos",
+      "Pascal Larregaray"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+    "url": "https://arxiv.org/abs/2612.26821v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-de",
+    "authors": [
+      "Yinshuai Li",
+      "Jinyan Xu",
+      "Liangwei Qiu",
+      "Wei Peng",
+      "Yinqian Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.RO",
+    "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+    "url": "https://arxiv.org/abs/2612.26796v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Assistive robots capable of understanding natural language instructions and performing complex manipulation tasks have the potential to enhance human--robot interaction in healthcare and rehabilitation environments. This work presents the evolution of the Embodied Large Language Model-enabled Robot (ELLMER) framework, which integrates GPT-4o with a Retrieval-Augmented Generation (RAG) architecture to enable a Kinova Gen3 robotic arm to execute long-horizon tasks based on verbal commands. The ori",
+    "authors": [
+      "Aydin Saberi",
+      "Maryam Hosseini",
+      "Arash Mohammadi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Shape-Conditioned Autoencoder for Multiple Nakagami-m Interference Distributions",
+    "url": "https://arxiv.org/abs/2612.26782v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "In spectrum-sharing systems, interference with identical average power can exhibit different statistical properties, requiring different constellation geometries and detection rules. To avoid separate transceiver optimization for each interference condition, we propose a statistically conditioned autoencoder (AE) that jointly learns constellation shaping and nonlinear detection across multiple Nakagami-m interference distributions and multiple interference levels. Providing the shape parameter a",
+    "authors": [
+      "Selma Benouadah",
+      "Mojtaba Vaezi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Compress the Observation, Not the Representation: Context-Level Information Bottleneck for JEPA",
+    "url": "https://arxiv.org/abs/2612.26729v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn representations by predicting one view from another in representation space, without reconstructing the input. Although their predictive objectives encourage representations to preserve information shared across views, they fail to explicitly suppress view-specific information, allowing nuisance factors to remain encoded in the learned embeddings. Applying the Information Bottleneck (IB) principle directly to the context representation is an",
+    "authors": [
+      "S. Kawa Atapour",
+      "Maryam Hosseini",
+      "Arash Mohammadi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing",
+    "url": "https://arxiv.org/abs/2612.26495v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Reconfigurable intelligent surfaces (RISs) have emerged as a promising technology to enhance wireless communication performance. However, their passive operation introduces critical security vulnerabilities that remain largely unexplored. We address an RIS-based spoofing attack in a distributed multi-RIS network, wherein a malicious M-RIS attempts to impersonate one of several legitimate L-RIS entities to deceive the base station (BS) and gain unauthorized network access. To counter this threat,",
+    "authors": [
+      "Amira Bendaimi",
+      "Asmaa Abdallah",
+      "Abdulkadir Celik",
+      "Ahmed Eltawil",
+      "Huseyin Arslan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "HPIC: A High Performance Instruction Cache for RISC-V manycores",
+    "url": "https://arxiv.org/abs/2612.26480v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Today's compute power requirements forced Europe to seek for alternatives like RISC-V to avoid relying on foreign industries. Nevertheless, the only option to equal its industrial competitors capabilities is by manycore configurations. This is where OpenPiton with its up to 64 Ki cores/chip scalability takes the spotlight. Nevertheless, OpenPiton's instruction cache is a simple model that can be optimized. Thus, the objective of this work is to explain the implementation, verification, synthesis",
+    "authors": [
+      "Joaquin Borras-Sarsa",
+      "Neiel Leyva",
+      "Raimon Casanova",
+      "Lluc Alvarez"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Detection of Threading Dislocations at the surface of crystalline Ge via Spatially Selective Low-Voltage SEM-REELS",
+    "url": "https://arxiv.org/abs/2612.26451v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "We report the first application of Low-Voltage Reflection Electron Energy-Loss Spectroscopy (LV-REELS; <400 eV) for spatially selective, surface-sensitive analysis of threading dislocations in epitaxial Ge on Si using an Ultra-High-Vacuum (UHV) Scanning Electron Microscope (SEM). Threading dislocations modify the LV-REELS spectrum by increasing the backscattering yield and scattering probabilities, mainly for elastic scattering and bulk valence-plasmon losses (~17 eV) in Ge. A further, potential",
+    "authors": [
+      "Ritik Tanwar",
+      "Abbas Kosari Mehr",
+      "Afonso De Cerdeira Oliveira",
+      "Erfan Afshar",
+      "Giovanni Isella",
+      "Silvia Maria Pietralunga",
+      "Alberto Tagliaferri"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Phase-Center-Constrained Beamforming for Jammer Suppression without Known Antenna Elements",
+    "url": "https://arxiv.org/abs/2612.26446v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "High-precision satellite navigation requires that an antenna receives all satellites in the same point, called the phase center. An antenna array can suppress strong jammers, but this moves the phase center, and makes it different for each direction. Our earlier phase-center-constrained beamforming method reduces this effect numerically when the antenna elements are known. In this paper, we extend this method to strong wideband jammers and to unknown elements. The array learns from the satellite",
+    "authors": [
+      "Jan Steckel"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.PF",
+    "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+    "url": "https://arxiv.org/abs/2612.26400v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries and wrong answers raise energy without a proportional gain in successful outcomes. Measuring it requires choosing which hardware to count, and the NVIDIA GB10 exposes fifteen energy and power readings. We developed the Agentic LLM Energy Measurement System (A-LEMS), which ",
+    "authors": [
+      "Deepak Panigrahy",
+      "Sirisha Kota",
+      "Alex Flesher",
+      "Aakash Tyagi",
+      "David Kebo Houngninou",
+      "Rabi Mahapatra"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Anti-dissipation by inter-magnet pumping",
+    "url": "https://arxiv.org/abs/2612.26373v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Dissipation plays a crucial role in spin dynamics and is known to be positively correlated with spin-current output. Generating a spin-current inherently leads to dissipation from its source. This unavoidable dissipation poses a significant challenge to achieving high-efficiency and low-loss applications. Despite considerable efforts to overcome the technological barriers associated with dissipation, the ideal solution would be to discover a new mechanism that allows spin-current production to g",
+    "authors": [
+      "Kai Zhang",
+      "Y. X. Niu",
+      "Peng-Lu Zhao",
+      "Tianxu Zhang",
+      "Yang Meng",
+      "L. Chen",
+      "Hong-Wu Zhao",
+      "C. H. Back",
+      "Arne Brataas",
+      "Qian Niu",
+      "J. Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Peak AoI-Aware Resource Allocation for Non-Uniform Multi-UAV Cooperative Computing Networks",
+    "url": "https://arxiv.org/abs/2612.26360v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Low-altitude air-ground integrated networks are emerging as a promising paradigm for time-sensitive communication and computation services. In low-altitude scenarios with multiple unmanned aerial vehicles (UAVs), ground devices may experience uneven service conditions due to limited resources, channel dynamics, mobility, and stochastic task arrivals. These uneven conditions couple across wireless transmission, computing queues, service associations, and information freshness, giving rise to non-",
+    "authors": [
+      "Binghan Lei",
+      "Kui Xu",
+      "Tao Zhou",
+      "Xiaochen Xia",
+      "Yongming Huang",
+      "Shengheng Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "quant-ph",
+    "title": "QoolQit: a Python library for algorithm development in the Rydberg analog model",
+    "url": "https://arxiv.org/abs/2612.26233v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "Arrays of neutral atoms excited to Rydberg states can realize programmable quantum spin models and can be operated as both digital and analog quantum processors. We present QoolQit, an open-source Python library for writing, compiling and executing analog quantum algorithms on such processors. A QoolQit program consists of a register containing the atomic positions and a global time-dependent drive with an optional local detuning, both expressed in dimensionless units. A compilation step then ma",
+    "authors": [
+      "Alessandro Santini",
+      "Stefano Grava",
+      "Francesco Ferrulli",
+      "Vittorio Vitale"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Epitaxial heterostructures combining 2D and 3D chalcogenides",
+    "url": "https://arxiv.org/abs/2612.26216v1",
+    "published_date": "2026-12-16",
+    "source": "arXiv",
+    "summary": "The rapid development of two-dimensional materials and their heterostructures so far has progressed almost separately from the fabrication of three-dimensional heterostructures, such as those built from III-V or II-VI semiconductors. Combining both 2D and 3D materials into a single heterostructure, which utilizes the properties of both dimensionalities, may open a new interesting field for future applications. Therefore, the thorough investigation of junctions between these materials is necessar",
+    "authors": [
+      "A. K. Szczerba",
+      "B. Tronowicz",
+      "J. Kucharek",
+      "R. Bożek",
+      "T. Taniguchi",
+      "K. Watanabe",
+      "W. Pacuski"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cs.NE",
     "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
     "url": "https://arxiv.org/abs/2612.25084v1",

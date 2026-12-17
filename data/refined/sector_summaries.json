@@ -1,61 +1,267 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T01:25:22.762049+00:00",
+  "generated_at": "2026-12-17T23:33:41.245069+00:00",
   "sectors": {
+    "mobile_ap": {
+      "sector": "Mobile AP",
+      "date": "2026-12-17",
+      "item_count": 1,
+      "generated_at": "2026-12-17T23:33:41.243851+00:00",
+      "content": {
+        "ko": {
+          "executive_summary": "Qualcomm completed its acquisition of aiMotive, expanding the Snapdragon Ride platform's autonomous driving and ADAS capabilities for vehicle makers.",
+          "key_facts": [
+            "Qualcomm acquired aiMotive",
+            "Snapdragon Ride platform enhanced with ADAS and automated driving portfolio"
+          ],
+          "implications": [
+            {
+              "keyword": "Autonomous Vehicles",
+              "text": "Strengthened competitive position in automotive SoC market through vertical integration of autonomous driving software stack"
+            },
+            {
+              "keyword": "Platform Consolidation",
+              "text": "Snapdragon Ride becomes more comprehensive solution for automotive OEMs, reducing ecosystem fragmentation"
+            }
+          ],
+          "counterpoint": ""
+        },
+        "en": {
+          "executive_summary": "Qualcomm completed its acquisition of aiMotive, expanding the Snapdragon Ride platform's autonomous driving and ADAS capabilities for vehicle makers.",
+          "key_facts": [
+            "Qualcomm acquired aiMotive",
+            "Snapdragon Ride platform enhanced with ADAS and automated driving portfolio"
+          ],
+          "implications": [
+            {
+              "keyword": "Autonomous Vehicles",
+              "text": "Strengthened competitive position in automotive SoC market through vertical integration of autonomous driving software stack"
+            },
+            {
+              "keyword": "Platform Consolidation",
+              "text": "Snapdragon Ride becomes more comprehensive solution for automotive OEMs, reducing ecosystem fragmentation"
+            }
+          ],
+          "counterpoint": ""
+        }
+      }
+    },
+    "hpc_datacenter": {
+      "sector": "HPC·Datacenter",
+      "date": "2026-12-17",
+      "item_count": 7,
+      "generated_at": "2026-12-17T23:33:41.243851+00:00",
+      "content": {
+        "ko": {
+          "executive_summary": "China's chip industry is raising compensation for specialized engineers amid talent competition, while AMD is establishing R&D in Taiwan and Anthropic is reportedly developing custom AI chips. Micron's revenue quadrupled on AI demand, and HBM market is projected to reach $157.42 billion by 2035.",
+          "key_facts": [
+            "China's chip industry raising specialist pay amid entry-level hiring tightness",
+            "AMD planning R&D center in Taiwan",
+            "Anthropic listing chip design verification engineer position",
+            "Micron revenue quadrupled on AI chip boom",
+            "HBM market projected at $157.42 billion by 2035",
+            "Intel Xeon CPUs delivering strong HPL-MxP performance"
+          ],
+          "implications": [
+            {
+              "keyword": "Talent Scarcity",
+              "text": "Rising compensation in China and strategic R&D placement in Taiwan signal intense competition for chip design expertise in HPC ecosystem"
+            },
+            {
+              "keyword": "AI Chip Proliferation",
+              "text": "Non-traditional players (Anthropic) and incumbents (Micron revenue surge) both investing in custom silicon, fragmenting HPC accelerator market"
+            },
+            {
+              "keyword": "Memory Hierarchy",
+              "text": "Explosive HBM growth (projected 10x market expansion to 2035) reflects AI workload memory bandwidth demands driving packaging and architecture innovation"
+            }
+          ],
+          "counterpoint": "Entry-level hiring tightness in China may constrain future specialist pipeline despite wage increases."
+        },
+        "en": {
+          "executive_summary": "China's chip industry is raising compensation for specialized engineers amid talent competition, while AMD is establishing R&D in Taiwan and Anthropic is reportedly developing custom AI chips. Micron's revenue quadrupled on AI demand, and HBM market is projected to reach $157.42 billion by 2035.",
+          "key_facts": [
+            "China's chip industry raising specialist pay amid entry-level hiring tightness",
+            "AMD planning R&D center in Taiwan",
+            "Anthropic listing chip design verification engineer position",
+            "Micron revenue quadrupled on AI chip boom",
+            "HBM market projected at $157.42 billion by 2035",
+            "Intel Xeon CPUs delivering strong HPL-MxP performance"
+          ],
+          "implications": [
+            {
+              "keyword": "Talent Scarcity",
+              "text": "Rising compensation in China and strategic R&D placement in Taiwan signal intense competition for chip design expertise in HPC ecosystem"
+            },
+            {
+              "keyword": "AI Chip Proliferation",
+              "text": "Non-traditional players (Anthropic) and incumbents (Micron revenue surge) both investing in custom silicon, fragmenting HPC accelerator market"
+            },
+            {
+              "keyword": "Memory Hierarchy",
+              "text": "Explosive HBM growth (projected 10x market expansion to 2035) reflects AI workload memory bandwidth demands driving packaging and architecture innovation"
+            }
+          ],
+          "counterpoint": "Entry-level hiring tightness in China may constrain future specialist pipeline despite wage increases."
+        }
+      }
+    },
+    "custom_soc": {
+      "sector": "Custom SoC",
+      "date": "2026-12-17",
+      "item_count": 28,
+      "generated_at": "2026-12-17T23:33:41.243851+00:00",
+      "content": {
+        "ko": {
+          "executive_summary": "Custom AI SoC development accelerated across cloud platforms (Microsoft-NVIDIA, Google TPU, Amazon optimization), with competitive performance claims (Google TPU 3.24x tokens per dollar vs. NVIDIA GB300) driving investment and strategic partnerships. Industry focus shifted to network-aware model parallelism and system-level optimization for scaling inference and training.",
+          "key_facts": [
+            "Google TPU delivers up to 3.24x tokens per dollar vs NVIDIA GB300 per SemiAnalysis",
+            "Amazon acquiring AI optimization technology for custom chips",
+            "Microsoft and NVIDIA engineering scaled AI datacenters with purpose-built architecture",
+            "Samsung-Google TPU partnership discussions ongoing",
+            "SEMIFIVE launching ASIC platform linking Korea's chip supply chain",
+            "Alphabet AI chip business valued to push GOOGL stock above $400",
+            "NVIDIA extended Amazon payment terms to one year, raising cash flow concerns"
+          ],
+          "implications": [
+            {
+              "keyword": "Performance Competition",
+              "text": "Public benchmarking (TPU vs. GB300) legitimizes hyperscaler custom silicon as viable NVIDIA alternative, fragmenting AI accelerator market share"
+            },
+            {
+              "keyword": "Design Ecosystem",
+              "text": "SEMIFIVE platform and ecosystem partnerships (Samsung-Google) indicate shift toward modular ASIC supply chains enabling rapid custom chip iteration"
+            },
+            {
+              "keyword": "Financial Dynamics",
+              "text": "Extended payment terms to major customers signal both customer concentration risk and potential margin pressure on incumbent GPU suppliers"
+            },
+            {
+              "keyword": "Network Architecture",
+              "text": "Deep focus on model partitioning strategies (EFA, pipeline parallelism, prefill-decode disaggregation) suggests interconnect optimization becoming critical SoC design parameter"
+            }
+          ],
+          "counterpoint": "Performance claims are benchmarked on specific workloads and may not generalize across diverse production AI inference patterns."
+        },
+        "en": {
+          "executive_summary": "Custom AI SoC development accelerated across cloud platforms (Microsoft-NVIDIA, Google TPU, Amazon optimization), with competitive performance claims (Google TPU 3.24x tokens per dollar vs. NVIDIA GB300) driving investment and strategic partnerships. Industry focus shifted to network-aware model parallelism and system-level optimization for scaling inference and training.",
+          "key_facts": [
+            "Google TPU delivers up to 3.24x tokens per dollar vs NVIDIA GB300 per SemiAnalysis",
+            "Amazon acquiring AI optimization technology for custom chips",
+            "Microsoft and NVIDIA engineering scaled AI datacenters with purpose-built architecture",
+            "Samsung-Google TPU partnership discussions ongoing",
+            "SEMIFIVE launching ASIC platform linking Korea's chip supply chain",
+            "Alphabet AI chip business valued to push GOOGL stock above $400",
+            "NVIDIA extended Amazon payment terms to one year, raising cash flow concerns"
+          ],
+          "implications": [
+            {
+              "keyword": "Performance Competition",
+              "text": "Public benchmarking (TPU vs. GB300) legitimizes hyperscaler custom silicon as viable NVIDIA alternative, fragmenting AI accelerator market share"
+            },
+            {
+              "keyword": "Design Ecosystem",
+              "text": "SEMIFIVE platform and ecosystem partnerships (Samsung-Google) indicate shift toward modular ASIC supply chains enabling rapid custom chip iteration"
+            },
+            {
+              "keyword": "Financial Dynamics",
+              "text": "Extended payment terms to major customers signal both customer concentration risk and potential margin pressure on incumbent GPU suppliers"
+            },
+            {
+              "keyword": "Network Architecture",
+              "text": "Deep focus on model partitioning strategies (EFA, pipeline parallelism, prefill-decode disaggregation) suggests interconnect optimization becoming critical SoC design parameter"
+            }
+          ],
+          "counterpoint": "Performance claims are benchmarked on specific workloads and may not generalize across diverse production AI inference patterns."
+        }
+      }
+    },
     "foundry": {
       "sector": "Foundry",
       "date": "2026-12-17",
-      "item_count": 5,
-      "generated_at": "2026-12-17T01:25:22.761929+00:00",
+      "item_count": 20,
+      "generated_at": "2026-12-17T23:33:41.243851+00:00",
       "content": {
         "ko": {
-          "executive_summary": "TSMC는 텍사스 고급 반도체 팹 구축 및 운영 계획을 발표하며 미국 확장을 지속하고 있으며, Samsung은 고성능 모바일 NAND 시장을 겨냥한 40% 전력 효율 개선의 UFS 5.0을 공개했다. NSA의 양자 내성 암호화 추진은 칩 및 네트워킹 벤더들에게 새로운 기술 요구사항을 제시하고 있다.",
+          "executive_summary": "TSMC and Samsung announced major U.S. fab expansions targeting 2nm advanced manufacturing: TSMC committing $22.6 billion to a third Texas facility (2,099 jobs), while Samsung tripled its Texas investment to $133 billion with three new 2nm fabs. LPDDR6 adoption favoring AI servers over mobile, and SpaceX reportedly engaging Broadcom on custom AI chip for TSMC production in 2028.",
           "key_facts": [
-            "Samsung UFS 5.0: 40% 전력 효율 향상",
-            "TSMC: 텍사스 고급 반도체 팹 구축 계획",
-            "NSA: 양자 내성 암호화 추진 가속화",
-            "TSMC 2026년 5월 매출 보고"
+            "TSMC $22.6 billion 2nm fab in Texas with 2,099 jobs",
+            "TSMC third U.S. facility located 30 miles from Terafab",
+            "Samsung $133 billion Texas investment (up from prior level) with three new 2nm fabs",
+            "Samsung LPDDR6 adoption led by AI servers expected in 2027",
+            "SpaceX eyeing TSMC 2028 production for Broadcom-co-designed AI chip (design may slip to 2029)",
+            "Samsung UFS 5.0 delivers 40% higher power efficiency",
+            "NSA pushing post-quantum cryptography, reshaping chip security requirements"
           ],
           "implications": [
             {
-              "keyword": "모바일 메모리 경쟁",
-              "text": "Samsung의 UFS 5.0 고효율 기술은 프리미엄 스마트폰 및 엣지 디바이스 성능 차별화의 핵심 경쟁 요소가 될 것"
+              "keyword": "Geographic Diversification",
+              "text": "Combined $155.6B U.S. capex (TSMC + Samsung) signals foundry commitment to on-shoring 2nm production capacity away from Taiwan, reshaping geopolitical supply chain"
             },
             {
-              "keyword": "지정학적 공급망",
-              "text": "TSMC의 텍사스 팹 확장은 미국 반도체 자급률 강화 및 동맹국 중심의 공급망 재구성 추세 심화"
+              "keyword": "2nm Race",
+              "text": "Competing Texas investments by TSMC and Samsung intensify capacity race; proximity between facilities (30-mile separation) may drive regional skill consolidation and customer lock-in"
             },
             {
-              "keyword": "보안 표준화",
-              "text": "NSA의 양자 내성 암호화 의무화로 향후 칩 설계 및 네트워킹 인프라에 암호화 엔진 통합 비용 증가 전망"
+              "keyword": "AI Server Economics",
+              "text": "LPDDR6 shifting to server-first adoption model reflects AI memory bandwidth demands overriding mobile-first memory roadmaps"
+            },
+            {
+              "keyword": "Vertical Integration Risk",
+              "text": "SpaceX custom chip development through foundry partnerships signals continued erosion of pure-play foundry customer concentration"
+            },
+            {
+              "keyword": "Security Mandates",
+              "text": "NSA post-quantum cryptography standards will force foundry design rule updates and IP library modifications, increasing time-to-market"
             }
           ],
-          "counterpoint": "TSMC의 미국 팹 구축은 높은 자본 투자와 운영 비용으로 인해 비용 경쟁력 우위 약화 가능성이 있음"
+          "counterpoint": "SpaceX chip design timeline slippage (2029 possible) and production ramp uncertainty reduce near-term capacity deployment visibility."
         },
         "en": {
-          "executive_summary": "TSMC is continuing its U.S. expansion by announcing plans to build and operate an advanced semiconductor fab in Texas, while Samsung has unveiled UFS 5.0 with 40% power efficiency improvement targeting the high-performance mobile NAND market. The NSA's push for quantum-resistant cryptography is presenting new technical requirements to chip and networking vendors.",
+          "executive_summary": "TSMC and Samsung announced major U.S. fab expansions targeting 2nm advanced manufacturing: TSMC committing $22.6 billion to a third Texas facility (2,099 jobs), while Samsung tripled its Texas investment to $133 billion with three new 2nm fabs. LPDDR6 adoption favoring AI servers over mobile, and SpaceX reportedly engaging Broadcom on custom AI chip for TSMC production in 2028.",
           "key_facts": [
-            "Samsung UFS 5.0: 40% power efficiency improvement",
-            "TSMC: Plans to build advanced semiconductor fab in Texas",
-            "NSA: Accelerating push for quantum-resistant cryptography",
-            "TSMC reports revenue in May 2026"
+            "TSMC $22.6 billion 2nm fab in Texas with 2,099 jobs",
+            "TSMC third U.S. facility located 30 miles from Terafab",
+            "Samsung $133 billion Texas investment (up from prior level) with three new 2nm fabs",
+            "Samsung LPDDR6 adoption led by AI servers expected in 2027",
+            "SpaceX eyeing TSMC 2028 production for Broadcom-co-designed AI chip (design may slip to 2029)",
+            "Samsung UFS 5.0 delivers 40% higher power efficiency",
+            "NSA pushing post-quantum cryptography, reshaping chip security requirements"
           ],
           "implications": [
             {
-              "keyword": "Mobile memory competition",
-              "text": "Samsung's UFS 5.0 high-efficiency technology will become a key competitive differentiator for premium smartphone and edge device performance"
+              "keyword": "Geographic Diversification",
+              "text": "Combined $155.6B U.S. capex (TSMC + Samsung) signals foundry commitment to on-shoring 2nm production capacity away from Taiwan, reshaping geopolitical supply chain"
             },
             {
-              "keyword": "Geopolitical supply chain",
-              "text": "TSMC's Texas fab expansion reinforces the trend of strengthening U.S. semiconductor self-sufficiency and reconfiguring supply chains around allied nations"
+              "keyword": "2nm Race",
+              "text": "Competing Texas investments by TSMC and Samsung intensify capacity race; proximity between facilities (30-mile separation) may drive regional skill consolidation and customer lock-in"
             },
             {
-              "keyword": "Security standardization",
-              "text": "NSA's mandate for quantum-resistant cryptography is expected to increase costs of integrating cryptographic engines into future chip design and networking infrastructure"
+              "keyword": "AI Server Economics",
+              "text": "LPDDR6 shifting to server-first adoption model reflects AI memory bandwidth demands overriding mobile-first memory roadmaps"
+            },
+            {
+              "keyword": "Vertical Integration Risk",
+              "text": "SpaceX custom chip development through foundry partnerships signals continued erosion of pure-play foundry customer concentration"
+            },
+            {
+              "keyword": "Security Mandates",
+              "text": "NSA post-quantum cryptography standards will force foundry design rule updates and IP library modifications, increasing time-to-market"
             }
           ],
-          "counterpoint": "TSMC's U.S. fab construction may weaken cost competitiveness advantages due to high capital investment and operational expenses"
+          "counterpoint": "SpaceX chip design timeline slippage (2029 possible) and production ramp uncertainty reduce near-term capacity deployment visibility."
         }
+      }
+    },
+    "packaging": {
+      "sector": "Packaging",
+      "date": "2026-12-17",
+      "item_count": 30,
+      "generated_at": "2026-12-17T23:33:41.243851+00:00",
+      "content": {
+        "ko": {},
+        "en": {}
       }
     }
   }
