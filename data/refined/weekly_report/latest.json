@@ -1,110 +1,149 @@
 {
-  "week_of": "2026-12-06",
-  "generated_through": "2026-12-12",
-  "generated_at": "2026-12-12T07:19:13.890888+00:00",
+  "week_of": "2026-12-13",
+  "generated_through": "2026-12-19",
+  "generated_at": "2026-12-18T19:22:17.022466+00:00",
   "macro": {
     "fed_policy": [
-      "연방 금융감독당국들이 은행 규제자본 프레임워크 현대화 최종규칙 발표",
-      "연준, 12월 8-9일 FOMC 회의 경제전망 발표",
-      "Federal Reserve issues FOMC statement on December 9, 2026"
+      "연준, Peoples-Marion Bancorp과 The Peoples Bank에 대한 집행조치 종료",
+      "연방준비제도, Heritage State Bank 전직 직원에 대한 집행조치 발표",
+      "연준, 은행규제 20개 이상 고정 달러 기준값 현실화 제안 관련 의견 수렴"
     ],
-    "rates_fx": [
-      "연준 H.10·G.5 환율 데이터 기술 오류 수정 (2026년 11월분)"
-    ],
+    "rates_fx": [],
     "polarization": [
-      "2027년도 연속 예산안(H.R. 1520) 하원 통과 — 입법부·군사건설·재향군인부 포함",
-      "Senate Judiciary Committee reports S. 545 Combating Illicit Xylazine Act on drug policy enforcement",
-      "H.R. 1266 마약류(자일라진) 대응법, 하원 통과 (2026.9.15)",
-      "CBO, 2027~2036년 적자 감축을 위한 64개 정책옵션 제시",
-      "CBO, 재정적자 감축을 위한 정책 옵션집 공개 (세입 증대 또는 지출 삭감)"
+      "Social Security 신탁기금 고갈 시나리오와 재정 전망: 연방예산 내 위상 재조명",
+      "House Passes Health Care Extenders and Improvement Act on December 14, 2026"
     ]
   },
   "axes": {
     "mobile_ap": {
       "ko": {
-        "executive_summary": "Qualcomm's architectural pivot accelerates from memory-bandwidth optimization toward chiplet integration (CPN3050 co-packaged memory, Snapdragon X at TSMC Arizona), signaling a shift from monolithic flagship dominance to modular platform play—a structural move that replicates Apple's vertical precedent and pressures Samsung's Exynos. MediaTek's potential skip of Dimensity 9700 and AP price inflation driven by DRAM scarcity confirm last week's platform-services thesis: raw AP performance differentiation is eroding, with control of memory interface and manufacturing footprint becoming the competitive boundary.",
+        "executive_summary": "Qualcomm reverses its chiplet-centric strategy on Snapdragon 8 Elite Extreme Gen 7 by dropping on-package memory for a bare-die laptop layout—a tactical retreat from last week's modular-platform thesis that exposes vulnerability to form-factor constraints and battery efficiency trade-offs. This pivot, combined with Samsung's coordinated 'Chipflation' response strategy, signals that the memory-interface control boundary is shifting upstream to system-level integration rather than copackaging, while Qualcomm's aiMotive acquisition redirects architectural effort toward autonomous-driving stacks rather than flagship phone differentiation.",
         "key_facts": [
-          "Qualcomm CPN3050 integrates co-packaged memory in AI chip",
-          "Qualcomm Snapdragon X production moves to TSMC Arizona fab",
-          "TSMC Arizona achieved 100 million Apple Silicon units",
-          "MediaTek considering skip of Dimensity 9700 flagship in 2027",
-          "Samsung Galaxy A18 5G uses Snapdragon SM4875 with 4GB RAM",
-          "AP prices rising due to memory supply constraints",
-          "Samsung Exynos facing pressure from AP price surge"
+          "Snapdragon 8 Elite Extreme Gen 7 drops on-package memory for bare-die layout",
+          "Battery capacity reduction: 250mAh penalty from memory removal",
+          "Samsung Electronics convenes global strategy meeting addressing 'Chipflation'",
+          "Qualcomm completes aiMotive acquisition for ADAS/autonomous driving portfolio expansion",
+          "SMIC co-founder states China is 5–6 years behind TSMC (from 1 year gap at peak)"
         ],
         "implications": [
           {
-            "keyword": "Co-packaged memory strategy",
-            "text": "Qualcomm's CPN3050 replicates Apple's vertical integration of memory-compute at package boundary, reducing LPDDR bandwidth exposure and manufacturing handoff risk—critical given DRAM cost volatility."
+            "keyword": "Architectural Backpedal",
+            "text": "On-package memory removal reverses last week's copackaged-memory differentiation; Qualcomm now cedes memory-interface control to system integrators (OEMs, platform vendors), weakening the technical boundary layer that was supposed to replicate Apple's vertical moat."
           },
           {
-            "keyword": "Manufacturing localization",
-            "text": "TSMC Arizona production for Snapdragon X establishes U.S. regional supply chain (100M Apple units precedent), reducing Taiwan concentration risk and enabling faster design-to-fab iteration vs. Samsung's geographically scattered Exynos production."
+            "keyword": "Form-Factor Fracture",
+            "text": "Bare-die requirement for thin-laptop segments fractures Snapdragon's platform coherence—flagship phone flagship design must now accommodate incompatible mechanical constraints, diluting platform-services leverage."
           },
           {
-            "keyword": "Flagship consolidation risk",
-            "text": "MediaTek's potential Dimensity 9700 skip signals margin compression in high-end SoC—tier-2 vendors exit premium segments, ceding flagship design control to Qualcomm and Apple, narrowing competitive interface."
+            "keyword": "Samsung's Chipflation Pivot",
+            "text": "Samsung's formal strategy meeting on 'Chipflation' signals shift from raw AP competition toward supply-side pricing power and cost-structure arbitrage; Exynos may survive not via performance parity but via DRAM/packaging cost discipline."
           },
           {
-            "keyword": "Value migration to platform services",
-            "text": "AP price inflation from DRAM scarcity pushes OEMs (Samsung, mid-tier) to standardize specs (SM4875 + 4GB), eroding differentiation—OEM value shift to software platform (SDV, edge AI) rather than compute horsepower."
+            "keyword": "Autonomous-Driving Redirection",
+            "text": "aiMotive acquisition signals Qualcomm is competing for automotive AP slots (Snapdragon Ride) where phone flagship differentiation has become saturated; automotive OEM power dynamics differ from handset OEMs, requiring vertical stack ownership (ADAS software + silicon)."
+          },
+          {
+            "keyword": "China Competitive Collapse",
+            "text": "SMIC co-founder's admission of 5–6 year process lag (vs. 1 year historical) confirms China's mobile-AP domestic capability has structurally degraded; non-Chinese OEMs (Samsung, MediaTek, Qualcomm) gain unchallenged regional margin control outside China."
           }
         ],
-        "counterpoint": "Snapdragon 8 Elite Gen 7 (non-Extreme variant) rumored to avoid bandwidth compromise, suggesting Qualcomm may sustain dual-tier flagship positioning; Apple's TSMC Arizona focus (not custom co-packaged memory in mobile AP yet) leaves room for Qualcomm to claim packaging innovation leadership temporarily.",
-        "feasibility_observation": "TSMC Arizona reaching 100M milestone on Apple Silicon production validates U.S.-based leading-edge manufacturing yield and volume—Snapdragon X transition to same node lowers design feasibility risk, while co-packaged memory (CPN3050) represents higher integration risk if thermal/yield management deviates from discrete memory baseline.",
+        "counterpoint": "Bare-die memory removal may reflect engineering optimization for specific OEM partners (e.g., Lenovo, Dell) rather than a platform-wide retreat; local memory integration at OEM level could preserve power efficiency if coupled with tighter firmware-hardware co-tuning that Qualcomm licensees historically underinvest in.",
+        "feasibility_observation": "Mass-production feasibility risk surfaces: bare-die Snapdragon 8 Elite Extreme Gen 7 layout imposes tighter mechanical tolerances and thermal-interface material (TIM) repeatability in laptop ODMs vs. phone assembly; battery capacity reduction (250mAh) flags potential power-delivery margin loss, risking yield/reliability issues in first-ramp production.",
         "changed_from_last_week": true,
-        "change_note": "Last week emphasized software-defined platform divergence; this week clarifies the technical mechanism—co-packaged memory and geographic fab diversification are the specific interfaces where value now accrues, reducing importance of raw flagship AP specs and accelerating MediaTek's exit from that tier."
+        "change_note": "Last week: Qualcomm accelerating chiplet integration and memory copackaging as structural competitive boundary. This week: Qualcomm abandons on-package memory on flagship Snapdragon X line for laptops, signaling copackaging was form-factor constrained, not a scalable moat—platform modularity eroding, not advancing."
       },
       "en": {
-        "executive_summary": "Qualcomm's architectural pivot accelerates from memory-bandwidth optimization toward chiplet integration (CPN3050 co-packaged memory, Snapdragon X at TSMC Arizona), signaling a shift from monolithic flagship dominance to modular platform play—a structural move that replicates Apple's vertical precedent and pressures Samsung's Exynos. MediaTek's potential skip of Dimensity 9700 and AP price inflation driven by DRAM scarcity confirm last week's platform-services thesis: raw AP performance differentiation is eroding, with control of memory interface and manufacturing footprint becoming the competitive boundary.",
+        "executive_summary": "Qualcomm reverses its chiplet-centric strategy on Snapdragon 8 Elite Extreme Gen 7 by dropping on-package memory for a bare-die laptop layout—a tactical retreat from last week's modular-platform thesis that exposes vulnerability to form-factor constraints and battery efficiency trade-offs. This pivot, combined with Samsung's coordinated 'Chipflation' response strategy, signals that the memory-interface control boundary is shifting upstream to system-level integration rather than copackaging, while Qualcomm's aiMotive acquisition redirects architectural effort toward autonomous-driving stacks rather than flagship phone differentiation.",
         "key_facts": [
-          "Qualcomm CPN3050 integrates co-packaged memory in AI chip",
-          "Qualcomm Snapdragon X production moves to TSMC Arizona fab",
-          "TSMC Arizona achieved 100 million Apple Silicon units",
-          "MediaTek considering skip of Dimensity 9700 flagship in 2027",
-          "Samsung Galaxy A18 5G uses Snapdragon SM4875 with 4GB RAM",
-          "AP prices rising due to memory supply constraints",
-          "Samsung Exynos facing pressure from AP price surge"
+          "Snapdragon 8 Elite Extreme Gen 7 drops on-package memory for bare-die layout",
+          "Battery capacity reduction: 250mAh penalty from memory removal",
+          "Samsung Electronics convenes global strategy meeting addressing 'Chipflation'",
+          "Qualcomm completes aiMotive acquisition for ADAS/autonomous driving portfolio expansion",
+          "SMIC co-founder states China is 5–6 years behind TSMC (from 1 year gap at peak)"
         ],
         "implications": [
           {
-            "keyword": "Co-packaged memory strategy",
-            "text": "Qualcomm's CPN3050 replicates Apple's vertical integration of memory-compute at package boundary, reducing LPDDR bandwidth exposure and manufacturing handoff risk—critical given DRAM cost volatility."
+            "keyword": "Architectural Backpedal",
+            "text": "On-package memory removal reverses last week's copackaged-memory differentiation; Qualcomm now cedes memory-interface control to system integrators (OEMs, platform vendors), weakening the technical boundary layer that was supposed to replicate Apple's vertical moat."
           },
           {
-            "keyword": "Manufacturing localization",
-            "text": "TSMC Arizona production for Snapdragon X establishes U.S. regional supply chain (100M Apple units precedent), reducing Taiwan concentration risk and enabling faster design-to-fab iteration vs. Samsung's geographically scattered Exynos production."
+            "keyword": "Form-Factor Fracture",
+            "text": "Bare-die requirement for thin-laptop segments fractures Snapdragon's platform coherence—flagship phone flagship design must now accommodate incompatible mechanical constraints, diluting platform-services leverage."
           },
           {
-            "keyword": "Flagship consolidation risk",
-            "text": "MediaTek's potential Dimensity 9700 skip signals margin compression in high-end SoC—tier-2 vendors exit premium segments, ceding flagship design control to Qualcomm and Apple, narrowing competitive interface."
+            "keyword": "Samsung's Chipflation Pivot",
+            "text": "Samsung's formal strategy meeting on 'Chipflation' signals shift from raw AP competition toward supply-side pricing power and cost-structure arbitrage; Exynos may survive not via performance parity but via DRAM/packaging cost discipline."
           },
           {
-            "keyword": "Value migration to platform services",
-            "text": "AP price inflation from DRAM scarcity pushes OEMs (Samsung, mid-tier) to standardize specs (SM4875 + 4GB), eroding differentiation—OEM value shift to software platform (SDV, edge AI) rather than compute horsepower."
+            "keyword": "Autonomous-Driving Redirection",
+            "text": "aiMotive acquisition signals Qualcomm is competing for automotive AP slots (Snapdragon Ride) where phone flagship differentiation has become saturated; automotive OEM power dynamics differ from handset OEMs, requiring vertical stack ownership (ADAS software + silicon)."
+          },
+          {
+            "keyword": "China Competitive Collapse",
+            "text": "SMIC co-founder's admission of 5–6 year process lag (vs. 1 year historical) confirms China's mobile-AP domestic capability has structurally degraded; non-Chinese OEMs (Samsung, MediaTek, Qualcomm) gain unchallenged regional margin control outside China."
           }
         ],
-        "counterpoint": "Snapdragon 8 Elite Gen 7 (non-Extreme variant) rumored to avoid bandwidth compromise, suggesting Qualcomm may sustain dual-tier flagship positioning; Apple's TSMC Arizona focus (not custom co-packaged memory in mobile AP yet) leaves room for Qualcomm to claim packaging innovation leadership temporarily.",
-        "feasibility_observation": "TSMC Arizona reaching 100M milestone on Apple Silicon production validates U.S.-based leading-edge manufacturing yield and volume—Snapdragon X transition to same node lowers design feasibility risk, while co-packaged memory (CPN3050) represents higher integration risk if thermal/yield management deviates from discrete memory baseline.",
+        "counterpoint": "Bare-die memory removal may reflect engineering optimization for specific OEM partners (e.g., Lenovo, Dell) rather than a platform-wide retreat; local memory integration at OEM level could preserve power efficiency if coupled with tighter firmware-hardware co-tuning that Qualcomm licensees historically underinvest in.",
+        "feasibility_observation": "Mass-production feasibility risk surfaces: bare-die Snapdragon 8 Elite Extreme Gen 7 layout imposes tighter mechanical tolerances and thermal-interface material (TIM) repeatability in laptop ODMs vs. phone assembly; battery capacity reduction (250mAh) flags potential power-delivery margin loss, risking yield/reliability issues in first-ramp production.",
         "changed_from_last_week": true,
-        "change_note": "Last week emphasized software-defined platform divergence; this week clarifies the technical mechanism—co-packaged memory and geographic fab diversification are the specific interfaces where value now accrues, reducing importance of raw flagship AP specs and accelerating MediaTek's exit from that tier."
+        "change_note": "Last week: Qualcomm accelerating chiplet integration and memory copackaging as structural competitive boundary. This week: Qualcomm abandons on-package memory on flagship Snapdragon X line for laptops, signaling copackaging was form-factor constrained, not a scalable moat—platform modularity eroding, not advancing."
       }
     },
     "hpc_datacenter": {
       "ko": {
-        "executive_summary": "변화 없음",
-        "key_facts": [],
-        "implications": [],
-        "counterpoint": "",
+        "executive_summary": "This week's material focuses overwhelmingly on Korean talent acquisition and ecosystem support efforts (SK Hynix supplier hiring, 76.5% intern-to-FTE conversion, educational partnerships, degree-requirement removal) rather than technical differentiation at the packaging/interposer/protocol interface. While workforce stability is operationally important, the absence of announced competitive moves in memory performance, interface standards, or packaging architecture means no judgment shift on competitive standing. NIST deepfake forensics work and Tesla/Project Dojo IP litigation do not materially alter HPC datacenter competitive positioning this week.",
+        "key_facts": [
+          "SK Hynix supplier intern-to-FTE conversion rate: 76.5%",
+          "SK Hynix removed educational prerequisites from new-hire screening",
+          "Samsung and SK Hynix both accelerating AI and semiconductor talent hiring",
+          "SK Hynix Polytec Cheongju Campus: 36 hires into SK Hynix over 3 years",
+          "NIST pursuing deepfake detection methodology collection for forensics",
+          "Tesla sued former employee for Project Dojo IP theft"
+        ],
+        "implications": [
+          {
+            "keyword": "talent_moat",
+            "text": "SK Hynix ecosystem support (direct hiring + supplier mentoring + zero-barrier recruitment) aims to lock in AI-era memory design and manufacturing talent; Samsung faces direct competitive pressure in recruitment headcount"
+          },
+          {
+            "keyword": "supply_chain_resilience",
+            "text": "SK Hynix's 76.5% supplier intern conversion and educational pipeline reduce dependency risk on external labor market volatility; competitive advantage accrues upstream (design/process selection) only if converted talent enables technical differentiation"
+          },
+          {
+            "keyword": "geographic_arbitrage",
+            "text": "Taiwan-based design center in Indiana + South Korean government backing of Samsung/SK Hynix hiring signals cross-border talent contestation but does not signal interface or protocol shifts yet"
+          }
+        ],
+        "counterpoint": "Talent acquisition announcements do not establish whether SK Hynix or Samsung has achieved technical edge in next-gen memory interface (HBM3e successor, chiplet bonding, or die-to-die protocol). Operational efficiency (retention, training) is distinct from product differentiation.",
         "feasibility_observation": "",
         "changed_from_last_week": false,
         "change_note": ""
       },
       "en": {
-        "executive_summary": "변화 없음",
-        "key_facts": [],
-        "implications": [],
-        "counterpoint": "",
+        "executive_summary": "This week's material focuses overwhelmingly on Korean talent acquisition and ecosystem support efforts (SK Hynix supplier hiring, 76.5% intern-to-FTE conversion, educational partnerships, degree-requirement removal) rather than technical differentiation at the packaging/interposer/protocol interface. While workforce stability is operationally important, the absence of announced competitive moves in memory performance, interface standards, or packaging architecture means no judgment shift on competitive standing. NIST deepfake forensics work and Tesla/Project Dojo IP litigation do not materially alter HPC datacenter competitive positioning this week.",
+        "key_facts": [
+          "SK Hynix supplier intern-to-FTE conversion rate: 76.5%",
+          "SK Hynix removed educational prerequisites from new-hire screening",
+          "Samsung and SK Hynix both accelerating AI and semiconductor talent hiring",
+          "SK Hynix Polytec Cheongju Campus: 36 hires into SK Hynix over 3 years",
+          "NIST pursuing deepfake detection methodology collection for forensics",
+          "Tesla sued former employee for Project Dojo IP theft"
+        ],
+        "implications": [
+          {
+            "keyword": "talent_moat",
+            "text": "SK Hynix ecosystem support (direct hiring + supplier mentoring + zero-barrier recruitment) aims to lock in AI-era memory design and manufacturing talent; Samsung faces direct competitive pressure in recruitment headcount"
+          },
+          {
+            "keyword": "supply_chain_resilience",
+            "text": "SK Hynix's 76.5% supplier intern conversion and educational pipeline reduce dependency risk on external labor market volatility; competitive advantage accrues upstream (design/process selection) only if converted talent enables technical differentiation"
+          },
+          {
+            "keyword": "geographic_arbitrage",
+            "text": "Taiwan-based design center in Indiana + South Korean government backing of Samsung/SK Hynix hiring signals cross-border talent contestation but does not signal interface or protocol shifts yet"
+          }
+        ],
+        "counterpoint": "Talent acquisition announcements do not establish whether SK Hynix or Samsung has achieved technical edge in next-gen memory interface (HBM3e successor, chiplet bonding, or die-to-die protocol). Operational efficiency (retention, training) is distinct from product differentiation.",
         "feasibility_observation": "",
         "changed_from_last_week": false,
         "change_note": ""
@@ -112,243 +151,201 @@
     },
     "custom_soc": {
       "ko": {
-        "executive_summary": "변화 없음",
-        "key_facts": [],
-        "implications": [],
-        "counterpoint": "",
-        "feasibility_observation": "",
-        "changed_from_last_week": false,
-        "change_note": ""
+        "executive_summary": "Custom SoC competition has entered an acceleration phase: Google restricts TPU v9 to internal use while distributing older v8 to OpenAI/Anthropic; Amazon deploys 2M more Nvidia GPUs while advancing Trainium; Anthropic commits to custom silicon before 2028; and IDC forecasts ASICs will overtake GPU shipments by 2027. The packaging/protocol boundary now favors purpose-built inference ASICs over general compute, with vertical integration (Google/Amazon/Anthropic) capturing architectural control at the hardware-software interface rather than relying on Nvidia's GPU abstraction layer.",
+        "key_facts": [
+          "Google TPU v9 restricted to internal/OpenAI/Anthropic; v8 distributed to other customers",
+          "Amazon commits 2M additional Nvidia GPUs; launches Trainium next-gen variant and Ergo LLM",
+          "Anthropic signals custom chip before 2028",
+          "IDC: ASICs projected to overtake GPU shipments by 2027; server CPU revenue +84% by 2027 on agentic AI",
+          "Google adopts JAX and TorchTPU dual-track strategy; deprecates 11-year TensorFlow legacy",
+          "Hobbyist tapes out Ethernet Switch ASIC in 4 days (design velocity signal)",
+          "Alchip Technologies posts record November revenue"
+        ],
+        "implications": [
+          {
+            "keyword": "Vertical Stack Consolidation",
+            "text": "Google, Amazon, and Anthropic now control ASIC silicon + software interface, bypassing Nvidia's protocol boundary. Value accrual shifts from general-purpose compute abstraction to domain-specific inference at the hardware-firmware seam."
+          },
+          {
+            "keyword": "Commodity Pressure on Nvidia",
+            "text": "Nvidia payment terms (1-year financing for Amazon) and Broadcom's public cost-efficiency messaging signal margin compression. GPU becomes commodity compute rather than architectural chokepoint."
+          },
+          {
+            "keyword": "Design-to-Deployment Velocity",
+            "text": "Hobbyist 4-day ASIC tapeout indicates toolchain democratization; coupled with Google's framework fragmentation (JAX+TorchTPU vs TensorFlow), new entrants can iterate faster on custom inference paths."
+          },
+          {
+            "keyword": "ASIC Volume Inflection",
+            "text": "IDC shipment-count crossover (ASICs > GPUs by 2027) reflects inference workload scaling; architectural lock-in moves from inference ASIC design to software-stack compatibility and training ASIC supply (Trainium, AWS Neuron)."
+          }
+        ],
+        "counterpoint": "Amazon continues heavy Nvidia GPU deployment, and Anthropic's pre-2028 timeline leaves 1–2 year window where GPU incumbency persists; Google's TPU v9 hoarding may signal silicon-sufficiency concerns rather than architectural dominance.",
+        "feasibility_observation": "Alchip record revenue and hobbyist 4-day tapeout confirm mass-production toolchain readiness and design accessibility for custom inference ASICs; no yield or performance gate signals in this week's material.",
+        "changed_from_last_week": true,
+        "change_note": "Judgment shifts from 'no change' to accelerating vertical integration and ASIC adoption: Google's TPU v9 segmentation, Amazon's dual-stack strategy (Nvidia + Trainium), Anthropic's pre-2028 chip commitment, and IDC shipment crossover forecast now signal structural shift in custom SoC competitive terrain—away from GPU monopoly toward ecosystem-specific inference silicon."
       },
       "en": {
-        "executive_summary": "변화 없음",
-        "key_facts": [],
-        "implications": [],
-        "counterpoint": "",
-        "feasibility_observation": "",
-        "changed_from_last_week": false,
-        "change_note": ""
+        "executive_summary": "Custom SoC competition has entered an acceleration phase: Google restricts TPU v9 to internal use while distributing older v8 to OpenAI/Anthropic; Amazon deploys 2M more Nvidia GPUs while advancing Trainium; Anthropic commits to custom silicon before 2028; and IDC forecasts ASICs will overtake GPU shipments by 2027. The packaging/protocol boundary now favors purpose-built inference ASICs over general compute, with vertical integration (Google/Amazon/Anthropic) capturing architectural control at the hardware-software interface rather than relying on Nvidia's GPU abstraction layer.",
+        "key_facts": [
+          "Google TPU v9 restricted to internal/OpenAI/Anthropic; v8 distributed to other customers",
+          "Amazon commits 2M additional Nvidia GPUs; launches Trainium next-gen variant and Ergo LLM",
+          "Anthropic signals custom chip before 2028",
+          "IDC: ASICs projected to overtake GPU shipments by 2027; server CPU revenue +84% by 2027 on agentic AI",
+          "Google adopts JAX and TorchTPU dual-track strategy; deprecates 11-year TensorFlow legacy",
+          "Hobbyist tapes out Ethernet Switch ASIC in 4 days (design velocity signal)",
+          "Alchip Technologies posts record November revenue"
+        ],
+        "implications": [
+          {
+            "keyword": "Vertical Stack Consolidation",
+            "text": "Google, Amazon, and Anthropic now control ASIC silicon + software interface, bypassing Nvidia's protocol boundary. Value accrual shifts from general-purpose compute abstraction to domain-specific inference at the hardware-firmware seam."
+          },
+          {
+            "keyword": "Commodity Pressure on Nvidia",
+            "text": "Nvidia payment terms (1-year financing for Amazon) and Broadcom's public cost-efficiency messaging signal margin compression. GPU becomes commodity compute rather than architectural chokepoint."
+          },
+          {
+            "keyword": "Design-to-Deployment Velocity",
+            "text": "Hobbyist 4-day ASIC tapeout indicates toolchain democratization; coupled with Google's framework fragmentation (JAX+TorchTPU vs TensorFlow), new entrants can iterate faster on custom inference paths."
+          },
+          {
+            "keyword": "ASIC Volume Inflection",
+            "text": "IDC shipment-count crossover (ASICs > GPUs by 2027) reflects inference workload scaling; architectural lock-in moves from inference ASIC design to software-stack compatibility and training ASIC supply (Trainium, AWS Neuron)."
+          }
+        ],
+        "counterpoint": "Amazon continues heavy Nvidia GPU deployment, and Anthropic's pre-2028 timeline leaves 1–2 year window where GPU incumbency persists; Google's TPU v9 hoarding may signal silicon-sufficiency concerns rather than architectural dominance.",
+        "feasibility_observation": "Alchip record revenue and hobbyist 4-day tapeout confirm mass-production toolchain readiness and design accessibility for custom inference ASICs; no yield or performance gate signals in this week's material.",
+        "changed_from_last_week": true,
+        "change_note": "Judgment shifts from 'no change' to accelerating vertical integration and ASIC adoption: Google's TPU v9 segmentation, Amazon's dual-stack strategy (Nvidia + Trainium), Anthropic's pre-2028 chip commitment, and IDC shipment crossover forecast now signal structural shift in custom SoC competitive terrain—away from GPU monopoly toward ecosystem-specific inference silicon."
       }
     },
     "foundry": {
       "ko": {
-        "executive_summary": "TSMC accelerates 1nm node timeline while anchoring major CPU wins (Graviton 6, Axion 3) remain at Samsung 2nm, but foreign investor sentiment deteriorates sharply—TSMC foreign ownership fell to 68% (20-year low) despite 50% YTD stock gain, signaling doubt over sustained demand and geopolitical risk. Simultaneously, AWS/NVIDIA SRAM migration to Samsung 4nm gains momentum amid TSMC capacity constraints and cost pressure, while Nvidia governance crises (260 'I don't remember' responses in Congressional testimony, internal control gaps, Form 10-Q delay) threaten the demand anchor underpinning foundry utilization.",
-        "key_facts": [
-          "TSMC 1nm manufacturing timeline brought forward (PhoneArena)",
-          "TSMC foreign investor ownership 68%, down from 2005 peak, 20-year low",
-          "TSMC stock up ~50% YTD despite foreign capital outflows",
-          "Trump attends TSMC Arizona Fab 5 groundbreaking, $365B total investment",
-          "AWS/NVIDIA SRAM migration favors Samsung 4nm over TSMC amid high foundry costs",
-          "Nvidia CEO Jensen Huang gave 260 'don't remember/don't know' responses in House closed-door hearing",
-          "Nvidia Form 10-Q submission delayed due to internal control deficiencies",
-          "OpenAI revenue growth slowing, triggering AI sector sentiment reversal",
-          "SK Hynix halting 24GB LPDDR5X production in 2025 due to DRAM price spike and smartphone customer demand collapse",
-          "STMicroelectronics acquiring Portuguese silicon photonics firm PICadvanced"
-        ],
-        "implications": [
-          {
-            "keyword": "Capacity arbitrage narrowing",
-            "text": "TSMC 1nm acceleration plus Samsung 4nm SRAM wins compress the geometric gap that made node switching uneconomic; AWS/NVIDIA willingness to use mature nodes signals demand is not insatiable—foundries face margin compression across the portfolio."
-          },
-          {
-            "keyword": "Geopolitical demand uncertainty",
-            "text": "Foreign capital exodus from TSMC stock (despite earnings upside) reflects hedging against China export control escalation and U.S.–Taiwan cross-strait risk; Nvidia Congressional testimony disaster widens regulatory overhang on AI chip demand credibility."
-          },
-          {
-            "keyword": "Smartphone demand cliff",
-            "text": "SK Hynix killing 24GB LPDDR5X despite being first-mover (2023) signals mobile OEMs see premium tiers as unsustainable; cascades into lower DRAM prices, undercutting both memory and foundry margin narratives."
-          },
-          {
-            "keyword": "Integration boundary shift",
-            "text": "AWS/NVIDIA SRAM push to Samsung 4nm emphasizes substrate/interconnect over node geometry as the competitive moat; silicon photonics (STMicro–PICadvanced) and advanced packaging remain where differentiation accrues when mature nodes suffice."
-          }
-        ],
-        "counterpoint": "TSMC Arizona Fab 5 groundbreaking with Trump attendance signals U.S. government backstop for TSMC capex; Trump's tariff policy framing may stiffen customer demand commitments despite OpenAI slowdown noise.",
-        "feasibility_observation": "Mass-production feasibility risk elevated: SK Hynix production halt on 24GB LPDDR5X despite technology readiness (first-mover in 2023) confirms smartphone OEM margin/pricing pressure is real, not cyclical—validates demand ceiling below consensus forecasts. TSMC 1nm acceleration does not alter yield or design-feasibility gate status but signals confidence in process maturity.",
-        "changed_from_last_week": true,
-        "change_note": "Last week emphasized capacity bottleneck benefiting mature-node competitors; this week foreign capital flight from TSMC and AWS/NVIDIA SRAM to Samsung 4nm signal demand skepticism now competing with capacity scarcity as the binding constraint on foundry utilization."
+        "executive_summary": "변화 없음",
+        "key_facts": [],
+        "implications": [],
+        "counterpoint": "",
+        "feasibility_observation": "",
+        "changed_from_last_week": false,
+        "change_note": ""
       },
       "en": {
-        "executive_summary": "TSMC accelerates 1nm node timeline while anchoring major CPU wins (Graviton 6, Axion 3) remain at Samsung 2nm, but foreign investor sentiment deteriorates sharply—TSMC foreign ownership fell to 68% (20-year low) despite 50% YTD stock gain, signaling doubt over sustained demand and geopolitical risk. Simultaneously, AWS/NVIDIA SRAM migration to Samsung 4nm gains momentum amid TSMC capacity constraints and cost pressure, while Nvidia governance crises (260 'I don't remember' responses in Congressional testimony, internal control gaps, Form 10-Q delay) threaten the demand anchor underpinning foundry utilization.",
-        "key_facts": [
-          "TSMC 1nm manufacturing timeline brought forward (PhoneArena)",
-          "TSMC foreign investor ownership 68%, down from 2005 peak, 20-year low",
-          "TSMC stock up ~50% YTD despite foreign capital outflows",
-          "Trump attends TSMC Arizona Fab 5 groundbreaking, $365B total investment",
-          "AWS/NVIDIA SRAM migration favors Samsung 4nm over TSMC amid high foundry costs",
-          "Nvidia CEO Jensen Huang gave 260 'don't remember/don't know' responses in House closed-door hearing",
-          "Nvidia Form 10-Q submission delayed due to internal control deficiencies",
-          "OpenAI revenue growth slowing, triggering AI sector sentiment reversal",
-          "SK Hynix halting 24GB LPDDR5X production in 2025 due to DRAM price spike and smartphone customer demand collapse",
-          "STMicroelectronics acquiring Portuguese silicon photonics firm PICadvanced"
-        ],
-        "implications": [
-          {
-            "keyword": "Capacity arbitrage narrowing",
-            "text": "TSMC 1nm acceleration plus Samsung 4nm SRAM wins compress the geometric gap that made node switching uneconomic; AWS/NVIDIA willingness to use mature nodes signals demand is not insatiable—foundries face margin compression across the portfolio."
-          },
-          {
-            "keyword": "Geopolitical demand uncertainty",
-            "text": "Foreign capital exodus from TSMC stock (despite earnings upside) reflects hedging against China export control escalation and U.S.–Taiwan cross-strait risk; Nvidia Congressional testimony disaster widens regulatory overhang on AI chip demand credibility."
-          },
-          {
-            "keyword": "Smartphone demand cliff",
-            "text": "SK Hynix killing 24GB LPDDR5X despite being first-mover (2023) signals mobile OEMs see premium tiers as unsustainable; cascades into lower DRAM prices, undercutting both memory and foundry margin narratives."
-          },
-          {
-            "keyword": "Integration boundary shift",
-            "text": "AWS/NVIDIA SRAM push to Samsung 4nm emphasizes substrate/interconnect over node geometry as the competitive moat; silicon photonics (STMicro–PICadvanced) and advanced packaging remain where differentiation accrues when mature nodes suffice."
-          }
-        ],
-        "counterpoint": "TSMC Arizona Fab 5 groundbreaking with Trump attendance signals U.S. government backstop for TSMC capex; Trump's tariff policy framing may stiffen customer demand commitments despite OpenAI slowdown noise.",
-        "feasibility_observation": "Mass-production feasibility risk elevated: SK Hynix production halt on 24GB LPDDR5X despite technology readiness (first-mover in 2023) confirms smartphone OEM margin/pricing pressure is real, not cyclical—validates demand ceiling below consensus forecasts. TSMC 1nm acceleration does not alter yield or design-feasibility gate status but signals confidence in process maturity.",
-        "changed_from_last_week": true,
-        "change_note": "Last week emphasized capacity bottleneck benefiting mature-node competitors; this week foreign capital flight from TSMC and AWS/NVIDIA SRAM to Samsung 4nm signal demand skepticism now competing with capacity scarcity as the binding constraint on foundry utilization."
+        "executive_summary": "변화 없음",
+        "key_facts": [],
+        "implications": [],
+        "counterpoint": "",
+        "feasibility_observation": "",
+        "changed_from_last_week": false,
+        "change_note": ""
       }
     },
     "packaging": {
       "ko": {
-        "executive_summary": "TSMC's US investment clarification ($265B, not $365B) signals realistic execution over political optics, while competing ecosystems (Intel EMIB-T 120mm production, Rapidus CORE expansion, Japan-Korea PCB-advanced packaging cycle) fragment the packaging technology stack. Taiyo Holdings' 500nm linewidth achievement and Advantest's chiplet-HBM burn-in tooling reflect industry focus shifting from pure capacity to defect-critical interfaces; however, geographic redundancy (Gujarat OSAT entry, Florida NSF lab, Northrop defense packaging) remains nascent and cost-uncompetitive versus established Asia-Pacific supply chains.",
+        "executive_summary": "Packaging ecosystem consolidates around AI-demand spillover and supply-chain geographic distribution: Intel's Penang plant January opening positions Malaysia as near-term advanced-packaging hub, while Vietnam's Da Nang semiconductor packaging lab (PM-inaugurated) and EST's glass-substrate electrostatic chuck entry signal second-tier OSAT capacity buildout competing with established Asia-Pacific suppliers. Equipment scaling (KLA projects $200B+ market 2027; Advantest ACS Edge 4.0 agentic AI for test) and test-cell intelligence infrastructure outpace geometric node progression, favoring integrated backend providers over pure-play OSAT commodity players.",
         "key_facts": [
-          "Taiyo Holdings achieved 500nm linewidth wiring in semiconductor package material",
-          "TSMC reaffirmed $265 billion US investment (not $365 billion)",
-          "Intel Foundry commenced 120mm EMIB-T package production, 240mm designs planned",
-          "Advantest 6037 burn-in tester designed for chiplet-HBM stacking",
-          "Rapidus expanded CORE ecosystem for advanced semiconductor development",
-          "Gujarat emerging as semiconductor hub with four plants in production",
-          "Japan and South Korea entering new PCB/advanced packaging growth cycle"
+          "Intel Penang advanced packaging plant opens January 2025",
+          "Vietnam Da Nang advanced semiconductor packaging lab inaugurated (PM attendance)",
+          "EST enters glass-substrate electrostatic chuck market for advanced packaging",
+          "KLA forecasts chip equipment market to exceed $200 billion in 2027",
+          "Advantest ACS Edge 4.0 deploys agentic AI for semiconductor test cells",
+          "Samsung considers 300 billion Won investment in domestic AI fabless chipmaker Rebellion",
+          "BESI trading 55% below valuation baseline following Applied Materials partnership",
+          "Taiwan semiconductor GDP contribution 2.5× South Korea's (structural supply-chain gap identified)"
         ],
         "implications": [
           {
-            "keyword": "Design-Kit Parity",
-            "text": "Taiyo's 500nm wiring, Intel's EMIB-T ramp, and Rapidus ecosystem signal technical capability diffusion across non-TSMC players; TSMC's PDK→AI pipeline advantage narrows if packaging becomes decoupled from leading-node process."
+            "keyword": "Geographic Arbitrage",
+            "text": "Intel's Malaysia entry and Vietnam's lab inauguration fragment OSAT capacity across second-tier labor-cost regions, eroding margins for established Korean-Taiwan incumbents (SK hynix, MediaTek supply partners) unless they anchor advanced-packaging IP (chiplet binning, micro-bump yield)."
           },
           {
-            "keyword": "Yield Lock-in",
-            "text": "Advantest's HBM-specific burn-in tooling and defect-focused feasibility moves indicate competitive differentiation now flows through test-and-repair infrastructure, not just foundry capacity—first-mover yield advantage (TSMC, Samsung) becomes defensible only if equipment suppliers remain captive."
+            "keyword": "Test Infrastructure as Moat",
+            "text": "Advantest's agentic AI tooling for defect sorting at test boundaries (ACS Edge 4.0) locks chiplet-HBM burn-in workflows; competing OSAT players without embedded metrology (KLA, BESI) face cost pressure on yield-critical interfaces where AI prediction error translates directly to scrap."
           },
           {
-            "keyword": "Geographic Arbitrage Risk",
-            "text": "Gujarat, Florida NSF labs, and India OSAT positioning suggest margin compression via cost-led entry; however, lack of vertically integrated design kits and supply-chain lock means these hubs cannot defend against TSMC price-based competition in commoditized packaging segments."
+            "keyword": "Equipment Demand Elasticity",
+            "text": "KLA's $200B+ 2027 market call implies packaging equipment capex outpaces node shrink; EST's glass-substrate entry and coherence-scanning interferometer adoption indicate metrology bottleneck shifting from front-end logic to back-end assembly—suppliers (BESI, Advantest, Tokyo Electron) with packaging-integrated portfolios gain leverage."
           },
           {
-            "keyword": "Chiplet Fragmention",
-            "text": "Intel EMIB-T, Rapidus CORE, and Japan-Korea PCB alliances each propose incompatible interposer/substrate standards; absence of unified chiplet interface standard (vs. TSMC's mature design kit) increases system-level integration risk for customers and delays volume ramps."
+            "keyword": "Korea-Taiwan Structural Deficit",
+            "text": "Published GDP contribution gap (Taiwan 2.5× Korea) flags Korea's backend/OSAT underinvestment relative to fab capacity; Samsung's Rebellion venture and KAIST NanoFab restructure attempt reactive catch-up, but lag Intel-TSMC global footprint diversification."
           }
         ],
-        "counterpoint": "Goldman Sachs positioning of post-2028 packaging as 'prime growth avenue' may overstate packaging's leverage versus AI-driven demand on front-end (logic/memory node shrinks); if Moore's Law holds even partially, packaging remains a yield-and-reliability enabler rather than a primary value driver.",
-        "feasibility_observation": "Mass-production feasibility for advanced packaging (HBM stacking, chiplet integration) now hinges on defect-elimination tooling (Advantest 6037 burn-in, yield-focused test infrastructure) rather than capacity; Taiyo's 500nm linewidth and Merck's advanced materials support design performance feasibility, but no data on yield ramp or cost trajectory for sub-300nm wiring in volume.",
+        "counterpoint": "Vietnam lab and Malaysia plant remain greenfield-stage capacity with unproven yield maturity and limited chiplet-ecosystem lock-in; established TSMC-Samsung-SK hynix backend partnerships retain customer stickiness on volume and defect density metrics.",
+        "feasibility_observation": "Intel Penang January ramp and EST glass-substrate market entry represent design-feasibility de-risking (chiplet-assembly process validation) and partial mass-production capability diffusion to new geographies; however, no yield or performance gate-status change disclosed this week—scaling remains execution-dependent.",
         "changed_from_last_week": true,
-        "change_note": "Last week emphasized TSMC's integrated PDK advantage and defect-control bottleneck; this week reveals non-TSMC technical parity (500nm wiring, EMIB-T production, HBM burn-in) and geographic fragmentation (Gujarat, Florida, India OSAT), shifting competitive risk from capacity to design-kit lock-in and test infrastructure monopoly."
+        "change_note": "Geographic OSAT expansion (Vietnam, Malaysia) escalated from nascent to near-term operational (Intel January, PM inauguration); test-infrastructure AI differentiation (Advantest ACS Edge 4.0) now explicitly embedded in competitive interface, shifting judgment from capacity-centric to margin-protection-critical for backend players."
       },
       "en": {
-        "executive_summary": "TSMC's US investment clarification ($265B, not $365B) signals realistic execution over political optics, while competing ecosystems (Intel EMIB-T 120mm production, Rapidus CORE expansion, Japan-Korea PCB-advanced packaging cycle) fragment the packaging technology stack. Taiyo Holdings' 500nm linewidth achievement and Advantest's chiplet-HBM burn-in tooling reflect industry focus shifting from pure capacity to defect-critical interfaces; however, geographic redundancy (Gujarat OSAT entry, Florida NSF lab, Northrop defense packaging) remains nascent and cost-uncompetitive versus established Asia-Pacific supply chains.",
+        "executive_summary": "Packaging ecosystem consolidates around AI-demand spillover and supply-chain geographic distribution: Intel's Penang plant January opening positions Malaysia as near-term advanced-packaging hub, while Vietnam's Da Nang semiconductor packaging lab (PM-inaugurated) and EST's glass-substrate electrostatic chuck entry signal second-tier OSAT capacity buildout competing with established Asia-Pacific suppliers. Equipment scaling (KLA projects $200B+ market 2027; Advantest ACS Edge 4.0 agentic AI for test) and test-cell intelligence infrastructure outpace geometric node progression, favoring integrated backend providers over pure-play OSAT commodity players.",
         "key_facts": [
-          "Taiyo Holdings achieved 500nm linewidth wiring in semiconductor package material",
-          "TSMC reaffirmed $265 billion US investment (not $365 billion)",
-          "Intel Foundry commenced 120mm EMIB-T package production, 240mm designs planned",
-          "Advantest 6037 burn-in tester designed for chiplet-HBM stacking",
-          "Rapidus expanded CORE ecosystem for advanced semiconductor development",
-          "Gujarat emerging as semiconductor hub with four plants in production",
-          "Japan and South Korea entering new PCB/advanced packaging growth cycle"
+          "Intel Penang advanced packaging plant opens January 2025",
+          "Vietnam Da Nang advanced semiconductor packaging lab inaugurated (PM attendance)",
+          "EST enters glass-substrate electrostatic chuck market for advanced packaging",
+          "KLA forecasts chip equipment market to exceed $200 billion in 2027",
+          "Advantest ACS Edge 4.0 deploys agentic AI for semiconductor test cells",
+          "Samsung considers 300 billion Won investment in domestic AI fabless chipmaker Rebellion",
+          "BESI trading 55% below valuation baseline following Applied Materials partnership",
+          "Taiwan semiconductor GDP contribution 2.5× South Korea's (structural supply-chain gap identified)"
         ],
         "implications": [
           {
-            "keyword": "Design-Kit Parity",
-            "text": "Taiyo's 500nm wiring, Intel's EMIB-T ramp, and Rapidus ecosystem signal technical capability diffusion across non-TSMC players; TSMC's PDK→AI pipeline advantage narrows if packaging becomes decoupled from leading-node process."
+            "keyword": "Geographic Arbitrage",
+            "text": "Intel's Malaysia entry and Vietnam's lab inauguration fragment OSAT capacity across second-tier labor-cost regions, eroding margins for established Korean-Taiwan incumbents (SK hynix, MediaTek supply partners) unless they anchor advanced-packaging IP (chiplet binning, micro-bump yield)."
           },
           {
-            "keyword": "Yield Lock-in",
-            "text": "Advantest's HBM-specific burn-in tooling and defect-focused feasibility moves indicate competitive differentiation now flows through test-and-repair infrastructure, not just foundry capacity—first-mover yield advantage (TSMC, Samsung) becomes defensible only if equipment suppliers remain captive."
+            "keyword": "Test Infrastructure as Moat",
+            "text": "Advantest's agentic AI tooling for defect sorting at test boundaries (ACS Edge 4.0) locks chiplet-HBM burn-in workflows; competing OSAT players without embedded metrology (KLA, BESI) face cost pressure on yield-critical interfaces where AI prediction error translates directly to scrap."
           },
           {
-            "keyword": "Geographic Arbitrage Risk",
-            "text": "Gujarat, Florida NSF labs, and India OSAT positioning suggest margin compression via cost-led entry; however, lack of vertically integrated design kits and supply-chain lock means these hubs cannot defend against TSMC price-based competition in commoditized packaging segments."
+            "keyword": "Equipment Demand Elasticity",
+            "text": "KLA's $200B+ 2027 market call implies packaging equipment capex outpaces node shrink; EST's glass-substrate entry and coherence-scanning interferometer adoption indicate metrology bottleneck shifting from front-end logic to back-end assembly—suppliers (BESI, Advantest, Tokyo Electron) with packaging-integrated portfolios gain leverage."
           },
           {
-            "keyword": "Chiplet Fragmention",
-            "text": "Intel EMIB-T, Rapidus CORE, and Japan-Korea PCB alliances each propose incompatible interposer/substrate standards; absence of unified chiplet interface standard (vs. TSMC's mature design kit) increases system-level integration risk for customers and delays volume ramps."
+            "keyword": "Korea-Taiwan Structural Deficit",
+            "text": "Published GDP contribution gap (Taiwan 2.5× Korea) flags Korea's backend/OSAT underinvestment relative to fab capacity; Samsung's Rebellion venture and KAIST NanoFab restructure attempt reactive catch-up, but lag Intel-TSMC global footprint diversification."
           }
         ],
-        "counterpoint": "Goldman Sachs positioning of post-2028 packaging as 'prime growth avenue' may overstate packaging's leverage versus AI-driven demand on front-end (logic/memory node shrinks); if Moore's Law holds even partially, packaging remains a yield-and-reliability enabler rather than a primary value driver.",
-        "feasibility_observation": "Mass-production feasibility for advanced packaging (HBM stacking, chiplet integration) now hinges on defect-elimination tooling (Advantest 6037 burn-in, yield-focused test infrastructure) rather than capacity; Taiyo's 500nm linewidth and Merck's advanced materials support design performance feasibility, but no data on yield ramp or cost trajectory for sub-300nm wiring in volume.",
+        "counterpoint": "Vietnam lab and Malaysia plant remain greenfield-stage capacity with unproven yield maturity and limited chiplet-ecosystem lock-in; established TSMC-Samsung-SK hynix backend partnerships retain customer stickiness on volume and defect density metrics.",
+        "feasibility_observation": "Intel Penang January ramp and EST glass-substrate market entry represent design-feasibility de-risking (chiplet-assembly process validation) and partial mass-production capability diffusion to new geographies; however, no yield or performance gate-status change disclosed this week—scaling remains execution-dependent.",
         "changed_from_last_week": true,
-        "change_note": "Last week emphasized TSMC's integrated PDK advantage and defect-control bottleneck; this week reveals non-TSMC technical parity (500nm wiring, EMIB-T production, HBM burn-in) and geographic fragmentation (Gujarat, Florida, India OSAT), shifting competitive risk from capacity to design-kit lock-in and test infrastructure monopoly."
+        "change_note": "Geographic OSAT expansion (Vietnam, Malaysia) escalated from nascent to near-term operational (Intel January, PM inauguration); test-infrastructure AI differentiation (Advantest ACS Edge 4.0) now explicitly embedded in competitive interface, shifting judgment from capacity-centric to margin-protection-critical for backend players."
       }
     },
     "cpo_optics": {
       "ko": {
-        "executive_summary": "STMicroelectronics' PICadvanced acquisition signals aggressive consolidation of silicon photonics IP at the optical-analog interface, while field-validated CPO performance (15°C thermal improvement, 10% latency cut across 10,000+ GPUs) is accelerating mainstream adoption by hyperscalers. Samsung's 4nm silicon photonics process and Taiwan fab capacity buildout (Wavesplitter NT$450M plant targeting 1M units/month) indicate supply-chain lock-in around optical switching as primary power-mitigation lever for AI clusters, fragmenting the competitive boundary between package-level thermal management and datapath redesign.",
+        "executive_summary": "STMicroelectronics has escalated vertical integration of silicon photonics through dual moves—Almae laser acquisition plus AWS multibillion-dollar second CPO contract—positioning itself as a stack consolidator at the optical-analog interface. Xihe Technology's projected 250% revenue growth by 2026 and Taiwan verification tooling adoption (Keysight XP1 to 200Gbps) signal maturing design maturity and new regional competitive pressure, while fragmentation between package thermal solutions and optical interconnect redesign persists as the strategic fault line.",
         "key_facts": [
-          "STMicroelectronics acquiring PICadvanced for silicon photonics optical engine IP",
-          "NVIDIA CPO field test: 15-degree Celsius thermal drop, 10% latency reduction on 10,000+ GPU fleet",
-          "Samsung silicon photonics at 4nm node",
-          "Wavesplitter Technologies (Taiwan) NT$450M Zhongli plant targeting 1M laser chip units/month",
-          "Avicena Series C funding: >$100M for optical interconnects",
-          "Silicon Photonic Switches market forecast: mid-teens CAGR through 2035",
-          "Data Center Optical Connectivity market target: USD 101.26B",
-          "Optical Interconnect AI Data Centers market target: US$41.09B",
-          "Tower Semiconductor 2028 revenue target raised to $3.6B"
+          "STMicroelectronics acquired Almae laser capabilities and launched ST Lumiere platform",
+          "STMicroelectronics signed second multibillion-dollar AWS CPO deal",
+          "Xihe Technology forecasts 2026 revenue growth over 250%",
+          "Taiwan Ma-tek and Keysight expanded silicon photonics partnership",
+          "Keysight XP1-Class Optical Wave Analyzer reaches 200Gbps verification threshold",
+          "Shinhan Asset ETF allocates 25% each to Marvell and Lumentum for optical communications"
         ],
         "implications": [
           {
-            "keyword": "Integration depth",
-            "text": "STMicroelectronics moves photonics into foundry ecosystem via PICadvanced; hyperscalers (NVIDIA verified) now validating optical-electrical boundary at package level, not backplane, shifting competitive advantage to suppliers controlling silicon photonic masks and integration pathways."
+            "keyword": "vertical stack control",
+            "text": "STMicroelectronics' Almae+ST Lumiere+AWS stacking consolidates laser source, platform software, and hyperscaler pull—narrowing the boundary where competitors can inject alternate optical architectures; differentiates from pure IP licensing plays"
           },
           {
-            "keyword": "Supply concentration",
-            "text": "Taiwan-centric capacity (Wavesplitter 1M units/month, Samsung 4nm node) gates supply-side optical switching and laser integration; NIST frameworks (AI risk mgmt, privacy) add compliance overhead, favoring integrated fabs with capital and regulatory scale (Samsung, TSMC-aligned players)."
+            "keyword": "regional supply fragmenting",
+            "text": "Xihe Technology's 250% growth trajectory and Taiwan fab capacity (1M units/month targets from last week) now joined by expanded Ma-tek/Keysight verification tooling, suggesting Chinese and Taiwan players are building parallel design-to-fab lanes independent of STM/analog incumbents"
           },
           {
-            "keyword": "Thermal-power narrative",
-            "text": "CPO field validation (10% latency + 15°C drop) reframes GPU network redesign from copper-to-fiber connectivity story into mandatory power-budgeting layer for >10k-GPU clusters; <4nm process nodes (Samsung) become binding constraint on laser and modulator density, not just logic."
+            "keyword": "design maturity inflection",
+            "text": "200Gbps verification tooling adoption indicates CPO performance has crossed from laboratory validation to production-scale design iteration; hyperscaler ETF targeting (Marvell, Lumentum) shows institutional confidence in optical switching as structural power lever"
           },
           {
-            "keyword": "Valuation inflection",
-            "text": "Tower 2028 revenue guidance ($3.6B) and $37.8B market size estimates anchor optical semiconductor opportunity, but fragmented supply (Sapien, STMicro, Samsung, Wavesplitter, Avicena) lacks single-vendor integration advantage; hyperscaler pull (NVIDIA validation) reduces incumbent moat."
+            "keyword": "package vs. optical tradeoff",
+            "text": "ST Lumiere framed as 'connectivity bottleneck' solution (not thermal management), reinforcing datapath redesign as primary value sink; competing incumbent package-level plays (SiC, silicone materials research) remain orthogonal cost levers, not direct displacement"
           }
         ],
-        "counterpoint": "ARK thesis (copper replacement) overstates speed; legacy datacenters and sub-10k GPU clusters still favor electrical switching due to lower integration risk and board-level assembly cost, keeping optical penetration slower than hype cycle implies.",
-        "feasibility_observation": "Design feasibility confirmed: NVIDIA CPO performance validated at 10k+ GPU scale (15°C, 10% latency); mass-production feasibility improving via 4nm silicon photonics (Samsung) and dedicated laser fab ramp (Wavesplitter 1M/month target), though process yield data remains opaque.",
+        "counterpoint": "WACKER silicone materials research and Navitas $100M SiC Texas plant indicate traditional power-mitigation (thermal, conversion loss) remains material infrastructure investment—optical switching is additive to, not wholesale replacement of, conventional packaging solutions.",
+        "feasibility_observation": "Design feasibility crossed production threshold: 200Gbps verification tooling adoption by Taiwan foundry partners signals CPO design iteration can now sustain volume production cycles. No explicit yield or mass-production gate changes reported, but tooling maturity (Keysight XP1 class adoption) is prerequisite for sustained 1M units/month capacity targets.",
         "changed_from_last_week": true,
-        "change_note": "Last week reported no change; this week introduces material shift: field validation of CPO performance plus foundry-level photonics integration (STMicro/PICadvanced) moves optical interconnect from R&D phase to production-readiness inflection, with supply-side concentration risks emerging."
+        "change_note": "STMicroelectronics' Almae laser acquisition and second AWS deal represent acceleration of vertical stack consolidation beyond PICadvanced; regional (Xihe, Taiwan) competitive pressure now backed by production-class verification tooling (200Gbps), signaling supply-chain bifurcation and design maturity inflection neither fully present in last week's judgment."
       },
-      "en": {
-        "executive_summary": "STMicroelectronics' PICadvanced acquisition signals aggressive consolidation of silicon photonics IP at the optical-analog interface, while field-validated CPO performance (15°C thermal improvement, 10% latency cut across 10,000+ GPUs) is accelerating mainstream adoption by hyperscalers. Samsung's 4nm silicon photonics process and Taiwan fab capacity buildout (Wavesplitter NT$450M plant targeting 1M units/month) indicate supply-chain lock-in around optical switching as primary power-mitigation lever for AI clusters, fragmenting the competitive boundary between package-level thermal management and datapath redesign.",
-        "key_facts": [
-          "STMicroelectronics acquiring PICadvanced for silicon photonics optical engine IP",
-          "NVIDIA CPO field test: 15-degree Celsius thermal drop, 10% latency reduction on 10,000+ GPU fleet",
-          "Samsung silicon photonics at 4nm node",
-          "Wavesplitter Technologies (Taiwan) NT$450M Zhongli plant targeting 1M laser chip units/month",
-          "Avicena Series C funding: >$100M for optical interconnects",
-          "Silicon Photonic Switches market forecast: mid-teens CAGR through 2035",
-          "Data Center Optical Connectivity market target: USD 101.26B",
-          "Optical Interconnect AI Data Centers market target: US$41.09B",
-          "Tower Semiconductor 2028 revenue target raised to $3.6B"
-        ],
-        "implications": [
-          {
-            "keyword": "Integration depth",
-            "text": "STMicroelectronics moves photonics into foundry ecosystem via PICadvanced; hyperscalers (NVIDIA verified) now validating optical-electrical boundary at package level, not backplane, shifting competitive advantage to suppliers controlling silicon photonic masks and integration pathways."
-          },
-          {
-            "keyword": "Supply concentration",
-            "text": "Taiwan-centric capacity (Wavesplitter 1M units/month, Samsung 4nm node) gates supply-side optical switching and laser integration; NIST frameworks (AI risk mgmt, privacy) add compliance overhead, favoring integrated fabs with capital and regulatory scale (Samsung, TSMC-aligned players)."
-          },
-          {
-            "keyword": "Thermal-power narrative",
-            "text": "CPO field validation (10% latency + 15°C drop) reframes GPU network redesign from copper-to-fiber connectivity story into mandatory power-budgeting layer for >10k-GPU clusters; <4nm process nodes (Samsung) become binding constraint on laser and modulator density, not just logic."
-          },
-          {
-            "keyword": "Valuation inflection",
-            "text": "Tower 2028 revenue guidance ($3.6B) and $37.8B market size estimates anchor optical semiconductor opportunity, but fragmented supply (Sapien, STMicro, Samsung, Wavesplitter, Avicena) lacks single-vendor integration advantage; hyperscaler pull (NVIDIA validation) reduces incumbent moat."
-          }
-        ],
-        "counterpoint": "ARK thesis (copper replacement) overstates speed; legacy datacenters and sub-10k GPU clusters still favor electrical switching due to lower integration risk and board-level assembly cost, keeping optical penetration slower than hype cycle implies.",
-        "feasibility_observation": "Design feasibility confirmed: NVIDIA CPO performance validated at 10k+ GPU scale (15°C, 10% latency); mass-production feasibility improving via 4nm silicon photonics (Samsung) and dedicated laser fab ramp (Wavesplitter 1M/month target), though process yield data remains opaque.",
-        "changed_from_last_week": true,
-        "change_note": "Last week reported no change; this week introduces material shift: field validation of CPO performance plus foundry-level photonics integration (STMicro/PICadvanced) moves optical interconnect from R&D phase to production-readiness inflection, with supply-side concentration risks emerging."
-      }
+      "en": {}
     },
     "dram": {
       "ko": {
@@ -392,47 +389,55 @@
     },
     "hbm": {
       "ko": {
-        "executive_summary": "HBM market structure is shifting from Nvidia-centric to multi-customer competition: Amazon is negotiating HBM4 with Samsung and SK Hynix for Trainium4, Nvidia remains dominant but Big Tech (Amazon, Google, Microsoft implied) are now primary demand drivers. Meanwhile, Samsung and SK Hynix are raising DDR5 package substrate prices 15-20% QoQ, signaling margin recovery across memory hierarchy as HBM success lifts commodity DRAM pricing power—a critical shift in value capture at the substrate interface.",
+        "executive_summary": "HBM market structure remains multi-customer competitive with projected growth to $157.42B by 2035, confirming HBM4 as primary demand driver across AI chip deployments. However, this week's material provides only long-term market sizing without tactical updates on Samsung/SK Hynix substrate pricing power, customer allocations, or design-feasibility shifts, leaving competitive positioning at the technical interface unchanged from last week's assessment.",
         "key_facts": [
-          "Amazon negotiating HBM4 for Trainium4 chip with Samsung and SK Hynix",
-          "Micron hiring HBM engineers in Seoul",
-          "Samsung-SK Hynix raising DDR5 package substrate prices 15-20% QoQ",
-          "Samsung agreed DDR5 substrate price increases of ~15% with memory substrate vendors",
-          "Rapidus demonstrated chiplet prototype with eight HBM stacks",
-          "Advantest 6037 burn-in tester designed for chiplet-HBM integration",
-          "Nvidia no longer sole HBM heavyweight as Big Tech customers diversify supply"
+          "HBM market projected to reach $157.42 billion by 2035",
+          "HBM4 identified as key driver for advanced computing AI chips",
+          "Market analysis covers 2036 forecast period"
         ],
         "implications": [
           {
-            "keyword": "Supply Diversification",
-            "text": "Amazon's HBM4 procurement from Samsung/SK Hynix (not Nvidia-tied suppliers) confirms Big Tech customers are building non-dependent HBM supply chains; reduces single-vendor leverage."
+            "keyword": "TAM confirmation",
+            "text": "Multi-hundred-billion-dollar addressable market validates Big Tech HBM investment thesis and justifies Samsung/SK Hynix capacity expansion competition against Nvidia-centric legacy models"
           },
           {
-            "keyword": "Substrate Pricing Power",
-            "text": "DDR5 substrate 15-20% price increases indicate margins have recovered sufficiently for commodity memory packaging to command higher terms—HBM-driven demand spillover validates entire packaging stack value."
-          },
-          {
-            "keyword": "Competitive Entry",
-            "text": "Micron hiring HBM engineers signals intent to enter HBM production; combined with Rapidus chiplet-HBM prototyping, regional competitors are closing skill/IP gaps against Samsung/SK Hynix/Nvidia."
-          },
-          {
-            "keyword": "Integration Risk",
-            "text": "Advantest 6037 burn-in and Rapidus eight-stack HBM prototype confirm chiplet-HBM assembly and test become critical bottleneck as volumes rise—quality gates shift to EUV packaging and thermal interface."
+            "keyword": "HBM4 standardization",
+            "text": "HBM4 adoption across AI chip ecosystem (Amazon Trainium4, implied Google/Microsoft variants) cements 3D-stack interface as primary value-capture point; substrate-level differentiation (pitch, yield, thermal) now critical to margin defense"
           }
         ],
-        "counterpoint": "Macro geopolitical notes (US State Dept regional initiatives) do not directly impact HBM supply, though Africa/Caribbean partnerships may signal secondary semiconductor investment diversification.",
-        "feasibility_observation": "Mass-production feasibility risk emerging: Rapidus disclosed eight-stack HBM chiplet prototype but Japan's fab capacity constraints limit volume; Micron's Seoul hiring suggests design feasibility is known but manufacturing scale-out (yield/throughput) remains unproven at Big Tech demand levels.",
-        "changed_from_last_week": true,
-        "change_note": "Shifted from no change to material competitive restructuring: Amazon's direct HBM4 negotiations with Samsung/SK Hynix (not Nvidia-captive) plus substrate pricing power confirm Nvidia's HBM monopoly is eroding as Big Tech diversifies; Micron and Rapidus competitive entry now visible."
+        "counterpoint": "Market sizing reports lack granularity on actual customer order books, qualified supplier wins (Samsung vs. SK Hynix share), or mass-production yield data; near-term competitive dynamics between memory suppliers remain opaque.",
+        "feasibility_observation": "",
+        "changed_from_last_week": false,
+        "change_note": ""
       },
       "en": {}
     },
     "pmic": {
       "ko": {
-        "executive_summary": "This week's material consists entirely of equity-market links (ADI, Infineon, STMicroelectronics stock pages) and unrelated macro notes on US refinery capacity; no operational data on PMIC pricing, fab utilization, ASP, shipment volume, or supply-chain movement was provided. Last week's structural assessment—Chinese mature-node BCD repatriation and margin pressure—remains the operative judgment in the absence of fresh supply-stability or capacity-certification signals.",
-        "key_facts": [],
-        "implications": [],
-        "counterpoint": "Stock-ticker pages alone do not reveal BOM-level supply constraints or fab-node availability that would shift supply-stability outlook.",
+        "executive_summary": "PMIC supply-stability judgement remains opaque this week: material consists of equity links and high-level market forecasts ($15B→$30B by 2035 for switching regulators; $69.54B by 2035 for the broader PMIC market) rather than operational signals on fab utilization, ASP movement, or capacity-certification tightness. Advanced Analog Technology's Q3 margin uplift to 41% (despite 17% revenue decline) reflects AI-driven wafer scarcity, not underlying PMIC supply normalization, while SMIC's Q1 FY2026 call and STMicroelectronics equity data lack concrete BCD-node capacity or pricing disclosures.",
+        "key_facts": [
+          "Switching Regulators PMIC market forecast: $15 billion (2025) to $30 billion (2035)",
+          "Overall PMIC market forecast: $69.54 billion by 2035",
+          "Advanced Analog Technology Q3 FY2026 gross margin: 41%, up three quarters straight",
+          "Advanced Analog Technology Q3 FY2026 net income after tax: NT$42.12 million, +56% YoY",
+          "Advanced Analog Technology Q3 FY2026 revenue: down 17% YoY",
+          "Key players cited: Texas Instruments, Analog Devices, Infineon, STMicroelectronics, NXP"
+        ],
+        "implications": [
+          {
+            "keyword": "AI wafer contention",
+            "text": "Advanced Analog's rising margin amid falling revenue indicates AI demand is squeezing mature-node wafer allocation, raising BCD-node allocation risk for PMIC production and potentially lifting ASPs short-term."
+          },
+          {
+            "keyword": "Market growth narrative",
+            "text": "Analyst forecasts cite automotive electrification and AI data centers as drivers, but absence of ASP or capacity data prevents validation of whether this growth is real volume uplift or price-driven inflation."
+          },
+          {
+            "keyword": "Chinese repatriation pressure",
+            "text": "SMIC Q1 FY2026 call material not substantively disclosed; Chinese mature-node margin pressure from last week remains unresolved and cannot be tracked without operational detail."
+          }
+        ],
+        "counterpoint": "Broad analyst forecasts ($69.54B PMIC TAM by 2035) suggest structural demand tailwinds, but forecasts typically embed assumed ASP and mix without real-time visibility into actual fab loading or certification bottlenecks in automotive/server segments.",
         "feasibility_observation": "해당 없음",
         "changed_from_last_week": false,
         "change_note": ""
@@ -441,13 +446,13 @@
     }
   },
   "item_counts": {
-    "mobile_ap": 9,
-    "hpc_datacenter": 21,
-    "custom_soc": 60,
-    "foundry": 86,
-    "packaging": 103,
-    "cpo_optics": 53,
-    "hbm": 7,
+    "mobile_ap": 8,
+    "hpc_datacenter": 40,
+    "custom_soc": 62,
+    "foundry": 73,
+    "packaging": 75,
+    "cpo_optics": 43,
+    "hbm": 2,
     "pmic": 6
   }
 }
