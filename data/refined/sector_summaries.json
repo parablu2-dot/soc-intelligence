@@ -1,169 +1,167 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T23:31:34.424577+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T22:52:53.577786+00:00",
   "sectors": {
-    "mobile_ap": {
-      "sector": "Mobile AP",
-      "date": "2026-12-18",
-      "item_count": 1,
-      "generated_at": "2026-12-18T23:31:34.423915+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "",
-          "key_facts": [],
-          "implications": [],
-          "counterpoint": ""
-        },
-        "en": {
-          "executive_summary": "",
-          "key_facts": [],
-          "implications": [],
-          "counterpoint": ""
-        }
-      }
-    },
     "hpc_datacenter": {
       "sector": "HPC·Datacenter",
-      "date": "2026-12-18",
-      "item_count": 4,
-      "generated_at": "2026-12-18T23:31:34.423915+00:00",
+      "date": "2026-12-19",
+      "item_count": 2,
+      "generated_at": "2026-12-19T22:52:53.577611+00:00",
       "content": {
         "ko": {
-          "executive_summary": "화웨이가 엔비디아 배송 중단에 대응하여 고객들에게 HBM 메모리를 직접 제공하도록 요청했으나, 중국 자체 HBM3E 생산량(80만개)은 목표(200만개) 대비 부족한 상황. Absolics가 SK하이닉스 인재를 영입하며 글래스 기판 개발을 가속화하고 있으며, 엔비디아의 정치적 문제가 마이크론의 커스텀 HBM 야망을 시험하는 중.",
+          "executive_summary": "SK Hynix는 신규 채용 프로세스에서 학력 요건을 폐지하고 협력사의 인재 유지를 지원하는 상생 정책을 추진 중입니다. 이는 반도체 업계의 인력 수급 문제 완화를 목표로 한 움직임입니다.",
           "key_facts": [
-            "화웨이, 200만개 AI칩 납품 목표",
-            "중국 HBM3E 생산량 80만개",
-            "Absolics, SK하이닉스 인재 영입",
-            "마이크론, 커스텀 HBM 개발 중"
+            "SK Hynix eliminates education requirements in hiring process",
+            "SK Hynix implements win-win partnership policy to retain supplier talent"
           ],
           "implications": [
             {
-              "keyword": "공급 불균형",
-              "text": "중국 HBM3E 생산 부족은 화웨이의 AI칩 출시 역량을 제약하며 글로벌 AI 인프라 경쟁 구도 변화"
+              "keyword": "Human Resources Strategy",
+              "text": "Removal of educational barriers may expand talent pool and address semiconductor industry labor shortages"
             },
             {
-              "keyword": "기술 자립",
-              "text": "Absolics의 글래스 기판 개발과 중국 자체 HBM 생산 추진은 메모리 소재 자주성 강화 시도"
-            },
-            {
-              "keyword": "정치적 위험",
-              "text": "엔비디아 배송 제한이 마이크론 같은 비(非)엔비디아 HBM 솔루션의 시장 기회 창출"
+              "keyword": "Supplier Relations",
+              "text": "Support for supplier talent retention strengthens ecosystem stability and supply chain resilience"
             }
           ],
-          "counterpoint": "마이크론의 커스텀 HBM 도입 성공 여부와 시장 채택 시간이 불명확함."
+          "counterpoint": ""
         },
         "en": {
-          "executive_summary": "Huawei requested customers provide HBM memory directly in response to Nvidia shipment cutoffs, but China's domestic HBM3E production (800,000 units) falls short of targets (2 million units). Absolics is accelerating glass substrate development by recruiting SK Hynix talent, while Nvidia's geopolitical challenges test Micron's custom HBM ambitions.",
+          "executive_summary": "SK Hynix is eliminating education requirements in its hiring process and implementing win-win partnership policies to support talent retention at suppliers. This represents an effort to address labor supply and demand issues in the semiconductor industry.",
           "key_facts": [
-            "Huawei 2 million AI chip delivery target",
-            "China HBM3E production 800,000 units",
-            "Absolics recruiting SK Hynix talent",
-            "Micron developing custom HBM"
+            "SK Hynix eliminates education requirements in hiring process",
+            "SK Hynix implements win-win partnership policy to retain supplier talent"
           ],
           "implications": [
             {
-              "keyword": "Supply imbalance",
-              "text": "China's insufficient HBM3E production constrains Huawei's AI chip deployment capacity and shifts global AI infrastructure competition dynamics"
+              "keyword": "Human Resources Strategy",
+              "text": "Removal of educational barriers may expand talent pool and address semiconductor industry labor shortages"
             },
             {
-              "keyword": "Technology autonomy",
-              "text": "Absolics' glass substrate development and China's domestic HBM production initiatives represent efforts to strengthen memory material self-sufficiency"
-            },
-            {
-              "keyword": "Geopolitical risk",
-              "text": "Nvidia shipment restrictions create market opportunities for non-Nvidia HBM solutions like those from Micron"
+              "keyword": "Supplier Relations",
+              "text": "Support for supplier talent retention strengthens ecosystem stability and supply chain resilience"
             }
           ],
-          "counterpoint": "Unclear whether Micron's custom HBM adoption will succeed and market adoption timeline remains uncertain."
+          "counterpoint": ""
         }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-18",
-      "item_count": 16,
-      "generated_at": "2026-12-18T23:31:34.423915+00:00",
+      "date": "2026-12-19",
+      "item_count": 2,
+      "generated_at": "2026-12-19T22:52:53.577611+00:00",
       "content": {
         "ko": {
-          "executive_summary": "구글 TPU가 AI2의 오픈소스 Olmo 모델을 훈련하며 엔비디아 대비 토큰당 3.24배 비용 효율성을 주장. 브로드컴 Q3 매출이 136% 급증하면서 AI 커스텀 칩이 엔비디아의 지배에 도전하는 주요 경쟁 축으로 부상. 미디어텍이 TYLsemi에 투자하며 칩렛 기반 커스텀 AI 실리콘 생태계 구축 추진.",
+          "executive_summary": "Broadcom이 Samsung의 2nm 공정을 활용하여 Anthropic의 커스텀 칩 개발을 주도하고 있으며, Google Cloud와 AI2는 Google TPU를 활용해 오픈 소스 Olmo 모델을 학습하고 있습니다. 주요 기술 기업들이 AI 가속기 개발과 고급 공정 노드에 적극 투자 중입니다.",
           "key_facts": [
-            "구글 TPU, 엔비디아 GB300 대비 3.24배 토큰당 가격 효율",
-            "브로드컴 Q3 수익 136% 증가",
-            "미디어텍, TYLsemi 투자로 칩렛 에코시스템 지원",
-            "알파벳 주가 AI 랠리로 5% 상승",
-            "아마존, AI 인프라 멀티십억 레이저 칩 거래 체결",
-            "마벨, 커스텀 실리콘과 데이터센터 연결성으로 AI 성장 견인"
+            "Broadcom leading Anthropic custom chip development on Samsung 2nm process",
+            "Google Cloud and AI2 training Olmo open model on Google TPUs"
           ],
           "implications": [
             {
-              "keyword": "엔비디아 경쟁 심화",
-              "text": "구글, 아마존, 메타 등 대규모 클라우드/AI 플레이어들이 커스텀 칩 개발로 엔비디아의 GPU 독점 체계 도전"
+              "keyword": "AI Accelerator Competition",
+              "text": "Leading cloud and AI companies developing proprietary chips to reduce dependency on established players and optimize workload performance"
             },
             {
-              "keyword": "칩렛 아키텍처 확산",
-              "text": "미디어텍, 브로드컴 등이 모듈화된 칩렛 기반 설계로 개발 비용 절감 및 유연성 추구"
+              "keyword": "Advanced Node Utilization",
+              "text": "Migration of AI chip designs to 2nm represents shift toward higher density and power efficiency for large language model inference"
             },
             {
-              "keyword": "비용 효율성 경쟁",
-              "text": "TPU 등 커스텀 칩이 추론 토큰당 비용에서 우위 주장하며 TCO 기반 고객 선택 확대 예상"
-            },
-            {
-              "keyword": "생태계 투자",
-              "text": "미디어텍의 TYLsemi 투자는 칩렛 공급망 협력 강화로 대규모 AI 칩 제조 진입 장벽 완화"
+              "keyword": "Open vs Proprietary Strategy",
+              "text": "Parallel adoption of open-source model training on proprietary hardware suggests hedging between openness and differentiation"
             }
           ],
-          "counterpoint": "엘론 머스크의 스페이스X-브로드컴 AI칩 거래 부인 등 헤드라인의 검증 필요성 존재."
+          "counterpoint": "Custom silicon development requires sustained R&D investment and may face delays or yield challenges at cutting-edge nodes."
         },
         "en": {
-          "executive_summary": "Google TPU trained AI2's open-source Olmo model, claiming 3.24x cost efficiency per token versus Nvidia. Broadcom Q3 revenue surged 136%, elevating AI custom chips as a major competitive axis challenging Nvidia's dominance. MediaTek invested in TYLsemi to build a chiplet-based custom AI silicon ecosystem.",
+          "executive_summary": "Broadcom is leading the development of custom chips for Anthropic using Samsung's 2nm process, while Google Cloud and AI2 are training the open-source Olmo model on Google TPUs. Major technology companies are actively investing in AI accelerator development and advanced process nodes.",
           "key_facts": [
-            "Google TPU 3.24x cost per token efficiency versus Nvidia GB300",
-            "Broadcom Q3 revenue increased 136%",
-            "MediaTek investment in TYLsemi supporting chiplet ecosystem",
-            "Alphabet share price rose 5% on AI rally",
-            "Amazon multi-billion dollar laser chip deal for AI infrastructure",
-            "Marvell driving AI growth through custom silicon and datacenter connectivity"
+            "Broadcom leading Anthropic custom chip development on Samsung 2nm process",
+            "Google Cloud and AI2 training Olmo open model on Google TPUs"
           ],
           "implications": [
             {
-              "keyword": "Nvidia competition intensifies",
-              "text": "Large cloud/AI players including Google, Amazon, and Meta challenge Nvidia's GPU monopoly through custom chip development"
+              "keyword": "AI Accelerator Competition",
+              "text": "Leading cloud and AI companies developing proprietary chips to reduce dependency on established players and optimize workload performance"
             },
             {
-              "keyword": "Chiplet architecture proliferation",
-              "text": "MediaTek, Broadcom and others pursue modular chiplet-based designs to reduce development costs and increase flexibility"
+              "keyword": "Advanced Node Utilization",
+              "text": "Migration of AI chip designs to 2nm represents shift toward higher density and power efficiency for large language model inference"
             },
             {
-              "keyword": "Cost efficiency competition",
-              "text": "Custom chips like TPU claim inference cost advantages per token, expanding customer selection based on TCO"
-            },
-            {
-              "keyword": "Ecosystem investment",
-              "text": "MediaTek's TYLsemi investment strengthens chiplet supply chain collaboration and lowers barriers to entry for large-scale AI chip manufacturing"
+              "keyword": "Open vs Proprietary Strategy",
+              "text": "Parallel adoption of open-source model training on proprietary hardware suggests hedging between openness and differentiation"
             }
           ],
-          "counterpoint": "Headline verification needed, such as Elon Musk's denial of SpaceX-Broadcom AI chip deal."
+          "counterpoint": "Custom silicon development requires sustained R&D investment and may face delays or yield challenges at cutting-edge nodes."
         }
-      }
-    },
-    "foundry": {
-      "sector": "Foundry",
-      "date": "2026-12-18",
-      "item_count": 17,
-      "generated_at": "2026-12-18T23:31:34.423915+00:00",
-      "content": {
-        "ko": {},
-        "en": {}
       }
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-18",
-      "item_count": 23,
-      "generated_at": "2026-12-18T23:31:34.423915+00:00",
+      "date": "2026-12-19",
+      "item_count": 6,
+      "generated_at": "2026-12-19T22:52:53.577611+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Amkor는 인천에 2억 달러 규모 테스트 빌딩을 완공하고 AI 칩 후공정 협력을 강화하고 있으며, Amtech Systems는 AI 칩 수요 견조에도 불구하고 2028년 전망은 불확실한 상황입니다. 홍콩과 인도는 반도체 생태계 구축을 통한 지역 산업 활성화를 추진 중입니다.",
+          "key_facts": [
+            "Amkor completes $200 million test building in Incheon for AI chip back-end services",
+            "Broadcom and Texas Instruments identified as top semiconductor stocks for 2027",
+            "Hong Kong launching first full-service semiconductor platform at InnoPark",
+            "Tamil Nadu offers up to 25% investment subsidy under Semiconductor Scheme 2026",
+            "Amtech Systems reports strong AI chip demand but uncertain 2028 outlook"
+          ],
+          "implications": [
+            {
+              "keyword": "Back-End Capacity Expansion",
+              "text": "Amkor's major capex investment in Korea reflects confidence in sustained AI chip volume growth and strategic positioning in high-margin packaging/testing"
+            },
+            {
+              "keyword": "Geographic Diversification",
+              "text": "Hong Kong and India semiconductor initiatives aim to reduce dependency on established hubs and capture downstream value-add from regional demand"
+            },
+            {
+              "keyword": "Market Sentiment",
+              "text": "JPMorgan's 2027 outlook favors large-cap packaging and analog players, signaling expectation of consolidation and margin pressure in commodity segments"
+            },
+            {
+              "keyword": "Demand Cycle Risk",
+              "text": "Amtech's cautious 2028 guidance suggests AI capex cycle may plateau after 2027, creating inventory and pricing risk"
+            }
+          ],
+          "counterpoint": "Regional subsidy schemes and new platform buildouts face execution risk and may not achieve scale before market cycles shift."
+        },
+        "en": {
+          "executive_summary": "Amkor has completed a $200 million test building in Incheon and is strengthening AI chip back-end services collaboration, while Amtech Systems reports strong AI chip demand but faces uncertain 2028 outlook. Hong Kong and India are pursuing regional semiconductor ecosystem development to revitalize local industries.",
+          "key_facts": [
+            "Amkor completes $200 million test building in Incheon for AI chip back-end services",
+            "Broadcom and Texas Instruments identified as top semiconductor stocks for 2027",
+            "Hong Kong launching first full-service semiconductor platform at InnoPark",
+            "Tamil Nadu offers up to 25% investment subsidy under Semiconductor Scheme 2026",
+            "Amtech Systems reports strong AI chip demand but uncertain 2028 outlook"
+          ],
+          "implications": [
+            {
+              "keyword": "Back-End Capacity Expansion",
+              "text": "Amkor's major capex investment in Korea reflects confidence in sustained AI chip volume growth and strategic positioning in high-margin packaging/testing"
+            },
+            {
+              "keyword": "Geographic Diversification",
+              "text": "Hong Kong and India semiconductor initiatives aim to reduce dependency on established hubs and capture downstream value-add from regional demand"
+            },
+            {
+              "keyword": "Market Sentiment",
+              "text": "JPMorgan's 2027 outlook favors large-cap packaging and analog players, signaling expectation of consolidation and margin pressure in commodity segments"
+            },
+            {
+              "keyword": "Demand Cycle Risk",
+              "text": "Amtech's cautious 2028 guidance suggests AI capex cycle may plateau after 2027, creating inventory and pricing risk"
+            }
+          ],
+          "counterpoint": "Regional subsidy schemes and new platform buildouts face execution risk and may not achieve scale before market cycles shift."
+        }
       }
     }
   }
