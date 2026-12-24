@@ -2,6 +2,250 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas",
+    "url": "https://arxiv.org/abs/2612.37705v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Learned indoor path-loss predictors can lose accuracy when the frequency or antenna changes after training. This paper proposes propagation-guided residual learning from sparse measurements. On each new map, a sparse set of measured pixels (anchors) refits a simple propagation model, the prior, and a learner trained on other maps, then frozen, predicts only the remaining error, the residual. WallPath-PI, introduced here, implements this idea with a multi-wall prior and extremely randomized trees",
+    "authors": [
+      "Dinanath Padhya",
+      "Pankaj Bhatt"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Characterizing GPU Inter-SM Synchronization in Fused LLM Inference",
+    "url": "https://arxiv.org/abs/2612.37482v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Thread block clusters and distributed shared memory let the streaming multiprocessors (SMs) of NVIDIA Hopper and Blackwell GPUs exchange data directly. With kernel fusion, LLM inference systems now pass results from SM to SM inside one kernel. Using microbenchmarks and three open-source LLM inference systems, we measure what synchronization between SMs costs on an H100 and a B200 and how much of LLM decode it takes. Moving a small value between SMs is cheap, and ordering it is not. On the H100, ",
+    "authors": [
+      "Siamak Biglari",
+      "Hui Zhao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
+    "url": "https://arxiv.org/abs/2612.37458v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating it automatically, and keeping the better version. Such a loop can be no more reliable than its evaluator, because an optimizer capable of real progress is also capable of shifting its own measurement. We study this problem in CUDA kernel optimization, where the objective is physical, late gains amount to fractions of a percent, and spurious gains leave measurable",
+    "authors": [
+      "Sicheng Zhao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO",
+    "url": "https://arxiv.org/abs/2612.37367v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Integrated sensing and communication (ISAC) is a key enabler of 6G networks, allowing radar sensing and multiuser communication to share spectrum and hardware resources. In this paper, we investigate joint transmit beamforming for a dual-function massive multiple-input and multiple-output (MIMO) system that simultaneously serves radar targets and communication users via a weighted superposition of radar waveforms and communication symbols. Unlike conventional semidefinite programming (SDP)-based",
+    "authors": [
+      "Pavan Kumar Gadamsetty",
+      "Le-Nam Tran"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.chem-ph",
+    "title": "Single-particle energy renormalization limits coupled-cluster theory for metals",
+    "url": "https://arxiv.org/abs/2612.37226v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Ring summation and renormalizing single-particle energies are two ways to avoid the infrared divergence of finite-order perturbation theory in metals, both of which are present in coupled-cluster theory with single and double excitations (CCSD). We show that combining renormalized single-particle energies with ring summation in CC theory breaks the long-wavelength limit of the plasmonic response and underestimates the correlation energy in both CCSD and the second-order correction to CCSD, CCSD(",
+    "authors": [
+      "Meng-Fu Chen",
+      "Joonho Lee"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Design Space Exploration of SNOW-V Authenticated Encryption Hardware in 65nm for 5G Applications",
+    "url": "https://arxiv.org/abs/2612.37207v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Cellular networks have evolved from voice-centric systems to high-throughput data networks, increasing the relevance of stream ciphers for wireless security. In contrast to block ciphers designed primarily for bulk data encryption, stream ciphers inherently match the latency-sensitive, energy-constrained, and real-time operational requirements of emerging 5G systems, offering superior throughput-per-area efficiency with iso-security guarantees. Among the stream cipher candidates, SNOW-V offers s",
+    "authors": [
+      "Samarth Shivakumar Titti",
+      "Biplab Das S",
+      "Shreyas Sen",
+      "Angshuman Karmakar",
+      "Debayan Das"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.acc-ph",
+    "title": "Crystal-based light sources driven by LWFA electron beams: the impact of beam energy spread",
+    "url": "https://arxiv.org/abs/2612.37129v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "We demonstrate that the energy spread of electron beams produced at the ELI-ELBA facility using the laser wakefield acceleration (LWFA) technique does not significantly alter the spectral distribution of the channelling radiation compared to that emitted by monoenergetic beams. The results of numerical simulations are presented to characterise the radiation emitted by electron beams with an average energy within the 1-5 GeV range, incident on a 600-micron-thick single silicon crystal along the (",
+    "authors": [
+      "Illia Zymak",
+      "Michal Nevrkla",
+      "Leonardo V. N. Goncalves",
+      "Jiři Šišma",
+      "Filip Vitha",
+      "Andrei V. Korol",
+      "Andrey V. Solov'yov"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.DC",
+    "title": "Beyond Token Balance: Chasing the Drifting Optimum of Expert Placement in MoE Serving",
+    "url": "https://arxiv.org/abs/2612.37069v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Serving Mixture-of-Experts (MoE) models relies on expert parallelism, which partitions experts across ranks and executes each MoE layer as Dispatch, expert computation, and Combine. Production systems tune the expert placement, the assignment of experts to ranks, by balancing per-rank token counts on a recent window. We measure this practice on real hardware and find that token balance misranks placements. Measurements on both 8xA100 and 8xRTX 3090 servers show that the fastest placements are ty",
+    "authors": [
+      "Yicheng Xing",
+      "Xiayi Wang",
+      "Dahu Feng",
+      "Jianan Zhang",
+      "Yuping Zhao",
+      "Rong Zhao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators",
+    "url": "https://arxiv.org/abs/2612.36956v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Photonic tensor train AI accelerators promise to reduce the energy demand and computation cost of inference for AI models. However, hardware non-idealities introduce errors that significantly deteriorate model accuracy when deployed on photonic accelerators, especially for large models. While errors can be partly mitigated by characterizing all non-idealities, this requires time- and cost-intensive calibration for each individual accelerator chip. We demonstrate a digital twin framework for trai",
+    "authors": [
+      "Anferney Walther",
+      "Matěj Hejda",
+      "Thomas Van Vaerenbergh",
+      "Fabian Böhm"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality",
+    "url": "https://arxiv.org/abs/2612.36913v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid spatial locality exposes a fundamental drawback in fixed-granularity memory interfaces. Fine-grained interfaces (e.g., conventional HBM) incur high command/address (C/A) overhead and scheduling complexity during bulk transfers. By contrast, recent coarse-grained",
+    "authors": [
+      "Seungmin Baek",
+      "Hwayong Nam",
+      "Jumin Kim",
+      "Jung Ho Ahn"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Tailoring Dislocations at the Atomic Scale by in situ Electron Beam Irradiation",
+    "url": "https://arxiv.org/abs/2612.36897v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Dislocation cores govern multiple properties of covalent crystals. However, configurations accessible from growth or deformation remain limited to near-equilibrium states, restricting the ability to multi-degree-of-freedom control. We introduce a targeted knock-on (TKO) strategy, delivering a focused electron beam to selected sites of a dislocation core, thereby switching among distinct configurations at will. Applied to mixed dislocations in gallium nitride, TKO enables bidirectional control of",
+    "authors": [
+      "Lin Yao",
+      "Han Yang",
+      "Mingwei Gao",
+      "Xuelin Yang",
+      "Yuanyuan Xue",
+      "Zhenghao Chen",
+      "Faquan Wu",
+      "Yingming Song",
+      "Beile Chen",
+      "Guangxu Ju",
+      "Fujun Xu",
+      "Ning Tang",
+      "Xinqiang Wang",
+      "Wei Chen",
+      "Bing Huang",
+      "Bo Shen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Mean-Normalized Spatial Learning for Cross-Technology IR-Drop Prediction",
+    "url": "https://arxiv.org/abs/2612.36650v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Generating static IR-drop labels for a new technology node requires physical implementation and power-grid analysis. Mean-Normalized Spatial Network (MNS-Net) estimates the active-region mean drop by correcting a hypothetical IR-drop reference. Its spatial network predicts each location's drop as a multiple of that mean. We apply the 5-nm model without refitting to 3-nm implementations of two circuit families used in training. On 59 RedHawk-labeled configurations spanning 12 layouts, MNS-Net ave",
+    "authors": [
+      "Hyunsuk Lee",
+      "Donghyeok Chae",
+      "Pyoengsik Kim",
+      "Wooihn Ban",
+      "Unsang Park",
+      "Sungwook Kim",
+      "Wonjun Yu",
+      "Juho Kim",
+      "Hwiryong Kim",
+      "Semin Park",
+      "Taigon Song"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Spatially Resolved Electroluminescence of Localized Excitonic States in a MoSe2/WSe2 Moiré Heterostructure",
+    "url": "https://arxiv.org/abs/2612.36637v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Moiré superlattices in twisted two-dimensional semiconductors provide a platform for engineering excitonic states through spatially modulated potentials. However, the relationship between moiré structure and local excitonic emission remains poorly understood because conventional optical spectroscopy averages over many moiré unit cells. Here, we investigate localized excitonic emission in a molybdenum diselenide (MoSe$_2$)/tungsten diselenide (WSe$_2$) heterostructure using scanning tunneling mic",
+    "authors": [
+      "Thinh N. Tran",
+      "Atif Ghafoor",
+      "Yitao Sun",
+      "Anouar Moustaj",
+      "Takashi Taniguchi",
+      "Kenji Watanabe",
+      "Jose L. Lado",
+      "Shawulienu Kezilebieke"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+    "url": "https://arxiv.org/abs/2612.36630v1",
+    "published_date": "2026-12-22",
+    "source": "arXiv",
+    "summary": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physical outcomes. Placement and routing provide direct physical feedback, but obtaining it is costly and requires complete mappings, making it difficult to search many coupled cut-cell decisions. We observe that revisiting only a small fraction of a default mapper's decisions can substantially improve placement wirelength. Motivated by this finding, we present DeltaMap, which selec",
+    "authors": [
+      "Shukai Liu",
+      "Peiyu Wang",
+      "Siyuan Xu",
+      "Mingxuan Yuan",
+      "Qimin Xu",
+      "Cailian Chen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.stat-mech",
     "title": "Transverse Collective Dynamics in Iron Melt Near the Melting Point",
     "url": "https://arxiv.org/abs/2612.35419v1",

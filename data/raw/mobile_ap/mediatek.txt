@@ -26,7 +26,7 @@
     
 
     
-  <script id="hs-search-input__valid-content-types" type="application/json" nonce="5C1h3R3sQhITpa1FTZf9og==">
+  <script id="hs-search-input__valid-content-types" type="application/json" nonce="ejTIjp2BqK/pSrcadkWG0Q==">
     [
       
         "SITE_PAGE",
@@ -58,11 +58,11 @@ a.cta_button{-moz-box-sizing:content-box !important;-webkit-box-sizing:content-b
 
 
 
-<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198809/1797919282244/template_main.min.css">
-<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/178264772918/1797919280397/template_magnific_popup.min.css">
+<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198809/1798019944280/template_main.min.css">
+<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/178264772918/1798019940072/template_magnific_popup.min.css">
 <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css">
 <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694187382/1797919288581/template_theme-overrides.css">
+<link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694187382/1798019940796/template_theme-overrides.css">
 <link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-2712622/1797847076428/module_search_input.min.css">
 <link rel="stylesheet" href="/hs/hsstatic/cos-LanguageSwitcher/static-1.336/sass/LanguageSwitcher.css">
 <link rel="stylesheet" href="https://www.mediatek.com/hubfs/hub_generated/module_assets/1/164238723404/1784966798944/module_breadcrumbs.min.css">
@@ -319,87 +319,235 @@ padding-left: 0px;
 
     
 
+<!-- MediaTek cookie consent -->
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
+(function (w, d) {
+  'use strict';
+
+  var GA4_IDS = ['G-V4S2606G0C', 'G-5YDCXYSX9M'];
+
+  var SETTINGS_LINK_COUNTRIES = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH AX GF GP MQ RE YT MF'.split(' ');
+
+  var SETTINGS_LABEL = {
+    'es': 'Configuración de cookies',
+    'zh-tw': 'Cookie 設定',
+    'zh-cn': 'Cookie 设置',
+    'ja': 'クッキー設定',
+    'id': 'Pengaturan Cookie'
+  };
+
+  var _hsp = w._hsp = w._hsp || [];
+
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  function gpc() { return w.navigator.globalPrivacyControl === true; }
+
+  function signals(c) {
+    var ads = c.ads && !gpc() ? 'granted' : 'denied';
+    return {
+      analytics_storage: c.analytics ? 'granted' : 'denied',
+      ad_storage: ads, ad_user_data: ads, ad_personalization: ads
+    };
+  }
+
+  function storedChoice() {
+    var all = d.cookie.match(/(?:^|;\s*)__hs_cookie_cat_pref=[^;]*/g) || [];
+    var v = all.length ? all[all.length - 1].replace(/^;?\s*__hs_cookie_cat_pref=/, '') : '';
+    return { raw: v, analytics: /(^|_)1:true(_|$)/.test(v), ads: /(^|_)2:true(_|$)/.test(v) };
+  }
+
+  // Hard block: no tracking request or script is allowed until the visitor accepts.
+  var TRACKERS = /(track\.hubspot\.com\/__pt|linkedin\.com|licdn\.com|googletagmanager\.com|google-analytics\.com|analytics\.google\.com|doubleclick\.net|googleadservices\.com|googlesyndication\.com|google\.[a-z.]+\/(ccm|rmkt|pagead|ads|g\/collect|measurement)|facebook\.(com|net)|reddit\.com|redditstatic\.com|adsrvr\.org|clarity\.ms|hotjar\.com|bat\.bing\.com|tiktok\.com)/;
+  var muted = false;
+  function isBlocked(url) {
+    if (!TRACKERS.test(String((url && url.url) || url))) return false;
+    var choice = storedChoice();
+    return muted || !(choice.analytics || choice.ads);
+  }
+
+  (function () {
+    var n = w.navigator, beacon = n.sendBeacon, request = w.fetch;
+    var xhr = w.XMLHttpRequest.prototype, open = xhr.open, send = xhr.send;
+    if (beacon) n.sendBeacon = function (url) { return isBlocked(url) ? true : beacon.apply(n, arguments); };
+    w.fetch = function (url) { return isBlocked(url) ? new Promise(function () {}) : request.apply(w, arguments); };
+    xhr.open = function (method, url) { this.mtkBlocked = isBlocked(url); return open.apply(this, arguments); };
+    xhr.send = function () { if (!this.mtkBlocked) return send.apply(this, arguments); };
+    [w.HTMLImageElement, w.HTMLScriptElement, w.HTMLIFrameElement].forEach(function (type) {
+      var src = Object.getOwnPropertyDescriptor(type.prototype, 'src');
+      Object.defineProperty(type.prototype, 'src', {
+        configurable: true, enumerable: true, get: src.get,
+        set: function (url) { if (!isBlocked(url)) src.set.call(this, url); }
+      });
+    });
+    new MutationObserver(function (changes) {
+      changes.forEach(function (change) {
+        change.addedNodes.forEach(function (node) {
+          if (!/^(SCRIPT|IFRAME|IMG)$/.test(node.nodeName) || !node.src || !isBlocked(node.src)) return;
+          if (node.nodeName === 'SCRIPT') node.type = 'text/blocked';
+          node.remove();
+        });
+      });
+    }).observe(d.documentElement, { childList: true, subtree: true });
+  })();
+
+  var ANALYTICS_COOKIES = /^(_ga|_gid|_gat)/;
+  var ADS_COOKIES = /^(_gcl|_fb|_rdt)/;
+
+  function clearCookies(c) {
+    var domain = /(^|\.)mediatek\.com$/.test(w.location.hostname) ? '; domain=.mediatek.com' : '';
+    d.cookie.split('; ').forEach(function (pair) {
+      var n = pair.split('=')[0];
+      if ((!c.analytics && ANALYTICS_COOKIES.test(n)) || (!c.ads && ADS_COOKIES.test(n))) {
+        d.cookie = n + '=; Max-Age=0; path=/';
+        d.cookie = n + '=; Max-Age=0; path=/' + domain;
+      }
+    });
+  }
+
+  function switchGA4(allowed) {
+    GA4_IDS.forEach(function (id) { w['ga-disable-' + id] = !allowed; });
+  }
+
+  var saved = storedChoice();
+  switchGA4(saved.analytics);
+  clearCookies(saved);
+
+  var defaults = signals({});
+  defaults.wait_for_update = 500;
+  gtag('consent', 'default', defaults);
+  gtag('set', 'ads_data_redaction', true);
+
+  var _hsq = w._hsq = w._hsq || [];
+  var hubspotOff = !saved.analytics;
+  if (hubspotOff) _hsq.push(['doNotTrack']);
+  function applyHubSpot(allowed) {
+    if (!allowed) { _hsq.push(['doNotTrack']); hubspotOff = true; return; }
+    _hsq.push(['doNotTrack', { track: true }]);
+    if (hubspotOff) { hubspotOff = false; _hsq.push(['trackPageView']); }
+  }
+
+  var previous = null;
+  function apply(now) {
+    switchGA4(now.analytics);
+    if (previous && ((previous.analytics && !now.analytics) || (previous.ads && !now.ads))) {
+      applyHubSpot(now.analytics);
+      clearCookies(now);
+      w.location.reload();
+      return;
+    }
+    gtag('consent', 'update', signals(now));
+    applyHubSpot(now.analytics);
+    clearCookies(now);
+    previous = now;
+  }
+
+  _hsp.push(['addPrivacyConsentListener', function (consent) {
+    var cats = (consent && consent.categories) || {};
+    apply({ analytics: !!cats.analytics, ads: !!cats.advertisement });
+  }]);
+
+  function muteTrackers() {
+    muted = true;
+    setTimeout(function () { muted = false; }, 3000);
+  }
+
+  function isWithdrawing(target) {
+    if (!previous || !target || !target.closest) return false;
+    if (target.closest('#hs-eu-decline-button')) return previous.analytics || previous.ads;
+    if (!target.closest('#hs-modal-save-settings')) return false;
+    var isOff = function (name) {
+      var toggle = d.getElementById('hs-category-toggle-' + name);
+      return !!toggle && !toggle.checked;
+    };
+    return (previous.analytics && isOff('analytics')) || (previous.ads && isOff('advertisement'));
+  }
+
+  ['pointerdown', 'click'].forEach(function (type) {
+    w.addEventListener(type, function (e) { if (isWithdrawing(e.target)) muteTrackers(); }, true);
+  });
+
+  function syncFromOtherTabs() {
+    if (!previous || d.visibilityState !== 'visible') return;
+    var s = storedChoice();
+    if (!s.raw) return;
+    if (s.analytics !== previous.analytics || s.ads !== previous.ads) {
+      apply({ analytics: s.analytics, ads: s.ads });
+    }
+  }
+  d.addEventListener('visibilitychange', syncFromOtherTabs);
+  w.addEventListener('focus', syncFromOtherTabs);
+
+  function useNoCookieVideos() {
+    if (storedChoice().ads && !gpc()) return;
+    d.querySelectorAll('iframe[src*="youtube.com/embed/"]').forEach(function (frame) {
+      if (/[?&]enablejsapi=1/.test(frame.src)) return;
+      frame.src = frame.src.replace(/^https?:\/\/(www\.)?youtube\.com\//, 'https://www.youtube-nocookie.com/');
+    });
+  }
+  new MutationObserver(useNoCookieVideos).observe(d.documentElement, { childList: true, subtree: true });
+
+  function settingsLabel() {
+    var lang = (d.documentElement.lang || '').toLowerCase().replace('_', '-');
+    return SETTINGS_LABEL[lang] || SETTINGS_LABEL[lang.split('-')[0]] || 'Cookie Settings';
+  }
+
+  function europeanClock() {
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    return !tz || /^(Europe\/|Arctic\/|Atlantic\/(Azores|Madeira|Canary|Reykjavik|Faroe)|Asia\/(Nicosia|Famagusta)|Africa\/Ceuta)/.test(tz);
+  }
+
+  function needsSettingsLink() {
+    var test = /[?&]_hsGeoTargetingTest=([A-Za-z]{2})/.exec(w.location.search);
+    if (test) return Promise.resolve(SETTINGS_LINK_COUNTRIES.indexOf(test[1].toUpperCase()) !== -1);
+    return fetch('/cdn-cgi/trace', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (body) {
+        var m = /^loc=([A-Z]{2})$/m.exec(body);
+        return m && m[1] !== 'XX' ? SETTINGS_LINK_COUNTRIES.indexOf(m[1]) !== -1 : europeanClock();
+      })
+      .catch(europeanClock);
+  }
+
+  function addSettingsLink() {
+    var statement = d.querySelector('.privacy_menu a[href*="/cookie-statement"]');
+    var item = statement && statement.closest('li');
+    if (!item || d.querySelector('.mtk-cookie-settings')) return;
+    var li = d.createElement('li');
+    li.className = item.className + ' mtk-cookie-settings';
+    li.setAttribute('role', 'none');
+    var a = d.createElement('a');
+    a.href = '#';
+    a.className = statement.className;
+    a.setAttribute('role', 'menuitem');
+    a.textContent = settingsLabel();
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      w._hsp.push(['showBanner']);
+      setTimeout(function () {
+        var b = d.getElementById('hs-eu-cookie-confirmation');
+        if (b && b.getClientRects().length && !d.getElementById('hs-modal-save-settings')) b.focus();
+      }, 100);
+    });
+    li.appendChild(a);
+    item.parentNode.insertBefore(li, item);
+  }
+
+  function initSettingsLink() {
+    needsSettingsLink().then(function (show) { if (show && !gpc()) addSettingsLink(); });
+  }
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', initSettingsLink);
+  else initSettingsLink();
+})(window, document);
+</script>
+
+
 <meta name="google-site-verification" content="ljbeBr-s82925qDO_ZEJrA3QJnN9TjbxDkYEhekULHc">
 
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
-<script src="https://code.jquery.com/jquery-migrate-3.4.1.min.js" integrity="sha512-jWvlRVCKHDgni4rXgMN1iuSKJeThLu5EM3WqVgMdmzVvjJDyLU8lEUD6P2VgOvQFIxZeM8ri4tYvx47BBuPXMQ==" crossorigin="anonymous" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-
-
-
-
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
-  window.dataLayer = window.dataLayer || [];
-  function gtag() {
-    dataLayer.push(arguments);
-  }
-
-
-  // Determine actual values based on your own requirements, 
-  gtag('consent', 'default', {
-    'analytics_storage': 'denied',
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    // Use region, to specifiy where this default should be applied.
-    'region': ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR",
-               "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU",
-               "MT", "NL", "NO", "PL", "PT", "RO", "SK", "SI", "ES", "SE",
-               "CH"
-              ]
-  });
-
-  // Step 3: This snippet sends consent updates from the HubSpot cookie banner to Google's tags using Consent Mode v2
-  var _hsp = window._hsp = window._hsp || []; 
-  _hsp.push(['addPrivacyConsentListener', function(consent) {
-    var hasAnalyticsConsent = consent && (consent.allowed || (consent.categories && consent.categories.analytics));
-    var hasAdsConsent = consent && (consent.allowed || (consent.categories && consent.categories.advertisement));
-
-    gtag('consent', 'update', {
-      'ad_storage': hasAdsConsent ? 'granted' : 'denied',
-      'analytics_storage': hasAnalyticsConsent ? 'granted' : 'denied',
-      'ad_user_data': hasAdsConsent ? 'granted' : 'denied',
-      'ad_personalization': hasAdsConsent ? 'granted' : 'denied'
-    });
-  }]);
-</script>
-
-<!-- Google Tag Manager -->
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-T6ZB69WT');</script>
-<!-- End Google Tag Manager -->
-
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-840382713" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-840382713');
-</script>
-
-<!-- Meta Pixel Code -->
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window,document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-
-fbq('init', '4459563920977321');
-fbq('track', 'PageView');
-</script>
-
-<!-- End Meta Pixel Code -->
+<script src="https://code.jquery.com/jquery-migrate-3.4.1.min.js" integrity="sha512-jWvlRVCKHDgni4rXgMN1iuSKJeThLu5EM3WqVgMdmzVvjJDyLU8lEUD6P2VgOvQFIxZeM8ri4tYvx47BBuPXMQ==" crossorigin="anonymous" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
 
 
@@ -409,7 +557,6 @@ fbq('track', 'PageView');
 
 
 <meta property="og:image" content="https://www.mediatek.com/hubfs/MediaTek%20Assets/Images/Static%20Images/Ghosted%20M%201200X%20630.jpg">
-
 <link rel="next" href="https://www.mediatek.com/tek-talk-blogs/page/2">
 <meta property="og:url" content="https://www.mediatek.com/tek-talk-blogs">
 <meta property="og:type" content="blog">
@@ -4851,10 +4998,10 @@ fbq('track', 'PageView');
     
     
 <!-- HubSpot performance collection script -->
-<script defer src="/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script defer src="/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
 
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
 
   // js for adding text inside archive heading
   //   document.addEventListener("DOMContentLoaded", function () {
@@ -5490,20 +5637,20 @@ fbq('track', 'PageView');
 </script>
 
 
-<script src="//cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198838/1797919280508/template_magnific_popup.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198837/1797919282864/template_wow.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161692443007/1797919281961/template_slick.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694187402/1797919281998/template_main.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script src="//cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198838/1798019944381/template_magnific_popup.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694198837/1798019943868/template_wow.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161692443007/1798019942818/template_slick.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script src="https://www.mediatek.com/hubfs/hub_generated/template_assets/1/161694187402/1798019942814/template_main.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
 var hsVars = hsVars || {}; hsVars['language'] = 'en';
 </script>
 
-<script src="/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
-<script src="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-2712622/1797847076428/module_search_input.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script src="/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
+<script src="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-2712622/1797847076428/module_search_input.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
 
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
   console.log(
   [...document.querySelectorAll(".hs-breadcrumb-menu li a")].map((item, index) => ({
     position: index + 1,
@@ -5513,7 +5660,7 @@ var hsVars = hsVars || {}; hsVars['language'] = 'en';
 );
 </script>
 
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
   $(document).ready(function(){
     const chs_home = $('html[lang="zh-cn"] .test_menu .breadcrumbs ul.hs-breadcrumb-menu > li.first-crumb > a');
     const cht_home = $('html[lang="zh-tw"] .test_menu .breadcrumbs ul.hs-breadcrumb-menu > li.first-crumb > a');
@@ -5531,9 +5678,9 @@ var hsVars = hsVars || {}; hsVars['language'] = 'en';
 </script>
 
 
-<script src="https://www.mediatek.com/hubfs/hub_generated/module_assets/1/173094700356/1744255127259/module_blog_site_search.min.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script src="https://www.mediatek.com/hubfs/hub_generated/module_assets/1/173094700356/1744255127259/module_blog_site_search.min.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
-<script nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script nonce="ejTIjp2BqK/pSrcadkWG0Q==">
 
   $('.tek_talkSwiper').slick({
 
@@ -5580,13 +5727,13 @@ var hsVars = hsVars || {}; hsVars['language'] = 'en';
     <script charset="utf-8" src="https://js.hsforms.net/forms/v2-legacy.js"></script>
     <![endif]-->
 
-<script data-hs-allowed="true" src="/_hcms/forms/v2.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script data-hs-allowed="true" src="/_hcms/forms/v2.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
-    <script data-hs-allowed="true" nonce="5C1h3R3sQhITpa1FTZf9og==">
+    <script data-hs-allowed="true" nonce="ejTIjp2BqK/pSrcadkWG0Q==">
         var options = {
             portalId: '728015',
             formId: 'afd29ec0-e531-4714-97fc-99bddc45f567',
-            formInstanceId: '964',
+            formInstanceId: '3926',
             
             pageId: '173098658230',
             
@@ -5652,7 +5799,7 @@ var hsVars = hsVars || {}; hsVars['language'] = 'en';
 
 
 <!-- Start of HubSpot Analytics Code -->
-<script type="text/javascript" nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script type="text/javascript" nonce="ejTIjp2BqK/pSrcadkWG0Q==">
 var _hsq = _hsq || [];
 _hsq.push(["setContentType", "listing-page"]);
 _hsq.push(["setCanonicalUrl", "https:\/\/www.mediatek.com\/tek-talk-blogs"]);
@@ -5670,14 +5817,14 @@ _hsq.push(["setContentMetadata", {
 }]);
 </script>
 
-<script type="text/javascript" id="hs-script-loader" async defer src="/hs/scriptloader/728015.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script type="text/javascript" id="hs-script-loader" async defer src="/hs/scriptloader/728015.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 <!-- End of HubSpot Analytics Code -->
 
 
-<script type="text/javascript" nonce="5C1h3R3sQhITpa1FTZf9og==">
+<script type="text/javascript" nonce="ejTIjp2BqK/pSrcadkWG0Q==">
 var hsVars = {
-    render_id: "09202bce-df56-4aed-90e9-6bfd874dffd3",
-    ticks: 1797919325799,
+    render_id: "4019a852-0b58-404f-a37f-0b4ed3407066",
+    ticks: 1798034690345,
     page_id: 173098658231,
     
     content_group_id: 173098658230,
@@ -5696,15 +5843,9 @@ var hsVars = {
 </script>
 
 
-<script defer src="/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js" nonce="5C1h3R3sQhITpa1FTZf9og=="></script>
+<script defer src="/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js" nonce="ejTIjp2BqK/pSrcadkWG0Q=="></script>
 
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6ZB69WT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
-<noscript>
-<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4459563920977321&amp;ev=PageView&amp;noscript=1">
-</noscript>
 
 <style>
   .tek_blog.cm-blog-layout .blg_sid_main .blog-index__post .post-title {
