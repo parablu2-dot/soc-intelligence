@@ -2,6 +2,329 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.DC",
+    "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "url": "https://arxiv.org/abs/2612.39729v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, concurrency, synchronization, and placement. Existing solutions lack visibility into cross-chiplet inte",
+    "authors": [
+      "Chihan Cui",
+      "Yang Zhou",
+      "Ming Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+    "url": "https://arxiv.org/abs/2612.39718v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Thin films of the photovoltaic absorbers CuInSe$_2$ and CuInS$_2$ may contain domains of the metastable CuAu (CA) cation ordering alongside the stable chalcopyrite (CH) structure. Raman spectroscopy distinguishes the two phases by their dominant, totally symmetric $A_1$ modes, measured at 173 (CH) and 183 cm$^{-1}$ (CA) in CuInSe$_2$ and at 290 and 305 cm$^{-1}$ in CuInS$_2$. [Álvarez-García et al., Phys. Rev. B 71, 054303 (2005)]. We show that this frequency difference is inherited from the pho",
+    "authors": [
+      "Jorge Serrano",
+      "Sandeep Kumar",
+      "Andrés Hidalgo",
+      "Ludger Wirtz"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "A relativistic origin of chirality",
+    "url": "https://arxiv.org/abs/2612.39542v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Chirality is a fundamental concept and plays a central role in physics, chemistry and biology. In crystals, chirality is commonly associated with the spatial arrangement of atoms or magnetic moments. Here we show that chirality can also have a relativistic origin. Spin--orbit coupling, a relativistic interaction with no intrinsic handedness, can induce electronic chirality in a collinear magnet whose crystal structure and spin configuration are both achiral. This seemingly counterintuitive pheno",
+    "authors": [
+      "Yilin Han",
+      "Chaoxi Cui",
+      "Zhi-Ming Yu",
+      "Yugui Yao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.acc-ph",
+    "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+    "url": "https://arxiv.org/abs/2612.39495v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Superconducting radio-frequency (SRF) cavities are critical components of particle accelerators whose performance relies, in part, on their ability to expel magnetic flux during the superconducting transition. Flux expulsion can be enhanced through high-temperature annealing, although the required temperature depends on the material. In this study, we investigate a cavity with a low residual resistance ratio (RRR), whose poor flux expulsion persists after 1000 $^{\\circ}$C annealing, a treatment ",
+    "authors": [
+      "Katrina Howard",
+      "Zuhawn Sung",
+      "Wieslawa Dziedzic-Misiewicz",
+      "Young-Kee Kim",
+      "Daniel Bafia"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+    "url": "https://arxiv.org/abs/2612.39387v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Reliable machine learning and data-driven discovery of thermoelectric materials need large amounts of experimental data. In thermoelectrics, much of this data is locked in plots in papers, and digitizing them by hand is prone to error and cannot keep pace with the growing literature. Here we show for the first time, using 50 literature-style figures redrawn from real experimental data, that language models can extract thermoelectric plot data with high accuracy. Closed models are more accurate t",
+    "authors": [
+      "Yifan Sun",
+      "Zhi Li",
+      "Heyang Chen",
+      "Yang Liu",
+      "Sunisth Kumar",
+      "Ken Kurosaki",
+      "Chris Wolverton"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.DC",
+    "title": "Evaluating Energy and Performance on a MareNostrum Partition Based on NVIDIA Grace",
+    "url": "https://arxiv.org/abs/2612.39342v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "The NVIDIA Grace CPU Superchip brings a high memory bandwidth and a low power draw to Arm-based supercomputers. Whether they lower the time and energy to solution of scientific applications at scale is still open, since published studies of Grace run on a single node or do not measure energy. MareNostrum 5 allows a direct comparison, because it hosts a Grace partition (NGP) next to an Intel Sapphire Rapids partition (GPP) with the same energy monitoring framework. We characterize both nodes with",
+    "authors": [
+      "Majesa Trimmel",
+      "Fabio Banchelli",
+      "David Vicente",
+      "Bibek Chapagain",
+      "Filippo Spiga",
+      "Filippo Mantovani",
+      "Marta Garcia-Gasulla"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+    "url": "https://arxiv.org/abs/2612.39325v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partit",
+    "authors": [
+      "Kashyap Manjusha",
+      "Murali Emani"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Environment-Aware Beam Prediction under Asynchronous Multimodal Observations",
+    "url": "https://arxiv.org/abs/2612.39279v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "In millimeter-wave (mmWave) communication systems, accurate beam prediction is essential for reliable high rate transmission while reducing the reliance on exhaustive beam sweeping and training overhead. Multimodal approaches overcome the limited environmental awareness and prediction accuracy of single-modal methods by fusing complementary observations. However, heterogeneous multimodalities are expressed in different coordinate systems, causing spatial misalignment that complicates user identi",
+    "authors": [
+      "Kehui Li",
+      "Binggui Zhou",
+      "Feifei Gao",
+      "Guanghua Yang",
+      "Shaodan Ma"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+    "url": "https://arxiv.org/abs/2612.39246v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Stationary random fields commonly used in stochastic phase-field fracture models cannot represent the depth-dependent material statistics associated with surface damage in brittle solids. This work extends the stochastic phase-field cohesive zone model by introducing a zoned, non-stationary, cross-correlated random field for tensile strength and fracture energy. Partition-of-unity weight functions are used to interpolate the statistical parameters in log space, allowing the marginal distribution",
+    "authors": [
+      "Yanpeng Gong",
+      "Yuzhe Zhang",
+      "Zhen Wang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "A Lightweight Physical Layer Security Scheme for OFDM-Based IoT Systems",
+    "url": "https://arxiv.org/abs/2612.39225v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Secure multicarrier transmission for resource constrained Internet of Things (IoT) systems requires mechanisms that improve reliability and confidentiality without introducing high computational or hardware overhead. To this end, this paper proposes a lightweight physical layer security (PLS) scheme for single-input single-output (SISO) orthogonal frequency division multiplexing (OFDM) systems over frequency selective Rayleigh fading channels. The proposed transceiver integrates channel state in",
+    "authors": [
+      "Adil Z. Babar",
+      "Ertugrul Basar"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition",
+    "url": "https://arxiv.org/abs/2612.39210v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "This work presents CRAMER, an energy-efficient Convolutional Neural Network (CNN)-based hardware accelerator for real-time hand gesture recognition using multi-channel sEMG signals on wearable edge devices. The proposed streaming 1D CNN architecture is optimized for low-power and resource-constrained environments. Implemented in TSMC 65nm technology, the accelerator achieves 95.49% classification accuracy while supporting scalable operation across different frequency ranges for energy-efficient ",
+    "authors": [
+      "Kamal Sai Malla",
+      "Pradhuman Singh",
+      "Madhuri Nissankararao",
+      "Swarnima",
+      "Debayan Das"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Atomic-scale alignment with optical Fisher information routers",
+    "url": "https://arxiv.org/abs/2612.39203v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multilayer architectures demands an interlayer alignment error substantially less than the feature size itself, a bottleneck restricting emerging nanodevices and related technologies over the past decade [1-5]. Here, we demonstrate atomic-scale optical alignment metrology using a bilayer nanomarker, comprising a nanostructured diffractive layer and a silicon nanoscatterer. Interlayer optical int",
+    "authors": [
+      "Lipeng Wan",
+      "Zhuang Ye",
+      "Benquan Wang",
+      "Maximilian Weimar",
+      "Ziyang Chen",
+      "Daomu Zhao",
+      "Stefan Rotter",
+      "Yijie Shen",
+      "Tianbao Yu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure",
+    "url": "https://arxiv.org/abs/2612.39128v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "As large language models (LLMs) continue to scale, both memory capacity and bandwidth have become critical to efficient LLM serving. High Bandwidth Flash (HBF) bridges this gap by offering bandwidth approaching that of high-bandwidth memory with far higher capacity. However, existing HBF studies inherit the fixed page-read latency assumption of SSDs, which demands impractical plane parallelism while overlooking the state-dependent 3D NAND locality and shared-issue multi-plane dynamics exposed by",
+    "authors": [
+      "Weikai Xu",
+      "Meng Li",
+      "Yuan Xie"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Faithful Single-Precision Floating-Point Tangent for FPGAs",
+    "url": "https://arxiv.org/abs/2612.39113v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "This paper presents an FPGA-specific implementation of the floating-point tangent function. The implementation inputs values in the interval $[-π/2, π/2]$, targets the IEEE-754 single-precision format and has an accuracy of 1$ulp$. The method presented in this paper uses an unconventional approach to calculate the tangent function. We first recursively expand the identity to create a seemingly much more complicated set of expressions, but on closer examination, many of the bits created fall outs",
+    "authors": [
+      "Martin Langhammer",
+      "Bogdan Pasca"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Fast multi-GPU time integration for finite-difference and finite-element micromagnetics: stray-field extrapolation and a matrix-free implicit solver in JAX",
+    "url": "https://arxiv.org/abs/2612.39112v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "We present two time-integration methods for GPU micromagnetics and their implementation in jaxmag, a JAX framework with a finite-difference (FD, FFT stray field) and a finite-element (FE, fast-multipole-method (FMM) stray field) backend behind one Python interface. First, for explicit integration the stray field is evaluated once per attempted Dormand-Prince 5(4) step and extrapolated linearly across the stages, reducing seven stray-field evaluations per step to one. With a fully fused lax.while",
+    "authors": [
+      "Dieter Suess",
+      "Robert Kraft",
+      "Florian Bruckner",
+      "Claas Abert"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation",
+    "url": "https://arxiv.org/abs/2612.39074v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Diffusion coefficients from density functional theory (DFT) depend exponentially on the exchange-correlation functional, yet this dependence is rarely followed into a predicted microstructure. We compute the Si impurity diffusivity in fcc Al with the five-frequency model and two functionals, PBE and PBEsol. Both data sets enter a published Kim-Kim-Suzuki phase-field model of Si precipitation in laser powder bed fused AlSi10Mg heated from 400 to 700 K. The two diffusivities differ by a factor of ",
+    "authors": [
+      "Seifallah Elfetni"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature",
+    "url": "https://arxiv.org/abs/2612.39057v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Light-based imaging or communication schemes are ultimately constrained by the stochastic nature of light, which exists in discrete units of energy known as photons. Fluctuations in detected photon numbers manifest as shot noise and represent the classical lower bound for intensity noise. This limit can be overcome by deterministic single-photon sources through the generation of a regular stream of individual photons,1 exhibiting suppressed vacuum components and multi-photon states. However, suc",
+    "authors": [
+      "Leon G. Feld",
+      "Viktoriia Morad",
+      "Maksym V. Kovalenko",
+      "Gabriele Raino"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Dual-Cluster Architecture for ISAC in Cell-Free XL-MIMO: Simultaneous Near-Field and Far-Field Exploitation",
+    "url": "https://arxiv.org/abs/2612.39018v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Sixth generation networks must deliver high rate data and precise sensing from the same infrastructure. Exploiting the near field NF and the far field FF jointly gives both services an additional degree of freedom, and cell free networks make the regime itself a design choice. Each access point AP sees a user in its FF, but a cluster of phase synchronized APs acts as a virtual extremely large array that places the same user in a cumulative NF. Building on this, we propose a dual cluster integrat",
+    "authors": [
+      "Muhammad Hamza Jehangir",
+      "Nayyab Nazar",
+      "Ahmed Naeem",
+      "Zinat Behdad",
+      "Cicek Cavdar",
+      "Huseyin Arslan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "OC-DOA: Lightweight CNN Framework Using Orthogonal Coefficient Supervision for High-Accuracy Off-grid DOA Estimation",
+    "url": "https://arxiv.org/abs/2612.38975v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Many existing deep learning (DL)-based direction-of-arrival (DOA) methods formulate supervision in the angular domain using discretized spatial spectra or labels, making their output dependent on angular discretization. This results in limited DOA estimation accuracy due to grid error and leads to a complex DL network with a high-dimensional output. To address this issue, this paper proposes a lightweight CNN framework using orthogonal coefficient supervision for high-accuracy off-grid DOA estim",
+    "authors": [
+      "Fengyu Chen",
+      "Haotian Fang",
+      "Aifei Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Amplification and self-oscillation of surface acoustic waves driven by antimagnons",
+    "url": "https://arxiv.org/abs/2612.38968v1",
+    "published_date": "2026-12-23",
+    "source": "arXiv",
+    "summary": "Antimagnons are the negative-energy spin waves of a magnet that spin-orbit torque holds against its field, and the torque sustains them as an incoherent gas. We show that a surface acoustic wave (SAW) turns this gas into a wave-vector-selective and field-tunable source of acoustic gain. The SAW branch crosses the inverted antimagnon dispersion at exactly one wave vector, so the magnetoelastic coupling selects a single antimagnon and creates phonon-antimagnon pairs. For a CoFeB/Pt pad on LiNbO$_3",
+    "authors": [
+      "Hanchen Wang",
+      "Artim L. Bassant",
+      "Sanchar Sharma",
+      "Rembert A. Duine"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "eess.SP",
     "title": "Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas",
     "url": "https://arxiv.org/abs/2612.37705v1",
