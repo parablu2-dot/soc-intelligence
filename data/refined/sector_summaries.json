@@ -1,58 +1,74 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T23:29:53.903812+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T23:39:34.760308+00:00",
   "sectors": {
-    "mobile_ap": {
-      "sector": "Mobile AP",
-      "date": "2026-12-26",
-      "item_count": 1,
-      "generated_at": "2026-12-26T23:29:53.903569+00:00",
-      "content": {
-        "ko": {
-          "executive_summary": "Samsung has commenced mass production of the Exynos 2700 processor with a 33% improvement in AI performance, targeting deployment in the Galaxy S27 smartphone.",
-          "key_facts": [
-            "Exynos 2700 AI performance increased by 33%",
-            "Galaxy S27 planned use"
-          ],
-          "implications": [
-            {
-              "keyword": "AI differentiation",
-              "text": "Samsung's enhanced on-device AI capabilities in flagship models strengthen competitive positioning against competitors in AI-driven smartphone features"
-            }
-          ],
-          "counterpoint": ""
-        },
-        "en": {
-          "executive_summary": "Samsung has commenced mass production of the Exynos 2700 processor with a 33% improvement in AI performance, targeting deployment in the Galaxy S27 smartphone.",
-          "key_facts": [
-            "Exynos 2700 AI performance increased by 33%",
-            "Galaxy S27 planned use"
-          ],
-          "implications": [
-            {
-              "keyword": "AI differentiation",
-              "text": "Samsung's enhanced on-device AI capabilities in flagship models strengthen competitive positioning against competitors in AI-driven smartphone features"
-            }
-          ],
-          "counterpoint": ""
-        }
-      }
-    },
     "hpc_datacenter": {
       "sector": "HPC·Datacenter",
-      "date": "2026-12-26",
-      "item_count": 4,
-      "generated_at": "2026-12-26T23:29:53.903569+00:00",
+      "date": "2026-12-27",
+      "item_count": 11,
+      "generated_at": "2026-12-27T23:39:34.759865+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Intel GPU D270 achieved 2,000 tokens/sec throughput on Qwen4, while semiconductor hiring competition intensified across Intel, Nvidia, and Qualcomm with recruitment at Indian IITs/NITs and aggressive bonuses (W800m average, 24% higher pay, 13x higher bonuses). SK Hynix deployed AI-based recruitment and HBM4E development as talent acquisition strategy, while Anthropic launched its own chip design team hiring.",
+          "key_facts": [
+            "Intel GPU D270: 2,000 tokens/sec on Qwen4 with vLLM, SGLang",
+            "SK Hynix: W800m average production-worker recruitment bonus",
+            "Semiconductor bonuses: 13x higher than other sectors",
+            "Chip roles: 24% higher pay than industry averages",
+            "Intel, Nvidia, Qualcomm: Ramping IIT, NIT graduate hiring",
+            "SK Hynix: Deployed half-day AI interviews for recruitment",
+            "Anthropic: Hiring for proprietary AI chip design team for Claude"
+          ],
+          "implications": [
+            {
+              "keyword": "Talent Competition",
+              "text": "Aggressive compensation packages and AI recruitment tools signal intense competition for semiconductor engineering talent amid HBM/AI chip development requirements"
+            },
+            {
+              "keyword": "India Strategy",
+              "text": "Intel, Nvidia, Qualcomm targeting IIT/NIT talent indicates major semiconductor companies building India-based engineering capacity for chip design and production roles"
+            },
+            {
+              "keyword": "Vertical Integration",
+              "text": "Anthropic's in-house chip design hiring demonstrates AI companies moving beyond pure acquisition to develop proprietary silicon capabilities"
+            }
+          ],
+          "counterpoint": "Korea's W800tr chip bet depends on retaining talent amid salary arbitrage with big tech; SK Hynix and other players risk losing experienced hires to competing sectors despite bonus increases."
+        },
+        "en": {
+          "executive_summary": "Intel GPU D270 achieved 2,000 tokens/sec throughput on Qwen4, while semiconductor hiring competition intensified across Intel, Nvidia, and Qualcomm with recruitment at Indian IITs/NITs and aggressive bonuses (W800m average, 24% higher pay, 13x higher bonuses). SK Hynix deployed AI-based recruitment and HBM4E development as talent acquisition strategy, while Anthropic launched its own chip design team hiring.",
+          "key_facts": [
+            "Intel GPU D270: 2,000 tokens/sec on Qwen4 with vLLM, SGLang",
+            "SK Hynix: W800m average production-worker recruitment bonus",
+            "Semiconductor bonuses: 13x higher than other sectors",
+            "Chip roles: 24% higher pay than industry averages",
+            "Intel, Nvidia, Qualcomm: Ramping IIT, NIT graduate hiring",
+            "SK Hynix: Deployed half-day AI interviews for recruitment",
+            "Anthropic: Hiring for proprietary AI chip design team for Claude"
+          ],
+          "implications": [
+            {
+              "keyword": "Talent Competition",
+              "text": "Aggressive compensation packages and AI recruitment tools signal intense competition for semiconductor engineering talent amid HBM/AI chip development requirements"
+            },
+            {
+              "keyword": "India Strategy",
+              "text": "Intel, Nvidia, Qualcomm targeting IIT/NIT talent indicates major semiconductor companies building India-based engineering capacity for chip design and production roles"
+            },
+            {
+              "keyword": "Vertical Integration",
+              "text": "Anthropic's in-house chip design hiring demonstrates AI companies moving beyond pure acquisition to develop proprietary silicon capabilities"
+            }
+          ],
+          "counterpoint": "Korea's W800tr chip bet depends on retaining talent amid salary arbitrage with big tech; SK Hynix and other players risk losing experienced hires to competing sectors despite bonus increases."
+        }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-26",
-      "item_count": 4,
-      "generated_at": "2026-12-26T23:29:53.903569+00:00",
+      "date": "2026-12-27",
+      "item_count": 8,
+      "generated_at": "2026-12-27T23:39:34.759865+00:00",
       "content": {
         "ko": {},
         "en": {}
@@ -60,9 +76,9 @@
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-26",
-      "item_count": 1,
-      "generated_at": "2026-12-26T23:29:53.903569+00:00",
+      "date": "2026-12-27",
+      "item_count": 16,
+      "generated_at": "2026-12-27T23:39:34.759865+00:00",
       "content": {
         "ko": {},
         "en": {}
@@ -70,9 +86,9 @@
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-26",
-      "item_count": 7,
-      "generated_at": "2026-12-26T23:29:53.903569+00:00",
+      "date": "2026-12-27",
+      "item_count": 8,
+      "generated_at": "2026-12-27T23:39:34.759865+00:00",
       "content": {
         "ko": {},
         "en": {}
