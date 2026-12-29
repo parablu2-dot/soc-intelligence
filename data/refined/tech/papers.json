@@ -2,6 +2,187 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy",
+    "url": "https://arxiv.org/abs/2612.41862v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Large-scale magnetic electronic-structure calculations require accurate, efficient first-principles Hamiltonian representations. Neural Hamiltonians constrained only by joint spin--lattice rotations do not guarantee independent spin-rotation equivariance without spin--orbit coupling (SOC), while multi-zeta bases yield wide spectra and ill-conditioned overlaps slowing linear-scaling solvers. Here we introduce DeePTB-Spin to learn compact Hamiltonians across this symmetry hierarchy. Its nonrelativ",
+    "authors": [
+      "Tao Xia",
+      "Jijie Zou",
+      "Qiangqiang Gu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "$β$-Ga$_2$O$_3$ Electronics for Radiation-Exposed Satellites",
+    "url": "https://arxiv.org/abs/2612.41859v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "$β$-Ga$_2$O$_3$ is attracting interest in spacecraft electronics because its ultrawide bandgap, high projected critical field, melt-grown native substrates, and intrinsic solar-blind response promise compact high-voltage power devices and filter-free ultraviolet detectors. Radiation tolerance, however, is frequently inferred from isolated material or device results. This review connects orbital radiation environments to defect physics, device degradation, and qualification decisions for $β$-Ga$_",
+    "authors": [
+      "Imteaz Rahaman",
+      "Botong Li",
+      "Sherry J. Yennello",
+      "Michael A. Scarpulla",
+      "Kai Fu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Improved SOCP Relaxation for SRI-Unknown Emitter Localization Using a Moving Receiver",
+    "url": "https://arxiv.org/abs/2612.41827v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Employing a single moving receiver for emitter localization offers numerous advantages, including low cost, ease of implementation, and elimination of clock synchronization. A novel localization method is proposed for a stationary emitter with an unknown Signal Repetition Interval (SRI). We first construct a localization model based on time-of-arrival, taking into account potential missed detections, and then derive the Cramer-Rao Lower Bound. Given that the established model is non-convex, we r",
+    "authors": [
+      "Sining Liu",
+      "Yaxing Yu",
+      "Jiayi Zhao",
+      "Zhiguo Shi",
+      "Guisheng Liao"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Reconfigurable Keccak Implementation in 65nm for Post-Quantum Applications",
+    "url": "https://arxiv.org/abs/2612.41766v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "As Post-Quantum Cryptography (PQC) is now being widely deployed to counter quantum threats, its computational complexity poses significant challenges for efficient hardware implementation, especially for resource-constrained edge platforms. Cryptographic hashing, particularly SHA-3 and SHAKE, based on the Keccak-f[1600] permutation, is a key component of most PQC schemes and contributes significantly to area, power consumption, and execution cycles. To address this bottleneck, we propose a high-",
+    "authors": [
+      "Vishnu Padmakumar",
+      "Abhinava De",
+      "Debayan Das"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "NEGF Method for Transport in Devices with Superconducting Elements",
+    "url": "https://arxiv.org/abs/2612.41751v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "The non-equilibrium Green's function (NEGF) technique has cemented itself as a staple for nanoscale device modeling, from fundamental device physics to applied engineering. Interestingly, the same basic framework can be used even for devices that incorporate superconducting elements. Such devices are currently a very active area of research, especially those involving topological superconductivity and possible Majorana modes. This tutorial provides an introduction to the non-trivial extensions n",
+    "authors": [
+      "Bhaskaran Muralidharan",
+      "Supiryo Datta"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Cross-Channel Resource Sharing for Diffusion LLM Inference on GPU-PNM Systems",
+    "url": "https://arxiv.org/abs/2612.41744v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Diffusion large language models (dLLMs) process varying numbers of tokens across denoising steps and requests, shifting batched GEMM and per-request attention between compute- and memory-intensive regimes. This creates an opportunity to exploit the GPU's substantial compute capacity and the high internal memory bandwidth of processing-near-memory (PNM). However, conventional PNM binds compute to memory banks or channels. Prior systems therefore either separate GPU access and PNM computation by c",
+    "authors": [
+      "Tenghao Zhao",
+      "Linye Wei",
+      "Weikai Xu",
+      "Yunhe Wang",
+      "Meng Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Continuous-Depth Neural ODE Modeling for Single-Detector Arrival-Time Estimation in TOF-PET",
+    "url": "https://arxiv.org/abs/2612.41657v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Accurate detector-level timestamp estimation is important for improving timing performance in time-of-flight positron emission tomography (TOF-PET). Existing learning-based timing methods mainly rely on discrete-depth architectures. In this work, we investigate continuous-depth representation learning for single-detector gamma arrival-time estimation by applying Neural Ordinary Differential Equations (Neural ODEs) to digitized PET detector waveforms. The resulting PET-ODENet combines convolution",
+    "authors": [
+      "Fan Wu",
+      "Michiel Wessels",
+      "Yulong Yang",
+      "Michael Bondin",
+      "Johannes Breuer",
+      "Martin Judenhofer",
+      "Kookjin Lee",
+      "Amit Chakraborty"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Eliminating the Nuclear Spin Bath in Si/SiGe Quantum Well Heterostructures",
+    "url": "https://arxiv.org/abs/2612.41634v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "The hyperfine interaction with nuclear spins in the host heterostructure is a major source of decoherence for electron spin qubits in silicon (Si) quantum wells (QWs). Although the use of $^{28}$Si suppresses this interaction within the QW, the electron wavefunction leaks into the silicon-germanium (SiGe) barriers, where $^{29}$Si and $^{73}$Ge nuclear spins persist. Eliminating the nuclear spin bath therefore requires the isotopic purification of both Si and Ge. Herein, this work demonstrates t",
+    "authors": [
+      "Patrick Daoust",
+      "Sebastian Koelling",
+      "Nicolas Rotaru",
+      "Anthony Nomezine",
+      "Mst Umma Sumaia Akter Meem",
+      "Étienne Vaillancourt",
+      "Yuji Yamamoto",
+      "Oussama Moutanabbir"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.RO",
+    "title": "SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving",
+    "url": "https://arxiv.org/abs/2612.41626v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Control algorithms for autonomous vehicles are often designed assuming instantaneous computation, while processor architectures are typically evaluated on generic workloads. When a controller runs on constrained embedded hardware, the computation time may exceed the sampling period, causing deadline misses that degrade performance and can compromise safety. We present a co-simulation framework that couples SHARC (Simulator for Hardware Architecture and Real-time Control) with the CARLA driving s",
+    "authors": [
+      "Yasin Sonmez",
+      "Shengmin Liu",
+      "Tyler Brady",
+      "Yash Mathur",
+      "Malavikha Sudarshan",
+      "Murat Arcak"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "A First-Principles-Informed Kinetic and Thermodynamic Framework for Atmospheric-Pressure MOVPE of In$x$Ga${1-x}$N",
+    "url": "https://arxiv.org/abs/2612.41625v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "We combine hybrid-functional thermochemistry, kinetic modeling, and thermodynamics to study atmospheric-pressure (100 kPa) metal-organic vapor phase epitaxy (MOVPE) of coherent In$_x$Ga$_{1-x}$N superlattices with $x<0.25$. We distinguish calculated energetics from fitted growth parameters and model assumptions. Within the ideal-gas and bimolecular loss models tested, neither reversible In dimerization nor second-order condensation can explain the apparent 78-90 percent reduction in In incorpora",
+    "authors": [
+      "Masataka Imura",
+      "Yuichi Ota"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+    "url": "https://arxiv.org/abs/2612.41603v1",
+    "published_date": "2026-12-25",
+    "source": "arXiv",
+    "summary": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time",
+    "authors": [
+      "Ayush Vyas",
+      "Sagar Tamang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "eess.SP",
     "title": "Joint Detection and Localization of Moving Targets in Scalable Cell-Free Massive MIMO-OFDM ISAC",
     "url": "https://arxiv.org/abs/2612.41337v1",
@@ -432,6 +613,37 @@
       "Ahmet Emin Yetkin",
       "Huang Zijun",
       "Li Jinxi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.NI",
+    "title": "RAN/Edge-AI Shared Silicon: PHY Co-Design for the 6G O-RAN AAL",
+    "url": "https://arxiv.org/abs/2612.41597v1",
+    "published_date": "2026-12-24",
+    "source": "arXiv",
+    "summary": "Sharing base-station silicon between radio processing and edge inference requires more than fast kernels. Accelerator completion, resource availability and decision validity impose distinct timing constraints. We study the information an acceleration interface should provide when a receiver lends a core to an inference task. Our analysis combines measurements across five receiver partitions on three testbeds with processor simulations. After decoder offload, the host spent almost as long prepari",
+    "authors": [
+      "Hao Xu",
+      "Raymond Knopp",
+      "Luhan Wang",
+      "Chih-Lin I"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Energy-preserving material couplings for elastic waves in polycrystalline media",
+    "url": "https://arxiv.org/abs/2612.41505v1",
+    "published_date": "2026-12-24",
+    "source": "arXiv",
+    "summary": "Ultrasonic waves lose amplitude in a polycrystal because stiffness changes from grain to grain. Simulating this loss, called attenuation, requires a method that does not create energy at grain boundaries. Staggered grids store stress components at different points, so updating one stress can require strain rates from a neighboring grain. The conventional rule for linking these points, or coupling, uses only the local stiffness. Neighboring grains then act on each other through different values, ",
+    "authors": [
+      "Nathan A. Leo",
+      "Ricardo A. Lebensohn",
+      "Christopher M. Kube"
     ]
   },
   {

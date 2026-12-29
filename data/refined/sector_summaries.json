@@ -1,84 +1,164 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T23:39:34.760308+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T02:57:52.742721+00:00",
   "sectors": {
-    "hpc_datacenter": {
-      "sector": "HPC·Datacenter",
-      "date": "2026-12-27",
-      "item_count": 11,
-      "generated_at": "2026-12-27T23:39:34.759865+00:00",
+    "mobile_ap": {
+      "sector": "Mobile AP",
+      "date": "2026-12-29",
+      "item_count": 1,
+      "generated_at": "2026-12-29T02:57:52.742218+00:00",
       "content": {
         "ko": {
-          "executive_summary": "Intel GPU D270 achieved 2,000 tokens/sec throughput on Qwen4, while semiconductor hiring competition intensified across Intel, Nvidia, and Qualcomm with recruitment at Indian IITs/NITs and aggressive bonuses (W800m average, 24% higher pay, 13x higher bonuses). SK Hynix deployed AI-based recruitment and HBM4E development as talent acquisition strategy, while Anthropic launched its own chip design team hiring.",
+          "executive_summary": "스마트폰 칩셋 시장이 2026년 20% 감소할 것으로 예상되면서 미디어텍, 퀄컴, 애플, 삼성이 성장 전략을 수정하고 있다.",
           "key_facts": [
-            "Intel GPU D270: 2,000 tokens/sec on Qwen4 with vLLM, SGLang",
-            "SK Hynix: W800m average production-worker recruitment bonus",
-            "Semiconductor bonuses: 13x higher than other sectors",
-            "Chip roles: 24% higher pay than industry averages",
-            "Intel, Nvidia, Qualcomm: Ramping IIT, NIT graduate hiring",
-            "SK Hynix: Deployed half-day AI interviews for recruitment",
-            "Anthropic: Hiring for proprietary AI chip design team for Claude"
+            "2026년 스마트폰 칩셋 시장 20% 하락 예상"
           ],
           "implications": [
             {
-              "keyword": "Talent Competition",
-              "text": "Aggressive compensation packages and AI recruitment tools signal intense competition for semiconductor engineering talent amid HBM/AI chip development requirements"
-            },
-            {
-              "keyword": "India Strategy",
-              "text": "Intel, Nvidia, Qualcomm targeting IIT/NIT talent indicates major semiconductor companies building India-based engineering capacity for chip design and production roles"
-            },
-            {
-              "keyword": "Vertical Integration",
-              "text": "Anthropic's in-house chip design hiring demonstrates AI companies moving beyond pure acquisition to develop proprietary silicon capabilities"
+              "keyword": "전략 재편",
+              "text": "주요 칩셋 공급업체들이 시장 위축에 대응하기 위해 성장 전략을 개편 중"
             }
           ],
-          "counterpoint": "Korea's W800tr chip bet depends on retaining talent amid salary arbitrage with big tech; SK Hynix and other players risk losing experienced hires to competing sectors despite bonus increases."
+          "counterpoint": ""
         },
         "en": {
-          "executive_summary": "Intel GPU D270 achieved 2,000 tokens/sec throughput on Qwen4, while semiconductor hiring competition intensified across Intel, Nvidia, and Qualcomm with recruitment at Indian IITs/NITs and aggressive bonuses (W800m average, 24% higher pay, 13x higher bonuses). SK Hynix deployed AI-based recruitment and HBM4E development as talent acquisition strategy, while Anthropic launched its own chip design team hiring.",
+          "executive_summary": "The smartphone chipset market is expected to decline 20% in 2026, prompting MediaTek, Qualcomm, Apple, and Samsung to revise their growth strategies.",
           "key_facts": [
-            "Intel GPU D270: 2,000 tokens/sec on Qwen4 with vLLM, SGLang",
-            "SK Hynix: W800m average production-worker recruitment bonus",
-            "Semiconductor bonuses: 13x higher than other sectors",
-            "Chip roles: 24% higher pay than industry averages",
-            "Intel, Nvidia, Qualcomm: Ramping IIT, NIT graduate hiring",
-            "SK Hynix: Deployed half-day AI interviews for recruitment",
-            "Anthropic: Hiring for proprietary AI chip design team for Claude"
+            "Smartphone chipset market expected to decline 20% in 2026"
           ],
           "implications": [
             {
-              "keyword": "Talent Competition",
-              "text": "Aggressive compensation packages and AI recruitment tools signal intense competition for semiconductor engineering talent amid HBM/AI chip development requirements"
-            },
-            {
-              "keyword": "India Strategy",
-              "text": "Intel, Nvidia, Qualcomm targeting IIT/NIT talent indicates major semiconductor companies building India-based engineering capacity for chip design and production roles"
-            },
-            {
-              "keyword": "Vertical Integration",
-              "text": "Anthropic's in-house chip design hiring demonstrates AI companies moving beyond pure acquisition to develop proprietary silicon capabilities"
+              "keyword": "Strategic restructuring",
+              "text": "Major chipset suppliers are revising growth strategies in response to market contraction"
             }
           ],
-          "counterpoint": "Korea's W800tr chip bet depends on retaining talent amid salary arbitrage with big tech; SK Hynix and other players risk losing experienced hires to competing sectors despite bonus increases."
+          "counterpoint": ""
+        }
+      }
+    },
+    "hpc_datacenter": {
+      "sector": "HPC·Datacenter",
+      "date": "2026-12-29",
+      "item_count": 14,
+      "generated_at": "2026-12-29T02:57:52.742218+00:00",
+      "content": {
+        "ko": {
+          "executive_summary": "AI 메모리 수요 증가에 따라 삼성이 2026년 DRAM 시장 38% 점유율로 주도권을 유지할 것으로 전망되며, 인력 경쟁이 가열되고 있다. 테슬라는 Terafab 칩 개발을 위해 삼성 엔지니어들을 연봉 100만 달러 이상의 고액 조건으로 모집 중이고, 인텔과 엔비디아는 인도 최상위 공대에서 적극 채용하고 있다.",
+          "key_facts": [
+            "삼성 2026년 DRAM 시장 점유율 38%",
+            "테슬라 Terafab 프로젝트를 위한 삼성 칩 엔지니어 채용 (연봉 100만 달러 이상)",
+            "2027년 HBM 수요 중 엔비디아 점유율 50% 이하로 하락 예상",
+            "HBM4E 대량 생산 개시",
+            "2027년 반도체 산업 AI 제조 슈퍼사이클 예상",
+            "180명 신입 채용 및 17명 엔지니어 관련 2026년 인력 경쟁 소식",
+            "네덜란드 €150M 투자로 글로벌 남반부 칩 인력 확충",
+            "중국 과학기술 거대 기업들의 미국 AI·반도체 인재 수급 경쟁 심화"
+          ],
+          "implications": [
+            {
+              "keyword": "인력 전쟁",
+              "text": "테슬라의 초고액 조건 채용, 인도 주요 공대 집중 모집, 중국 기업의 미국 인재 영입으로 글로벌 반도체 인력 쟁탈 심화"
+            },
+            {
+              "keyword": "메모리 시장 재편",
+              "text": "AI 메모리 수요로 삼성 DRAM 주도권 강화, HBM4E 양산 개시로 고급 메모리 공급 확대"
+            },
+            {
+              "keyword": "기술 인재 보유 전략",
+              "text": "SK하이닉스의 기술전문가 제도 및 협력사 인재 확보 지원 프로그램이 경쟁 대응 차원의 중요한 전략"
+            },
+            {
+              "keyword": "지역별 인력 개발",
+              "text": "인도 IIT·NIT 등 상위 공대 캠퍼스 채용 확대, 네덜란드의 글로벌 남반부 투자로 지역 인력 생태계 조성"
+            }
+          ],
+          "counterpoint": "일부 AI 칩 수요 선별 현상으로 엔비디아의 HBM 점유율 50% 이하 하락은 단순 점유율 하락 측면이 아닌 HBM 시장 전체 성장의 신호일 수 있음"
+        },
+        "en": {
+          "executive_summary": "Samsung is projected to maintain market leadership with 38% DRAM market share in 2026 amid rising AI memory demand, while talent competition intensifies. Tesla is recruiting Samsung engineers for its Terafab chip development at compensation exceeding $1 million annually, and Intel and Nvidia are actively hiring from India's top engineering colleges.",
+          "key_facts": [
+            "Samsung 2026 DRAM market share: 38%",
+            "Tesla recruiting Samsung chip engineers for Terafab project (compensation over $1 million annually)",
+            "Nvidia HBM market share expected to fall below 50% in 2027",
+            "HBM4E mass production initiated",
+            "AI manufacturing supercycle anticipated in semiconductor industry in 2027",
+            "News of talent competition in 2026: 180 new hires and 17 engineers",
+            "€150 million investment in Netherlands to expand chip workforce in Global South",
+            "Chinese technology giants intensifying competition for US AI and semiconductor talent"
+          ],
+          "implications": [
+            {
+              "keyword": "Talent war",
+              "text": "Tesla's ultra-high compensation hiring, intensive recruitment from top Indian engineering colleges, and Chinese companies recruiting US talent intensifying global semiconductor talent competition"
+            },
+            {
+              "keyword": "Memory market restructuring",
+              "text": "Samsung DRAM leadership strengthened by AI memory demand, HBM4E mass production expansion of advanced memory supply"
+            },
+            {
+              "keyword": "Technical talent retention strategy",
+              "text": "SK Hynix's technical specialist program and partner talent acquisition support programs are important competitive response strategies"
+            },
+            {
+              "keyword": "Regional workforce development",
+              "text": "Expanded campus recruitment from India's IIT, NIT and other top engineering colleges; Netherlands investment in Global South creating regional talent ecosystems"
+            }
+          ],
+          "counterpoint": "Some selective AI chip demand may mean Nvidia's HBM market share falling below 50% signals overall HBM market growth rather than simple share decline"
         }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-27",
-      "item_count": 8,
-      "generated_at": "2026-12-27T23:39:34.759865+00:00",
+      "date": "2026-12-29",
+      "item_count": 5,
+      "generated_at": "2026-12-29T02:57:52.742218+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "2027년 글로벌 칩 매출이 사상 최고 2.9조 달러에 도달할 것으로 예상되며, OpenAI의 Jalapeño AI 칩이 제3자 판매 검토 중이다. 인도 반도체 설계 회사들도 성장 기회를 모색하고 있다.",
+          "key_facts": [
+            "2027년 글로벌 칩 매출 2.9조 달러(IDC 예측)",
+            "OpenAI Jalapeño AI 칩 제3자 판매 검토 중",
+            "Amazon AI 붐 추가 수익 창출 경로 발굴"
+          ],
+          "implications": [
+            {
+              "keyword": "커스텀 AI 칩 생태계",
+              "text": "OpenAI 같은 소프트웨어 기업의 칩셋 판매 진출로 비전통 플레이어들의 AI 칩 시장 참여 확대"
+            },
+            {
+              "keyword": "인도 반도체 설계",
+              "text": "인도 상위 10개 반도체 설계 회사들이 2027년 성장 기회 창출 중"
+            }
+          ],
+          "counterpoint": "재무·기술 세부 정보 부족으로 OpenAI 칩 판매 사업화 가능성 평가 난제"
+        },
+        "en": {
+          "executive_summary": "Global chip revenue is projected to reach an all-time high of $2.9 trillion in 2027, with OpenAI's Jalapeño AI chip under review for third-party sales. Indian semiconductor design companies are also exploring growth opportunities.",
+          "key_facts": [
+            "Global chip revenue projected at $2.9 trillion in 2027 (IDC forecast)",
+            "OpenAI Jalapeño AI chip under review for third-party sales",
+            "Amazon exploring additional revenue streams from AI boom"
+          ],
+          "implications": [
+            {
+              "keyword": "Custom AI chip ecosystem",
+              "text": "Entry of non-traditional players like OpenAI into chipset sales expanding AI chip market participation"
+            },
+            {
+              "keyword": "Indian semiconductor design",
+              "text": "Top 10 Indian semiconductor design companies creating growth opportunities in 2027"
+            }
+          ],
+          "counterpoint": "Lack of detailed financial and technical information makes it difficult to assess the viability of OpenAI's chip sales commercialization"
+        }
       }
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-27",
-      "item_count": 16,
-      "generated_at": "2026-12-27T23:39:34.759865+00:00",
+      "date": "2026-12-29",
+      "item_count": 17,
+      "generated_at": "2026-12-29T02:57:52.742218+00:00",
       "content": {
         "ko": {},
         "en": {}
@@ -86,9 +166,9 @@
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-27",
-      "item_count": 8,
-      "generated_at": "2026-12-27T23:39:34.759865+00:00",
+      "date": "2026-12-29",
+      "item_count": 9,
+      "generated_at": "2026-12-29T02:57:52.742218+00:00",
       "content": {
         "ko": {},
         "en": {}

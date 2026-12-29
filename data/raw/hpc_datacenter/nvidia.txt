@@ -12,7 +12,7 @@
 	<atom:link href="https://blogs.nvidia.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://blogs.nvidia.com/</link>
 	<description></description>
-	<lastBuildDate>Thu, 17 Dec 2026 17:04:25 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 15:46:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -319,7 +319,10 @@
 <h3><b>Keep Agents Learning on the Job </b></h3>
 <p><span style="font-weight: 400">An employee doesn’t stop learning after onboarding. They get feedback on their work, coaching on mistakes and new context as the business changes, and they continue to improve based on these to stay relevant and skillful. </span></p>
 <p><span style="font-weight: 400"><a target="_blank" href="https://www.nvidia.com/en-us/glossary/ai-agents/">Agents</a> need the same, and the pace matters. Business needs shift and better models arrive every few months, so a model tuned once can drift from the work it was built for. The longer it goes without an update, the wider the gap grows.</span></p>
-<p><a target="_blank" href="https://shopify.engineering/open-model-task-experts"><span style="font-weight: 400">Shopify</span></a><span style="font-weight: 400"> builds that habit into Sidekick, its AI commerce assistant, which treats specialization as an ongoing process. Each night, it reviews a sample of Sidekick’s production GraphQL conversations, turns failures and human corrections into training examples, and tests the next Nemotron checkpoint against the same quality standard. Across six rounds of post-training, the Nemotron-based model’s task score (accuracy) rose from about 37 to over 74, above the frontier model’s 73 and the inference cost was reduced by 90%.</span></p>
+<p><a target="_blank" href="https://shopify.engineering/open-model-task-experts"><span style="font-weight: 400">Shopify</span></a><span style="font-weight: 400"> AI commerce assistant Sidekick helps merchants improve their online stores. Sidekick hands some tasks to specialized agents, including one that turns merchant requests into GraphQL queries. Each night, Shopify&#8217;s quality judge scores a sample of the agent&#8217;s production conversations. Failures are repaired, anonymized, and added as training examples, and the next Nemotron checkpoint is tested against the same standard. In <a data-outlook-id="2b33808b-f6bb-46a7-a6f6-14099b4d1eb1" target="_blank" href="https://shopify.engineering/open-model-task-experts" title="Original URL:
+https://shopify.engineering/open-model-task-experts
+
+Click to follow link.">Shopify’s tests</a>, across six rounds of post-training, the model&#8217;s score on that judge rose from about 37 to over 74, above the frontier model&#8217;s 73. On that work, the model responded 7x faster and cost about 90% less to serve than the frontier model.</span></p>
 <p><span style="font-weight: 400">In </span><span style="font-weight: 400">CrowdStrike’s</span> <a target="_blank" href="https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-best-offense-builds-best-defense/#the-loop-that-makes-it-work"><span style="font-weight: 400">SafeMind workflows, </span></a><span style="font-weight: 400">described earlier</span><span style="font-weight: 400">, whenever the defensive agent stops a simulated attack, SafeMind adds the new detections to its test environment. The next round tests whether the updated defenses still hold, and the cycle repeats as SafeMind validates new detections for continuous improvements.</span></p>
 <p><span style="font-weight: 400">Companies that see consistently improving results share the same four practices:</span></p>
 <ul>
