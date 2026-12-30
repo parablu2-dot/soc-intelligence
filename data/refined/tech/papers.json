@@ -2,6 +2,416 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.CR",
+    "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
+    "url": "https://arxiv.org/abs/2612.45368v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle. The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside. In this paper, we show how this ambiguity can, and in practice does, lead to security vulnerabilities in the TDISP lifecycle. We first observe that public TDISP implementations split lifecycle state and",
+    "authors": [
+      "Abishek Thirunavukkarasu",
+      "Quinn Burke",
+      "Aruna Jayasena"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Minimum-FIFO Scheduling and Shared Twiddle Generation in MDC NTTs",
+    "url": "https://arxiv.org/abs/2612.45286v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "A pipelined number theoretic transform (NTT) can meet the same input and output specifications with several schedules that use the minimum internal FIFO storage. These schedules can differ in how many twiddles they require per cycle. In an eight-path, $2^{17}$-point NTT with bit-reversed input and output, the last four stages can require as few as 8 twiddle streams in total or as many as 16. We present a scheduling algorithm for radix-2 multipath delay commutator (MDC) NTTs that maximizes twiddl",
+    "authors": [
+      "Yunjie Li",
+      "Jianfei Wang",
+      "Chen Yang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.supr-con",
+    "title": "Multiscale First-Principles Framework for Superconductivity at Finite Temperature",
+    "url": "https://arxiv.org/abs/2612.45240v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Predictive simulations of superconducting heterostructures require reconciling mesoscopic length scales and sub-meV energy resolution with an atomistic description of interfacial electronic structure. Here, we develop a scalable first-principles framework for finite-temperature superconductivity that exploits the exponential localization of Wannier functions to integrate density-functional theory, pairing interactions coarse-grained from Migdal-Eliashberg theory, self-consistent Bogoliubov-de Ge",
+    "authors": [
+      "Mitra Dowlatabadi",
+      "Nicolas Baù",
+      "Junfeng Qiao",
+      "Andrea Ferretti",
+      "Nicola Marzari",
+      "Antimo Marrazzo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.ET",
+    "title": "A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization",
+    "url": "https://arxiv.org/abs/2612.45233v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Physical optimizers specialize hardware around an energy model, yet the dominant Ising substrates expose only binary spins. In a one-hot encoding, each categorical variable must be rebuilt from several spins and held together by penalty couplings. The machine must repair violations of the encoding while it searches. We propose a CMOS-compatible analog Potts dynamical system whose physical state is natively categorical. A reconfigurable array of winner-take-all (WTA) channels implements the categ",
+    "authors": [
+      "Zhi Huang",
+      "Tianchen Wang",
+      "Hui Wu",
+      "Michael Huang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Noise-OFDM: Estimation and Detection for Noise-Based Communication over Frequency-Selective Channels",
+    "url": "https://arxiv.org/abs/2612.45230v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Noise-based communication conveys bits through the variance of noise waveforms and suits low-power IoT links. Over a frequency-selective channel, the received power is a mixture of the powers of several transmitted symbols, which complicates channel estimation and detection. This paper proposes noise-OFDM: a cyclic prefix (CP) and a DFT turn the memory channel into parallel flat subcarriers whose outputs are independent Gaussian variables with bit-dependent variance. We derive the exact separabl",
+    "authors": [
+      "Hadi Zayyani",
+      "Nargess Sadeghzadeh-Nokhodberiz",
+      "Felipe A. P. de Figueiredo",
+      "Rausley A. A. de Souza",
+      "Fatma S. Alrayes",
+      "Muhammad Attique Khan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Precursor elastic softening and electrostrictive coupling in cubic BaTiO$_3$",
+    "url": "https://arxiv.org/abs/2612.44932v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Precursor elastic softening associated with the ferroelectric phase transition in a single crystal of BaTiO$_3$ was investigated using resonant ultrasound spectroscopy at 434-1248 K. By extending the measurements to high temperatures, linear backgrounds were experimentally established for all three independent elastic constants of cubic BaTiO$_3$; hence, the magnitude of precursor softening could be quantified. All elastic constants exhibit similar degrees of relative softening below a common on",
+    "authors": [
+      "Kanta Adachi",
+      "Seiji Sakaguchi",
+      "Nobutomo Nakamura"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Vernier: Microbenchmark-Driven Calibration for Coupled GPU Timing-Power Simulators",
+    "url": "https://arxiv.org/abs/2612.44891v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "GPU simulators calibrated against aggregate application totals can hide opposing timing errors, misorder memory-access energies, and select inefficient operating points. Because microarchitectural subsystems are tightly coupled, revising one mechanism can also trigger hours of full-suite regression testing. We present Vernier, a microbenchmark-driven framework that calibrates coupled timing and power simulators without fitting applications. Paired microbenchmarks isolate timing mechanisms via in",
+    "authors": [
+      "Yunxiang He",
+      "Quanyu Chen",
+      "Xin Lou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Continuous Relaxation of Trimmed-$\\ell_1$ Shrinkage Operator: Algorithmic Computation, Theoretical Analysis, and Simulation Studies",
+    "url": "https://arxiv.org/abs/2612.44867v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "The trimmed-$\\ell_{1}$ penalty has a notable property that the sparsity level can be prescribed directly by limiting the number of non-penalized components in the estimate explicitly. While this penalty is known to yield reduction of estimation biases and improvements of variable selection performance at the same time, its associated shrinkage (proximity) operator is ``discontinuous'', which may cause instability when employed in splitting algorithms. This article studies its continuous relaxati",
+    "authors": [
+      "Taiki Okuda",
+      "Kyohei Suzuki",
+      "Masahiro Yukawa"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Orrery: Structure-Aware Sparse Emulation with a Zero-FP64 Tensor Core Datapath",
+    "url": "https://arxiv.org/abs/2612.44817v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Scientific sparse matrix multiplication requires IEEE-754 double precision (FP64) accuracy, whereas consumer and inference graphics processing units (GPUs) provide 1:64 native FP64 throughput or omit FP64 pipelines altogether. Dense Chinese Remainder Theorem (CRT)-based Ozaki-II libraries recover FP64 on 8-bit signed integer (INT8) Tensor Cores, yet they materialize dense workspaces on sparse matrices and rely on native FP64 hardware for scaling and reconstruction. We present Orrery, a structure",
+    "authors": [
+      "Yunxiang He",
+      "Quanyu Chen",
+      "Xin Lou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+    "url": "https://arxiv.org/abs/2612.44744v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Predicting metal-containing interfaces, such as high-$k$/metal-gate (HKMG) stacks, accurately requires HSE06 calculations at the scale of $\\sim 10^3$ atoms. For this, the density matrix must be obtained at a lower cost than diagonalization (which grows as the cube of the number of atoms) by a method that also works for metals, and the HSE06 exchange matrix must be built with linear scaling. Using an agent based on a large language model, and without any human reading the code, we developed Vibe-",
+    "authors": [
+      "Atsushi Takigawa",
+      "Akihide Hayashi",
+      "Iori Kurata"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Performance Analysis for LDPC-Coded Communication Systems: When is AFDM better than OFDM?",
+    "url": "https://arxiv.org/abs/2612.44704v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Although affine frequency division multiplexing (AFDM) can outperform orthogonal frequency division multiplexing (OFDM) in uncoded systems over doubly dispersive channels, the conditions under which such advantages persist in channel-coded systems remain insufficiently understood. This paper develops a distribution-based framework for evaluating low-density parity-check (LDPC)-coded AFDM and OFDM using binary phase-shift keying and max-log soft-output detection. By orthogonally decomposing the r",
+    "authors": [
+      "Shuntian Tang",
+      "Zesong Fei",
+      "Xinyi Wang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+    "url": "https://arxiv.org/abs/2612.44678v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains achieved by current low-complexity predictors are limited by error propagation, requiring frequent p",
+    "authors": [
+      "Bruno De Filippo",
+      "Carla Amatetti",
+      "Alessandro Vanelli-Coralli"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+    "url": "https://arxiv.org/abs/2612.44665v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. Trained on 1,103 measurements of lithium electrolytes, the cascade and a single-stage baseline with t",
+    "authors": [
+      "Igor Gabriel Ito Iwakiri",
+      "Rafael Bessa Loureiro",
+      "Nuno M. Delgado",
+      "Erick Giovani Sperandio Nascimento",
+      "Idelfonso B. R. Nogueira"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SliceForge: ILP-Based Slice-Granular Multiplier Synthesis for FPGAs",
+    "url": "https://arxiv.org/abs/2612.44618v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "FPGA soft multipliers are typically synthesised by compressor-tree optimisers that minimise look-up tables (LUTs), although devices allocate logic in slices, each coupling its LUT sites to one carry chain and a fixed output budget. On a Virtex-7 device, two 4x4 multipliers with identical LUT counts occupy 6 and 3 slices. We present SliceForge, which uses the slice as both its cost unit and the basis of its arithmetic library. From an exact slice model, it derives a library of SliceTiles, solves ",
+    "authors": [
+      "Shangshang Yao",
+      "Ruoxi Wang",
+      "Kunlong Li",
+      "Huidong Ji",
+      "Zuoning Chen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
+    "url": "https://arxiv.org/abs/2612.44573v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Recent years have witnessed a surge of research on the structure, property and performance engineering of two-dimensional (2D) materials by ion irradiation. Compared to the 3D counterparts, 2D systems exhibit drastically different and even counter-intuitive irradiation response, and an atomic insight into the ion bombardment and defect formation is essential. In this work, we develop a theoretical framework I2DM for simulating ion irradiation on two-dimensional (2D) materials using Monte Carlo (",
+    "authors": [
+      "Tianzhao Li",
+      "Wenjin Gao",
+      "Guoxiang Zhi",
+      "Shuwei Zhai",
+      "Jiahua Xu",
+      "Ling Zhang",
+      "Weijuan Hu",
+      "Biyu Song",
+      "Shuoke Xu",
+      "Miao Zhou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "ASIM: An atomic-scale simulation framework for ion irradiation on multi-dimensional materials",
+    "url": "https://arxiv.org/abs/2612.44565v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "As ion irradiation techniques have increasingly extended from three-dimensional (3D) bulk targets to low-dimensional nanomaterials, there is a growing need for developing an efficient tool capable of simulating ion irradiation for materials of different dimensionalities. Here, we present a general framework ASIM (Atomic-scale Simulation on Ion Irradiation of Matter) to achieve full-cascade ion irradiation simulations of multi-dimensional systems, ranging from micrometer-scale 3D bulk to nanoscal",
+    "authors": [
+      "Ke Xu",
+      "Wenjin Gao",
+      "Guang-Hong Lu",
+      "Miao Zhou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference",
+    "url": "https://arxiv.org/abs/2612.44512v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "On-device large language model (LLM) inference enables low-latency and privacy-preserving computation but faces challenges from limited memory capacity and bandwidth. While quantization can fit a model into limited memory, it degrades accuracy at low bit widths. To recover the loss, existing compensation methods keep residuals alongside the quantized weights or fetch them from the host memory of a discrete-GPU system during single-token decoding, but neither suits an edge device with scarce, uni",
+    "authors": [
+      "Seong Hoon Seo",
+      "Donghyun Lee",
+      "Geonha Lee",
+      "Hojoon Kim",
+      "Yeonhong Park",
+      "Jae W. Lee"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Adhesion-Guided Coordination Growth and High-Resolution Patterning of Wafer-Scale Conductive Metal-Organic Framework Films",
+    "url": "https://arxiv.org/abs/2612.44480v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Conductive crystalline porous metal-organic frameworks (MOFs), with coupled electro-ionic transport, are promising materials for sensing and neuromorphic electronics. However, their implementations are impeded by the lack of wafer-scale integration, which requires the homogeneous film growth on substrates. Here, we report a mussel-inspired, adhesion-guided coordination growth strategy of wafer-scale continuous MOF films. Metal-ligand coordination confined by ligand adhesion and metal-ion releasi",
+    "authors": [
+      "Zhichao Pan",
+      "Shuangjie Zhang",
+      "Tongyang Zhao",
+      "Zhanpeng Cui",
+      "Chenghao Liu",
+      "Shuhuan Chen",
+      "Bin Jiang",
+      "Lindong Wu",
+      "Yi Liu",
+      "Hao Chen",
+      "Haoyang Zhang",
+      "Jinkun Guo",
+      "Haolin Zhong",
+      "Shengyuan Liu",
+      "Yinghong Li",
+      "Tianyang Chen",
+      "Ze-Fan Yao",
+      "Yu-Qing Zheng",
+      "Jin-Hu Dou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.CL",
+    "title": "Why Do Diffusion Language Models Reuse Occupied Positions? Controlled Interventions on Crystal Generation",
+    "url": "https://arxiv.org/abs/2612.44461v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Some outputs must never repeat a value: two atoms cannot share a position, and two meetings cannot share a room and time. On 1,000 crystals written as text, the masked diffusion language models (dLLMs) LLaDA-8B and Dream-7B place at least two atoms at identical coordinates in 56-67% of their readable outputs, compared with 4-11% for two autoregressive models of similar size. Parallel decoding is the natural suspect, but writing one token per call from left to right still leaves duplicates in 35 ",
+    "authors": [
+      "Hong Cuong Nguyen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.optics",
+    "title": "SALMONpy: A modular platform for light-matter simulations and AI-assisted research",
+    "url": "https://arxiv.org/abs/2612.44449v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "SALMONpy is a Python platform for coupling macroscopic electromagnetic propagation to microscopic electron dynamics. It combines dispersive dielectric models and real-time time-dependent density functional theory (RT-TDDFT) in a common finite-difference time-domain (FDTD) domain and also provides second-order nonlinear dielectric models. Each TDDFT region can use its own electronic grid, exchange-correlation functional, and Message Passing Interface (MPI) allocation. Coupled simulations can rest",
+    "authors": [
+      "Tomohito Otobe",
+      "Mizuki Tani",
+      "Shunsuke Yamada",
+      "Takeshi Iwasa"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Giant Piezo-Shear in Layered Ferroelectric In2Se3 and driven electronic instabilities",
+    "url": "https://arxiv.org/abs/2612.44433v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Shear-driven ferroelastic phase transitions offer pathways to ultra-low-power, adaptive electronic functionalities, but require materials platforms that combine strong electromechanical coupling with polymorphism, CMOS integrability, and scalability. Conventional perovskite ferroic oxides exhibit large responses, yet are limited by integration challenges and the degradation of ferroic order at reduced dimensions, motivating the search for alternative ferroelastic semiconducting platforms. Here w",
+    "authors": [
+      "Jishnu Ghosh",
+      "Binoy Krishna De",
+      "Shubham Parate",
+      "Anshuman Patra",
+      "Arup Basak",
+      "Shreyas Agarwal",
+      "Vivek Dey",
+      "Krishnendu Mukhopadhyay",
+      "Abhinav Agarwal",
+      "Gopesh Kumar Gupta",
+      "Kenji Watanabe",
+      "Takashi Taniguchi",
+      "Ritesh Agarwal",
+      "Digbijoy Nath",
+      "Pavan Nukala"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.IT",
+    "title": "Robust Secrecy Frontiers for Cascaded Multiwire-PLC/Multi-LED VLC Links Under Marginal, Dependence, and Finite-Blocklength Uncertainty",
+    "url": "https://arxiv.org/abs/2612.44409v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Power-line communication (PLC) can backhaul visible-light communication (VLC) access points, but an eavesdropper may tap both media. For a trusted decode-and-forward link with multiwire PLC reception, selectable LEDs, and binary inputs, we design the largest rate whose worst-case secrecy outage stays below $ε$ when Eve's channel laws and their cross-hop dependence are uncertain, and an approximate finite-blocklength counterpart. Specializing improved Fréchet bounds, any marginal class enters onl",
+    "authors": [
+      "Mehdi Korki",
+      "Felipe A. P. de Figueiredo",
+      "Hadi Zayyani",
+      "Rausley A. A. de Souza"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.NI",
+    "title": "SWiFi: An Open-Source Wi-Fi 8 System Compiled with Siderix",
+    "url": "https://arxiv.org/abs/2612.44380v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "We present SWiFi, an open-source standalone dual-band multi-link operation (MLO) Wi-Fi 8 system implemented on a single AMD RFSoC 4x2 board with an external direct-RF front-end. SWiFi is built with Siderix, an automated software-to-hardware compilation and verification framework. From a single executable Rust specification, Siderix compiles and verifies the entire SWiFi FPGA fabric (dual-band IEEE 802.11a/b/g/n/ax/be and P802.11bn PHYs, autonomous low-MAC, a CPU-bypass 100 GbE data plane, inline",
+    "authors": [
+      "Wuqiong Zhao",
+      "Xinyu Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SY",
+    "title": "Agentic AI in System-on-Chip Design and Verification: A Survey",
+    "url": "https://arxiv.org/abs/2612.44367v1",
+    "published_date": "2026-12-28",
+    "source": "arXiv",
+    "summary": "Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic design automation (EDA) tools, read the results, and revise their own output. This survey reviews agentic AI across the SoC lifecycle: register-transfer level (RTL) generation, functional and formal verification, flow automation, design spa",
+    "authors": [
+      "Muhammed Kawser Ahmed",
+      "Forcha Peter",
+      "Zhaoqi Wang",
+      "Christophe Bobda"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cond-mat.mtrl-sci",
     "title": "Learning compact equivariant Hamiltonians for large-scale electronic structure across the magnetic symmetry hierarchy",
     "url": "https://arxiv.org/abs/2612.41862v1",
