@@ -2,6 +2,268 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.CV",
+    "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+    "url": "https://arxiv.org/abs/2612.47095v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularization, we propose using a trained denoiser to exploit spatiotemporal correlations in tissue impulse responses. The denoiser is trained independently of the AIF-based forward model, and its residual defi",
+    "authors": [
+      "Debarghya Nandi",
+      "Trishit Mukherjee",
+      "Kunal N. Chaudhury"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Revealing sample-geometry dependent modes of direct electromagnetic interaction using electron-photon coincidences: Toward resonant excitation of two-level systems by free electrons",
+    "url": "https://arxiv.org/abs/2612.47057v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Resonant excitation of solid-state two-level systems by free electrons can expand the possibilities of optical experiments with nanometer spatial resolution, but its detection remains an open challenge. We performed cathodoluminescence excitation (CLE) spectroscopy on carbon-doped hexagonal boron nitride (hBN) containing a high density of 4.1 eV defects to investigate these excitations. Our experiments revealed thickness- and acceleration voltage-dependent spectral features within the hBN band g",
+    "authors": [
+      "Alissa Mayoud Freilinger",
+      "Yves Auad",
+      "Florian Castioni",
+      "Jean-Denis Blazit",
+      "Xiaoyan Li",
+      "Gabriel Mayoud",
+      "Felix Hitzelhamer",
+      "Ulrich Hohenester",
+      "Takashi Taniguchi",
+      "Kenji Watanabe",
+      "Mathieu Kociak",
+      "Luiz H. G. Tizei"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Learning the inelastic background of XPS survey spectra: a neural background model trained on paired-simulation zero-loss labels",
+    "url": "https://arxiv.org/abs/2612.47000v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Background subtraction makes quantitative x-ray photoelectron spectroscopy (XPS) operator dependent: the Shirley and Tougaard constructions need a fit window and anchor points for every spectrum. This work aims to remove this choice by learning the background. Running the electron-transport code SESSA on the same sample with and without inelastic scattering gives the extrinsic background, bridged under the photoemission lines by interpolation. bg-NN, a one-dimensional U-Net trained on such label",
+    "authors": [
+      "Markus Valtiner"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AI",
+    "title": "PhotonBench: One LLM Call Is Worth a Thousand Simulations in Photonic Design",
+    "url": "https://arxiv.org/abs/2612.46612v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Asking a language model once can help a design optimiser more than raising its budget from 100 to 1,000 simulations. We show this on PhotonBench, a set of 64 silicon-photonic design tasks that range from one ring resonator to a routed multi-channel chip. Language-model agents solve such tasks with few simulations, but they usually also read names, units and a specification, while an optimiser receives only numbers; on 46 of the tasks we control what the agents see. With one anonymous number per ",
+    "authors": [
+      "Peixuan Yang",
+      "Haoran Wang",
+      "Zichen Yang",
+      "Ziyue Zeng",
+      "Hanfan Xie",
+      "Suting Hou",
+      "Shenjian Zhang",
+      "Yiwen Ma",
+      "Xinhong Chen",
+      "Chun Zhao",
+      "Jiaqi Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Shunt: Bit-Level Operand-Aware Power Modeling and Column-Shared Co-Design for GPU Tensor Cores",
+    "url": "https://arxiv.org/abs/2612.46610v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Under a fixed power limit, operand values alter GPU throughput even at invariant instruction counts and L1 traffic. Counter-based power models assign fixed per-event costs, missing bit-level switching and its power-cap frequency response. Shunt extracts fused dot-product switching features from operand bitstreams, adds measured traffic and non-Tensor costs, and solves an isotonic voltage-frequency model. Calibrated on synthetic workloads and evaluated at 1.5 GHz, it achieves 19.36, 10.53, and 16",
+    "authors": [
+      "Yunxiang He",
+      "Quanyu Chen",
+      "Xin Lou"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.str-el",
+    "title": "Defect-Driven Electronic and Magnetic Reconstruction in $\\mathrm{Cr_2Si_2Te_6}$",
+    "url": "https://arxiv.org/abs/2612.46576v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "While defect engineering tunes spin states and charge transport in 2D van der Waals magnetic semiconductors, the atomic-scale mechanisms linking local lattice perturbations to macroscale properties remain unclear. In this work, we show that post-annealing can modulate the electronic and magnetic properties of a van der Waals magnet while preserving its crystal symmetry. Magnetization and transport investigations of $\\mathrm{Cr_2Si_2Te_6}$ (CST) indicate that post-annealing enhances the Curie tem",
+    "authors": [
+      "Sandeep Soni",
+      "Abhishek Ghosh",
+      "Subhrajyoti Koley",
+      "Harish Chandr Chauhan",
+      "Pintu Das"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.LG",
+    "title": "SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs",
+    "url": "https://arxiv.org/abs/2612.46551v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Deploying small language models (0.8B-8B-A1B) on mobile devices is constrained by LPDDR5 bandwidth, RAM/storage budgets, and uneven CPU/GPU kernel coverage. Extreme ternary (TQ2_0) and 1-bit (Q1_0) formats work on 35B-class MoEs but fail on 0.8B-2B dense models and narrow-expert MoEs (Ling-3.0-tiny). Auditing llama.cpp (b12774) shows ARM64 online CPU_REPACK accelerates 4-bit formats (Q4_0, Q4_K), whereas Q2_K and TQ2_0 lack ARM64 repack kernels, creating a decode-versus-prefill split. We present",
+    "authors": [
+      "Wei Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
+    "url": "https://arxiv.org/abs/2612.46440v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework. Here, its structural and magnetic properties are investigated over multiple length scales by combining synchrotron X-ray diffraction, pair distribution function analysis, neutron powder diffraction, and first-principles calculations. The average orthorhombic Pnma structure is retained down to low temperature, with no evidence of a structural phase transition. However, the diffrac",
+    "authors": [
+      "Alberto Martinelli",
+      "Clemens Ritter",
+      "Imen Trabelsi",
+      "Rached Ben Hassen",
+      "Ivan Curlik",
+      "Julian Sereni",
+      "Giorgio Palla",
+      "Riccardo Freccero",
+      "Mauro Giovannini"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "From Learning to Over-the-Air Validation of Nonlinear Precoding for Cell-Free Massive MIMO with Low-Resolution DACs",
+    "url": "https://arxiv.org/abs/2612.46402v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Low-resolution digital-to-analog converters (DACs) reduce the power consumption and fronthaul load of cell-free massive MIMO systems. However, their coarse quantization of the linear precoder output causes nonlinear distortion that reduces the downlink sum rate. To mitigate this distortion, we propose a graph neural network (GNN)-based precoder that maps the channel and current symbol vector to quantized in-phase and quadrature (I/Q) levels for all access points (APs) in a single forward pass. T",
+    "authors": [
+      "Tianzheng Miao",
+      "Thomas Feys",
+      "Md Arifur Rahman",
+      "François Rottenberg"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.soft",
+    "title": "The material-time description of physical aging",
+    "url": "https://arxiv.org/abs/2612.46360v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "This paper summarizes briefly the fundamentals of glass physical aging, followed by a discussion of its description in terms of the so-called material time. This approach, which was pioneered by Narayanaswamy more than half a century ago, successfully models most aging observations. The resulting so-called Tool-Narayanaswamy (TN) formalism is well-known within materials science, but less familiar to physicists and chemists. By describing the highly nonlinear aging phenomenon in terms of a modifi",
+    "authors": [
+      "Jeppe C. Dyre"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Do back-reaction forces matter for charge-carrier transport in halide perovskites?",
+    "url": "https://arxiv.org/abs/2612.46339v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Nonadiabatic charge-carrier dynamics in soft semiconductors involve back-reaction forces that the carriers exert on the lattice, yet large-scale atomistic transport simulations commonly neglect these forces. Here, we assess their relevance for three-dimensional (3D) halide perovskites (HaPs), extending previous studies on organic semiconductors. To this end, we parametrize a one-dimensional Holstein--Peierls model for methylammonium lead bromide, which allows us to compare the classical path app",
+    "authors": [
+      "Frederik Vonhoff",
+      "David R. Reichman",
+      "David A. Egger"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "math.OC",
+    "title": "Explainable and Reproducible Heat Transfer Models for Stacked Memory with Decentralized Topology",
+    "url": "https://arxiv.org/abs/2612.46333v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Structure functions read the heat path of stacked memory from a measured step response. A sink at a junction node maps each cumulative resistance $R$ of the Cauer ladder to $R/(1+dR)$ and scales its capacitance by $(1+dR)^2$. The inverse map removes electrothermal feedback that follows the junction temperature, and at the loop gains $\\pm 0.3$ it beats division by the measured power. A die stack with laterally uniform layers is a layered product, with one tridiagonal problem per lateral mode. A c",
+    "authors": [
+      "Musung Kang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Budgeted Decomposition Search for Care-Aware Multi-Output Window Resynthesis",
+    "url": "https://arxiv.org/abs/2612.46300v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Conventional logic optimization relies on fast small-window transformations that saturate quickly, leaving broader multi-output sharing and contextual don't-cares unexploited. General multi-output Boolean decomposition can extract compact shared subfunctions under don't-cares, yet scaling it to full circuits under bounded runtime is challenging: large networks admit vast numbers of overlapping windows, while each window spans a large tree of recursive decompositions whose final circuit sizes mus",
+    "authors": [
+      "Ruofei Tang",
+      "Lei Chen",
+      "Mingxuan Yuan",
+      "Martin Wong",
+      "Jianliang Xu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Antisymmetric spin transport in antiferroaxial altermagnets",
+    "url": "https://arxiv.org/abs/2612.46296v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Altermagnets enable spin-current generation without spin-orbit coupling (SOC), as exemplified by the spin-splitter effect in $d$-wave altermagnets. We show that $g$- and $i$-wave antiferroaxial altermagnets allow a purely antisymmetric linear spin response in the basal plane. Although permitted by symmetry, the response vanishes for any spin-conserving static one-body Hamiltonian in the absence of SOC and orbital magnetism. Electron-electron collisions enable both spin Hall and spin Nernst effec",
+    "authors": [
+      "Hikaru Watanabe"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+    "url": "https://arxiv.org/abs/2612.46237v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000~K and 0--10~GPa. Although OpenMD contains only 3.1 million config",
+    "authors": [
+      "Jing Wu",
+      "Yinan Wang",
+      "Xiaoyang Wang",
+      "Jiawei Huang",
+      "Shi Liu",
+      "Tiancheng Li",
+      "Han Wang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "eess.SP",
+    "title": "Cross-Frequency Bidirectional Neural Radio-Frequency Radiance Field",
+    "url": "https://arxiv.org/abs/2612.46219v1",
+    "published_date": "2026-12-29",
+    "source": "arXiv",
+    "summary": "This letter studies the construction of cross-frequency channel state information (CSI) maps, a specific type of channel knowledge map (CKM), for single-input multiple-output (SIMO) systems operated at different carrier frequencies with varying transmitter (Tx) locations. We propose cross-frequency bidirectional neural radio-frequency radiance fields (CF-BiNeRF2). Specifically, the SIMO channel is represented by a superposition of multipath components. For each component, the last-bounce propaga",
+    "authors": [
+      "Jiani Wu",
+      "Yilong Chen",
+      "Jie Xu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cs.CR",
     "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
     "url": "https://arxiv.org/abs/2612.45368v1",
