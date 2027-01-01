@@ -2,6 +2,306 @@
   {
     "lens": "tech",
     "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference",
+    "url": "https://arxiv.org/abs/2612.48608v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running both in parallel on one GPU incurs severe shared-DRAM bandwidth contention even under compute partitioning, stalling S1 execution and causing deadline misses. Moreover, each S1 call is bound by both memory bandwidth and compute to repeatedly stream and process all weights, and merely accelerating S1 cannot resolve stale visual ",
+    "authors": [
+      "Weikai Xu",
+      "Bohan Li",
+      "Yuan Xie"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "quant-ph",
+    "title": "Parallel, information-efficient characterization of qubit coherence, frequency offset and gate error with calibrated uncertainties and drift detection",
+    "url": "https://arxiv.org/abs/2612.48607v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Quantum computer performance is strongly dependent on the properties of individual qubits. Providers typically publish calibration data describing such properties at a set point in time, but qubits have been observed to drift over minutes or hours, meaning published values may no longer reflect the device's current state. Quantifying and verifying these changes is important for characterization and for experiments that rely on a stable noise model, but many characterization methods remain resour",
+    "authors": [
+      "Kanishka Singh"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "The oscillator hydra: collective frequency memory near the Hopf threshold",
+    "url": "https://arxiv.org/abs/2612.48578v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "A memory must maintain its state, but it must also respond to a new signal. In a network of oscillators these two properties are normally opposed, because the active oscillator keeps the others far from the threshold of oscillation. In this work we propose a model of the oscillator hydra, a set of oscillators coupled by a common material reservoir. The reservoir responds to the intensity of all the oscillations and modifies their threshold. In the regime of strong feedback, within its range of s",
+    "authors": [
+      "Juan Bisquert"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Ariadne: An Efficient Deadlock-Free Temporal RDA with Local Tags and Interleaved Switching",
+    "url": "https://arxiv.org/abs/2612.48541v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Reconfigurable dataflow architectures (RDAs) provide an attractive substrate for compute- and control-intensive tasks by tightly coupling computation with communication and triggering execution by data availability. Spatial RDAs deliver high throughput, but suffer from significant overhead without resource sharing; they frequently require configuration swaps and experience utilization collapse when program sizes grow large. Temporal RDAs ease placement pressure via time-multiplexed execution, ye",
+    "authors": [
+      "Xiangyu Kong",
+      "Yi Huang",
+      "Jianfeng Zhu",
+      "Liangwei Li",
+      "Jinyi Chen",
+      "Xiao Li",
+      "Mingyu Gao",
+      "Guiqiang Peng",
+      "Shaojun Wei",
+      "Aoyang Zhang",
+      "Leibo Liu"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.IT",
+    "title": "New Bounds on the Equal-Rate Capacity of the Binary Multiplying Channel",
+    "url": "https://arxiv.org/abs/2612.48512v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "The binary multiplying channel, in which two terminals send binary symbols and both observe their product, is the simplest two-way channel whose capacity region is unknown. For its equal-rate point, the best bounds in the literature are 0.63077 bit per transmission from below (1998) and 0.64628 from above (1989). An earlier outer bound, given by Zhang, Berger, and Schalkwijk in 1986, could not be evaluated, because the alphabets of its auxiliary random variables are not bounded; it was conjectur",
+    "authors": [
+      "Alejandro Gonzalez-Garrido"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Directional attenuation of mechanism fields in quadrilateral kirigami",
+    "url": "https://arxiv.org/abs/2612.48470v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Finite connection stiffness turns the rotational mechanism of quadrilateral kirigami into a bulk soft mode that decays away from local loads. Classical homogenization eliminates this mode and cannot predict its directional decay from cell geometry and beam elasticity. Here we formulate a second-order asymptotic homogenization theory for periodic quadrilateral Timoshenko beam networks that retains the panel rotation amplitude as an independent field. We then obtain closed-form directional attenua",
+    "authors": [
+      "Xuwei Sun",
+      "Yangkun Du",
+      "Yang Ye",
+      "Jian Li",
+      "Lizichen Chen",
+      "Yafei Wang",
+      "Weiqiu Chen"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Toward Panel-Scale AI Systems",
+    "url": "https://arxiv.org/abs/2612.48458v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Rapid growth in artificial intelligence (AI) models has made training and serving systems critical computing infrastructure. Conventional datacenters meet growing resource demands by scaling outward, incurring an infrastructure tax through bandwidth mismatches and networking hardware. Panel-scale computing offers a different path to building larger computers by scaling inward, integrating heterogeneous components within a large panel. Advances in packaging let independently manufactured chiplets",
+    "authors": [
+      "Jason Miller",
+      "Haoxiang Huang",
+      "Alex Lozano",
+      "Boan Fang",
+      "William Taylor",
+      "Hakam Atassi",
+      "Zhukun Wang",
+      "Ziji Chen",
+      "Mohan Wang",
+      "Smita Vijayakumar",
+      "Giovanni Tretola",
+      "Peng Qian",
+      "Aleksandar Ristic-Smith",
+      "Kawsar Ali",
+      "Patrick Salter",
+      "Martin Booth",
+      "Dominic O'Brien",
+      "Konstantina Vogiatzaki",
+      "Dan Rogers",
+      "Amro Awad",
+      "Noa Zilberman"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission",
+    "url": "https://arxiv.org/abs/2612.48315v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "The ambient instability of indium(I) iodide (InI) poses a major challenge to its development as an optoelectronic semiconductor. Here, we demonstrate that a simple postdeposition treatment with lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) substantially improves the ambient stability and photoluminescence of InI films. Following 12 days of ambient exposure, LiTFSI-treated films retain their characteristic orthorhombic diffraction peaks, whereas those of untreated films become indistinguish",
+    "authors": [
+      "Abdulsalam Aji Suleiman",
+      "Mustafa Inanc",
+      "Mukhtar Adam Lawan",
+      "Ibrahim Garba Buba",
+      "Ahlam Farhan",
+      "Zeynep Ozturk",
+      "Mustafa Fatih Genisel",
+      "Aydan Yeltik"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mes-hall",
+    "title": "Pauli blockade as an optical selection rule: Shift-current spectroscopy of the valley phase in silicon quantum dots",
+    "url": "https://arxiv.org/abs/2612.48166v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Interdot charge transitions in silicon quantum-dot arrays are routinely probed with microwave photons, yet absorption and dispersive readout record the optical transition without tracking the charge displacement. We introduce shift-current spectroscopy for gate-defined quantum-dot arrays, in which each optical line is a single interdot charge transfer with a weight, which decides whether charge moves, and a shift vector, which states how far and in which direction. The shift current, probed by t",
+    "authors": [
+      "Shivam Maharaj",
+      "Jaspreet Singh",
+      "Ashwin A Tulapurkar",
+      "Bhaskaran Muralidharan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Microscopic Modeling of High-Field Electron Transport in Cryogenic FDSOI MOSFETs",
+    "url": "https://arxiv.org/abs/2612.48119v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "A multisubband hot-electron model is developed for stationary homogeneous transport in fully depleted silicon-on-insulator (FDSOI) inversion layers at cryogenic temperatures. The model combines fixed quantum confinement, Fermi-Dirac statistics, microscopic acoustic phonon interactions, intervalley deformation potentials and elastic momentum relaxation. Coupled energy and momentum balances are solved using a displaced Fermi-Dirac distribution. At a sheet density of $4.1\\times10^{12}$ cm$^{-2}$ an",
+    "authors": [
+      "Gerard Ghibaudo"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.str-el",
+    "title": "The paramagnetic Mott transition and distinct local and nonlocal dynamics in Ni$_4$Nb$_2$O$_9$",
+    "url": "https://arxiv.org/abs/2612.48118v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Quantum magnets with multiple magnetic sublattices offer a platform for investigating how local correlations, orbital degeneracy, and frustration combine to shape magnetic order. Ni$_4$Nb$_2$O$_9$ is an $S=1$ compound containing two sublattices of chemically identical Ni$^{2+}$ ions with similar Ni--O coordination environments but different Ni--Ni networks. The compound orders ferrimagnetically below 76~K and exhibits magnetization reversal, with a compensation point near 33~K. We theoretically ",
+    "authors": [
+      "Rong Mu",
+      "Xiao-Qun Wang",
+      "Hai-Qing Lin",
+      "Gang Li"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Néel-Order-Driven Large Anomalous Hall Effect in a Metallic Near-Room-Temperature Altermagnet",
+    "url": "https://arxiv.org/abs/2612.48028v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Altermagnets offer a route to spontaneous Hall responses without the large stray fields associated with ferromagnetism, yet the experimental realization of a sizable anomalous Hall effect (AHE) in a bulk metallic altermagnet remains elusive. Here, we demonstrate a large spontaneous AHE in MnPtAl, a metallic altermagnetic candidate that orders near room temperature. Combining magnetotransport, magnetization, single-crystal neutron diffraction, and first-principles calculations, we identify the Cm",
+    "authors": [
+      "Banik Rai",
+      "Nayana Devaraj",
+      "Sandip Kumar Kuila",
+      "Sourav Kanthal",
+      "Matthias Gutmann",
+      "Khokan Bhattacharya",
+      "Jhuma Sannigrahi",
+      "Mayukh Majumder",
+      "Partha Pratim Jana",
+      "Chandra Shekhar",
+      "Claudia Felser",
+      "Awadhesh Narayan",
+      "Nitesh Kumar"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "SwizzleFFT: Reusable HLS Memory-Partitioning Library for Butterfly Transforms with Linear Layouts",
+    "url": "https://arxiv.org/abs/2612.48024v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Butterfly transforms share regular operand-access patterns across signal processing, machine learning, and cryptography. In high-level synthesis (HLS), however, parallel stages often require custom memory partitions and selection logic because consecutive writes and strided butterfly reads conflict under fixed bank assignments. While GPU kernels avoid similar conflicts with XOR-swizzled layouts on fixed shared memory, HLS must also instantiate memory banks and routing logic, where runtime bank i",
+    "authors": [
+      "Hongzheng Chen",
+      "Niansong Zhang",
+      "Zhiru Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cs.AR",
+    "title": "Scale as You Need: An Energy-Efficient NPU with Runtime-Scalable Quality Across the Full Datapath",
+    "url": "https://arxiv.org/abs/2612.48007v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "AI model architectures and number formats are diversifying, and edge and client platforms run these models on neural processing units (NPUs). Reduced precision saves energy, but models differ in the precision they tolerate, so the NPU must make its precision configurable. NPU designs make mainly the multiply-accumulate (MAC) array configurable, but the load and store units, scale unit, accumulator, and post-processing module are over-designed for the most demanding model. These modules and their",
+    "authors": [
+      "Arghadip Das",
+      "Arnab Raha",
+      "Shamik Kundu",
+      "Amit Agarwal",
+      "Mark Anders",
+      "Deepak Mathaikutty",
+      "Vijay Raghunathan"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.app-ph",
+    "title": "Data Centers in Space: A Thermal and Energy Assessment of Orbital Computing",
+    "url": "https://arxiv.org/abs/2612.47950v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Proposals to move data centers into orbit rest mainly on two claims: space is a cold heat sink and solar energy is abundant and free. We investigate both aspects for data centers in standard low Earth orbit (LEO), dawn-dusk sun-synchronous orbit (SSO), and geostationary orbit. For a reference 10 MW IT load, about 9,100 m$^2$ of radiator is needed, more than 20 times the radiator area of the International Space Station. When continuous operation is required, the batteries for eclipse take much of",
+    "authors": [
+      "Tengfei Luo",
+      "Yang Liu",
+      "Seunghyun Moon"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "physics.comp-ph",
+    "title": "Flow Distorted Plane Waves",
+    "url": "https://arxiv.org/abs/2612.47930v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Plane waves resolve the sharp variation of all-electron orbitals near a nucleus only at the cost of the same fine resolution throughout the crystal. We introduce flow distorted plane waves, in which a coordinate map composed of symmetry-preserving layers concentrates the resolution near the nuclei and is optimized for the total energy under a compression limit that makes the optimization robust. For diamond, cubic BN, 3C-SiC, MgO and silicon with point nuclei, energies and bands converge to full",
+    "authors": [
+      "Zekun Shi",
+      "Jiaxi Zhao",
+      "Tianbo Li",
+      "Stephen Gregory Dale",
+      "Min Lin",
+      "Giovanni Vignale",
+      "Kenji Kawaguchi"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
+    "category": "cond-mat.mtrl-sci",
+    "title": "Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation",
+    "url": "https://arxiv.org/abs/2612.47895v1",
+    "published_date": "2026-12-30",
+    "source": "arXiv",
+    "summary": "Under 0.1-2.0 keV noble-gas irradiation (He, Ar), cascades terminate within nanometers of the surface: timeless Binary Collision Approximation (BCA) models omit physical timescales, desorption, and topographic feedback, while continuum thin-film theories omit nonequilibrium ballistic sources. We formulate a conserved two-window interface preserving the BCA kernel with ballistic traversal ($t_{\\mathrm{bal}}\\sim 10^{-14}$ to $10^{-13}$ s) and thermal-spike cooling ($t_{\\mathrm{spike}}=R_s^2/(4D_{\\",
+    "authors": [
+      "Yang Zhang"
+    ]
+  },
+  {
+    "lens": "tech",
+    "source_class": "paper",
     "category": "cs.CV",
     "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
     "url": "https://arxiv.org/abs/2612.47095v1",

@@ -1,126 +1,272 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T01:04:44.383601+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T01:22:16.597611+00:00",
   "sectors": {
-    "hpc_datacenter": {
-      "sector": "HPC·Datacenter",
-      "date": "2026-12-31",
-      "item_count": 4,
-      "generated_at": "2026-12-31T01:04:44.383069+00:00",
+    "mobile_ap": {
+      "sector": "Mobile AP",
+      "date": "2027-01-01",
+      "item_count": 2,
+      "generated_at": "2027-01-01T01:22:16.597214+00:00",
       "content": {
         "ko": {
-          "executive_summary": "SK하이닉스는 AI 교육 격차 해소에 청소년 8,785명을 대상으로 미래인재 육성 프로그램을 추진 중이며, 학력 제한 없는 신입 채용과 AI 맞춤 채용 전형을 도입했다. 한편 삼성전자는 테일러 팹 가동을 앞두고 단기 파견 근로자 채용에 어려움을 겪고 있으며, AI 확산에 따른 메모리 반도체의 가격 압박(100원에 판매, 80원 보유)이 비즈니스 환경을 재편하고 있다.",
+          "executive_summary": "Samsung TV Plus expands K-content globally, offering exclusive streaming of Seoul Ballet Theatre's The Nutcracker and percussion comedy NANTA across 30 countries. Meanwhile, silver smuggling seizures in Hong Kong have surged 7X, driven by semiconductor and electronics industry demand for precious metals.",
           "key_facts": [
-            "SK하이닉스 AI 교육 프로그램: 청소년 8,785명",
-            "삼성전자 테일러 팹(Taylor Fab) 가동 단계",
-            "AI 메모리 반도체 가격: 100원 판매, 80원 보유 구조"
+            "Samsung TV Plus streaming in 30 countries",
+            "Seoul Ballet Theatre The Nutcracker and NANTA productions",
+            "Silver smuggling seizures up 7X in Hong Kong",
+            "Semiconductor and electronics industries driving precious metal demand"
           ],
           "implications": [
             {
-              "keyword": "인력 확보",
-              "text": "SK하이닉스의 적극적 인재 육성과 채용 전형 혁신은 AI 시대 고급 인력 확보 경쟁 심화를 반영하며, 삼성의 파견 근로자 부족은 대규모 팹 확충 과정의 운영 리스크"
+              "keyword": "Content Strategy",
+              "text": "Samsung leveraging Korean performing arts to differentiate streaming service and expand global reach during holiday season"
             },
             {
-              "keyword": "수익성 압박",
-              "text": "AI 메모리 반도체의 극심한 가격 경쟁은 대규모 설비 투자 회수 기간 연장과 수익성 악화를 의미"
+              "keyword": "Supply Chain Risk",
+              "text": "Surge in silver smuggling indicates illicit procurement channels for semiconductor materials, requiring increased supply chain security monitoring"
             }
           ],
-          "counterpoint": "교육 프로그램과 채용 혁신은 장기적 인력 기반 강화이지만, 단기적 가동 차질을 완전히 해소하지는 못할 수 있음."
+          "counterpoint": "Samsung TV Plus content expansion does not directly address semiconductor equipment or chip manufacturing capacity."
         },
         "en": {
-          "executive_summary": "SK Hynix is pursuing a future talent development program targeting 8,785 youth to bridge AI education gaps, and has introduced new graduate recruitment with no academic prerequisites and AI-tailored hiring processes. Meanwhile, Samsung Electronics faces challenges in recruiting temporary workers ahead of Taylor Fab operations, and pricing pressures on memory semiconductors due to AI proliferation (selling at 100 won, holding at 80 won) are reshaping the business environment.",
+          "executive_summary": "Samsung TV Plus expands K-content globally, offering exclusive streaming of Seoul Ballet Theatre's The Nutcracker and percussion comedy NANTA across 30 countries. Meanwhile, silver smuggling seizures in Hong Kong have surged 7X, driven by semiconductor and electronics industry demand for precious metals.",
           "key_facts": [
-            "SK Hynix AI education program: 8,785 youth",
-            "Samsung Electronics Taylor Fab operational phase",
-            "AI memory semiconductor pricing: 100 won selling, 80 won holding structure"
+            "Samsung TV Plus streaming in 30 countries",
+            "Seoul Ballet Theatre The Nutcracker and NANTA productions",
+            "Silver smuggling seizures up 7X in Hong Kong",
+            "Semiconductor and electronics industries driving precious metal demand"
           ],
           "implications": [
             {
-              "keyword": "Workforce Acquisition",
-              "text": "SK Hynix's proactive talent development and recruitment innovation reflect intensifying competition for advanced personnel in the AI era, while Samsung's shortage of temporary workers represents operational risk in large-scale fab expansion"
+              "keyword": "Content Strategy",
+              "text": "Samsung leveraging Korean performing arts to differentiate streaming service and expand global reach during holiday season"
             },
             {
-              "keyword": "Profitability Pressure",
-              "text": "Extreme price competition in AI memory semiconductors indicates extended payback periods for large-scale capital investment and margin deterioration"
+              "keyword": "Supply Chain Risk",
+              "text": "Surge in silver smuggling indicates illicit procurement channels for semiconductor materials, requiring increased supply chain security monitoring"
             }
           ],
-          "counterpoint": "Education programs and recruitment innovation strengthen the long-term workforce foundation but may not fully resolve short-term operational disruptions."
+          "counterpoint": "Samsung TV Plus content expansion does not directly address semiconductor equipment or chip manufacturing capacity."
+        }
+      }
+    },
+    "hpc_datacenter": {
+      "sector": "HPC·Datacenter",
+      "date": "2027-01-01",
+      "item_count": 10,
+      "generated_at": "2027-01-01T01:22:16.597214+00:00",
+      "content": {
+        "ko": {
+          "executive_summary": "Samsung Electronics is investing 400 billion won to build a semiconductor equipment R&D center, while SK Hynix is aggressively recruiting talent by eliminating education requirements and launching technical seminars in Japan and AI training programs across five regional hubs. China-backed chip firms are also poaching TSMC talent, intensifying competition for semiconductor engineering expertise amid AI-driven memory demand shifts.",
+          "key_facts": [
+            "Samsung Electronics 400 billion won semiconductor equipment R&D center investment",
+            "SK Hynix eliminates education requirements for new hire recruitment",
+            "SK Hynix conducting first technical seminar in Japan for talent acquisition",
+            "SK Hynix operating 5 AI education hubs (행복AI스터디랩)",
+            "Synopsys-backed China chip firm poaching TSMC talent"
+          ],
+          "implications": [
+            {
+              "keyword": "Equipment Innovation",
+              "text": "Samsung's equipment R&D investment signals focus on differentiation through manufacturing technology rather than competing on chip design alone"
+            },
+            {
+              "keyword": "Talent War",
+              "text": "SK Hynix's merit-based hiring and geographic expansion (Japan technical seminars) reflects intensifying competition for AI and semiconductor expertise across Asia"
+            },
+            {
+              "keyword": "AI Memory Demand",
+              "text": "Competition over memory talent and AI training indicates memory makers are positioning for sustained high-performance computing and AI datacenter growth"
+            }
+          ],
+          "counterpoint": "Talent recruitment activity does not guarantee successful retention or project delivery, and education requirement elimination may introduce skill consistency risks."
+        },
+        "en": {
+          "executive_summary": "Samsung Electronics is investing 400 billion won to build a semiconductor equipment R&D center, while SK Hynix is aggressively recruiting talent by eliminating education requirements and launching technical seminars in Japan and AI training programs across five regional hubs. China-backed chip firms are also poaching TSMC talent, intensifying competition for semiconductor engineering expertise amid AI-driven memory demand shifts.",
+          "key_facts": [
+            "Samsung Electronics 400 billion won semiconductor equipment R&D center investment",
+            "SK Hynix eliminates education requirements for new hire recruitment",
+            "SK Hynix conducting first technical seminar in Japan for talent acquisition",
+            "SK Hynix operating 5 AI education hubs",
+            "Synopsys-backed China chip firm poaching TSMC talent"
+          ],
+          "implications": [
+            {
+              "keyword": "Equipment Innovation",
+              "text": "Samsung's equipment R&D investment signals focus on differentiation through manufacturing technology rather than competing on chip design alone"
+            },
+            {
+              "keyword": "Talent War",
+              "text": "SK Hynix's merit-based hiring and geographic expansion (Japan technical seminars) reflects intensifying competition for AI and semiconductor expertise across Asia"
+            },
+            {
+              "keyword": "AI Memory Demand",
+              "text": "Competition over memory talent and AI training indicates memory makers are positioning for sustained high-performance computing and AI datacenter growth"
+            }
+          ],
+          "counterpoint": "Talent recruitment activity does not guarantee successful retention or project delivery, and education requirement elimination may introduce skill consistency risks."
         }
       }
     },
     "custom_soc": {
       "sector": "Custom SoC",
-      "date": "2026-12-31",
-      "item_count": 23,
-      "generated_at": "2026-12-31T01:04:44.383069+00:00",
+      "date": "2027-01-01",
+      "item_count": 13,
+      "generated_at": "2027-01-01T01:22:16.597214+00:00",
       "content": {
         "ko": {
-          "executive_summary": "구글은 2027년 TPU 생산량이 엔비디아 GPU 수준에 도달할 것으로 예상하며, 이는 AI 칩 시장의 경쟁 구도 변화를 나타낸다. 오라클이 OpenAI를 위해 브로드컴과 157억 달러 규모의 AI 칩 거래를 체결했고, 엔비디아는 2027년 2조 파라미터 AI 모델 개발을 목표로 삼고 있다.",
+          "executive_summary": "Nvidia's AI chip market dominance is eroding as Google captures an estimated 25% compute share (versus Nvidia's 63%) and AMD rises as competitors. Oracle is borrowing up to $15.7–16 billion from Broadcom to acquire OpenAI custom chips, while Taiwan's IC design industry ranks third globally with concerns about regaining second place through ASIC production by 2030.",
           "key_facts": [
-            "구글 TPU 생산량: 2027년 엔비디아 수준 예상",
-            "오라클-브로드컴 거래: 157억 달러(OpenAI용 칩)",
-            "엔비디아 2027년 목표: 2조 파라미터 AI 모델",
-            "구글 2026년 TPU 출력: 엔비디아 GPU 대비 92%",
-            "Frore 액체냉각: 브로드컴과 협력, 효율 최대 25% 향상 주장"
-          ],
-          "implications": [
-            {
-              "keyword": "시장 집중도 변화",
-              "text": "구글의 TPU 생산 확대는 엔비디아의 AI 칩 독점 체계를 약화시키고 클라우드 AI 시장의 경쟁 심화를 초래"
-            },
-            {
-              "keyword": "공급 다원화",
-              "text": "오라클의 대규모 커스텀 칩 투자는 클라우드 기업의 반도체 자체 개발 전략 가속화를 의미하며, AI 추론 시장으로의 경쟁 확대"
-            },
-            {
-              "keyword": "기술 경쟁",
-              "text": "2조 파라미터 모델과 액체냉각 기술 경쟁은 전력 소비 및 성능 지표에서의 격차 심화"
-            }
-          ],
-          "counterpoint": "구글의 2027년 목표는 계획이며, 실제 양산 일정과 수율 달성이 불확실할 수 있음."
-        },
-        "en": {
-          "executive_summary": "Google expects TPU production volume to reach Nvidia GPU levels by 2027, signaling a shift in AI chip market competitive dynamics. Oracle finalized a $15.7 billion AI chip deal with Broadcom for OpenAI, and Nvidia targets developing a 2 trillion parameter AI model by 2027.",
-          "key_facts": [
-            "Google TPU production volume: Expected to reach Nvidia levels by 2027",
-            "Oracle-Broadcom deal: $15.7 billion (chips for OpenAI)",
-            "Nvidia 2027 target: 2 trillion parameter AI model",
-            "Google 2026 TPU output: 92% of Nvidia GPU",
-            "Frore liquid cooling: Collaboration with Broadcom, claims up to 25% efficiency improvement"
+            "Nvidia holds 63% of AI chip compute share",
+            "Google achieves approximately 25% of AI chip compute share",
+            "Oracle borrowing $15.7–16 billion from Broadcom for OpenAI chip acquisition",
+            "JPMorgan forecasts 9.5M Google TPU units",
+            "Taiwan IC design industry now ranks third globally",
+            "Google estimated 15–20% of Lumentum revenue",
+            "Samsung and SK Hynix workers receiving AI-driven bonus windfalls"
           ],
           "implications": [
             {
               "keyword": "Market Concentration Shift",
-              "text": "Google's TPU production expansion weakens Nvidia's AI chip monopoly system and intensifies competition in the cloud AI market"
+              "text": "Nvidia's AI chip market share declining from near-monopoly as cloud providers (Google, Microsoft) deploy custom silicon at scale"
             },
             {
-              "keyword": "Supply Diversification",
-              "text": "Oracle's large-scale custom chip investment indicates acceleration of cloud providers' semiconductor self-development strategies and expanded competition into the AI inference market"
+              "keyword": "Financing Structure",
+              "text": "Oracle-Broadcom financing arrangement demonstrates hybrid ODM/financial partnership model to accelerate custom chip deployment"
             },
             {
-              "keyword": "Technology Competition",
-              "text": "2 trillion parameter model and liquid cooling technology competition deepen gaps in power consumption and performance metrics"
+              "keyword": "Supply Chain Positioning",
+              "text": "Google TPU ramp benefiting optical component makers like Lumentum, creating new revenue concentration risk outside traditional GPU supply chains"
+            },
+            {
+              "keyword": "Taiwan Design Risk",
+              "text": "Taiwan's slip to third-place IC design ranking raises strategic concerns about regional competitive positioning in custom AI-optimized silicon"
+            },
+            {
+              "keyword": "Labor Market Impact",
+              "text": "AI chip boom fueling significant bonus increases for Korean memory workers, creating consumption polarization and wealth concentration concerns"
             }
           ],
-          "counterpoint": "Google's 2027 target is a plan, and actual mass production schedules and yield achievements remain uncertain."
+          "counterpoint": "Google's 25% compute share and TPU production ramp represent near-term capacity deployment, not necessarily sustained market share gains against Nvidia's ecosystem lock-in advantages."
+        },
+        "en": {
+          "executive_summary": "Nvidia's AI chip market dominance is eroding as Google captures an estimated 25% compute share (versus Nvidia's 63%) and AMD rises as competitors. Oracle is borrowing up to $15.7–16 billion from Broadcom to acquire OpenAI custom chips, while Taiwan's IC design industry ranks third globally with concerns about regaining second place through ASIC production by 2030.",
+          "key_facts": [
+            "Nvidia holds 63% of AI chip compute share",
+            "Google achieves approximately 25% of AI chip compute share",
+            "Oracle borrowing $15.7–16 billion from Broadcom for OpenAI chip acquisition",
+            "JPMorgan forecasts 9.5M Google TPU units",
+            "Taiwan IC design industry now ranks third globally",
+            "Google estimated 15–20% of Lumentum revenue",
+            "Samsung and SK Hynix workers receiving AI-driven bonus windfalls"
+          ],
+          "implications": [
+            {
+              "keyword": "Market Concentration Shift",
+              "text": "Nvidia's AI chip market share declining from near-monopoly as cloud providers (Google, Microsoft) deploy custom silicon at scale"
+            },
+            {
+              "keyword": "Financing Structure",
+              "text": "Oracle-Broadcom financing arrangement demonstrates hybrid ODM/financial partnership model to accelerate custom chip deployment"
+            },
+            {
+              "keyword": "Supply Chain Positioning",
+              "text": "Google TPU ramp benefiting optical component makers like Lumentum, creating new revenue concentration risk outside traditional GPU supply chains"
+            },
+            {
+              "keyword": "Taiwan Design Risk",
+              "text": "Taiwan's slip to third-place IC design ranking raises strategic concerns about regional competitive positioning in custom AI-optimized silicon"
+            },
+            {
+              "keyword": "Labor Market Impact",
+              "text": "AI chip boom fueling significant bonus increases for Korean memory workers, creating consumption polarization and wealth concentration concerns"
+            }
+          ],
+          "counterpoint": "Google's 25% compute share and TPU production ramp represent near-term capacity deployment, not necessarily sustained market share gains against Nvidia's ecosystem lock-in advantages."
         }
       }
     },
     "foundry": {
       "sector": "Foundry",
-      "date": "2026-12-31",
-      "item_count": 17,
-      "generated_at": "2026-12-31T01:04:44.383069+00:00",
+      "date": "2027-01-01",
+      "item_count": 8,
+      "generated_at": "2027-01-01T01:22:16.597214+00:00",
       "content": {
-        "ko": {},
-        "en": {}
+        "ko": {
+          "executive_summary": "Samsung plans High-NA EUV validation in 2027 targeting industry-first DRAM mass production in 2028, signaling foundry and memory technology convergence. Intel's Nova Lake will partially rely on TSMC's 2nm process, while AI semiconductor competition enters a second phase of global hegemonial contest with manufacturing scaling becoming decisive for national economic performance.",
+          "key_facts": [
+            "Samsung High-NA EUV validation planned for 2027",
+            "Samsung targets industry-first High-NA DRAM mass production in 2028",
+            "Intel Nova Lake partially built on TSMC 2nm process technology",
+            "Skilled trades in US semiconductor fab earning $31–46 per hour (senior plumber positions, Samsung Austin)",
+            "Samsung announced $128 million annual salary for skilled trades in US operations",
+            "No Roh Tae-moon (Samsung President) elected KEA chairman to lead AI-appliance and manufacturing AI transition initiatives"
+          ],
+          "implications": [
+            {
+              "keyword": "Process Technology Race",
+              "text": "Samsung's High-NA EUV milestone targets DRAM manufacturing parity with logic, reducing TSMC's process advantage and enabling memory foundry services"
+            },
+            {
+              "keyword": "Manufacturing Geopolitics",
+              "text": "Intel outsourcing Nova Lake to TSMC signals continued US foundry capacity shortage and geopolitical reliance on Taiwan for advanced process nodes"
+            },
+            {
+              "keyword": "Skilled Labor Shortage",
+              "text": "US semiconductor fabs offering premium wages ($31–46/hour, $128k+ annually) for plumbers, welders, and electricians reflects acute labor scarcity in construction and operations"
+            },
+            {
+              "keyword": "Industry Leadership",
+              "text": "Samsung President Roh Tae-moon leading Korean electronics industry federation signals strategic pivot toward AI appliances and manufacturing automation as growth vectors"
+            },
+            {
+              "keyword": "AI Foundry Transition",
+              "text": "AI semiconductor second-phase competition emphasizes manufacturing scale and cost efficiency, favoring established foundries with process leadership"
+            }
+          ],
+          "counterpoint": "Samsung's 2028 DRAM mass production target carries execution risk; High-NA EUV adoption by memory remains unproven at volume production scales."
+        },
+        "en": {
+          "executive_summary": "Samsung plans High-NA EUV validation in 2027 targeting industry-first DRAM mass production in 2028, signaling foundry and memory technology convergence. Intel's Nova Lake will partially rely on TSMC's 2nm process, while AI semiconductor competition enters a second phase of global hegemonial contest with manufacturing scaling becoming decisive for national economic performance.",
+          "key_facts": [
+            "Samsung High-NA EUV validation planned for 2027",
+            "Samsung targets industry-first High-NA DRAM mass production in 2028",
+            "Intel Nova Lake partially built on TSMC 2nm process technology",
+            "Skilled trades in US semiconductor fab earning $31–46 per hour (senior plumber positions, Samsung Austin)",
+            "Samsung announced $128 million annual salary for skilled trades in US operations",
+            "Samsung President Roh Tae-moon elected KEA chairman to lead AI-appliance and manufacturing AI transition initiatives"
+          ],
+          "implications": [
+            {
+              "keyword": "Process Technology Race",
+              "text": "Samsung's High-NA EUV milestone targets DRAM manufacturing parity with logic, reducing TSMC's process advantage and enabling memory foundry services"
+            },
+            {
+              "keyword": "Manufacturing Geopolitics",
+              "text": "Intel outsourcing Nova Lake to TSMC signals continued US foundry capacity shortage and geopolitical reliance on Taiwan for advanced process nodes"
+            },
+            {
+              "keyword": "Skilled Labor Shortage",
+              "text": "US semiconductor fabs offering premium wages ($31–46/hour, $128k+ annually) for plumbers, welders, and electricians reflects acute labor scarcity in construction and operations"
+            },
+            {
+              "keyword": "Industry Leadership",
+              "text": "Samsung President Roh Tae-moon leading Korean electronics industry federation signals strategic pivot toward AI appliances and manufacturing automation as growth vectors"
+            },
+            {
+              "keyword": "AI Foundry Transition",
+              "text": "AI semiconductor second-phase competition emphasizes manufacturing scale and cost efficiency, favoring established foundries with process leadership"
+            }
+          ],
+          "counterpoint": "Samsung's 2028 DRAM mass production target carries execution risk; High-NA EUV adoption by memory remains unproven at volume production scales."
+        }
       }
     },
     "packaging": {
       "sector": "Packaging",
-      "date": "2026-12-31",
-      "item_count": 11,
-      "generated_at": "2026-12-31T01:04:44.383069+00:00",
+      "date": "2027-01-01",
+      "item_count": 8,
+      "generated_at": "2027-01-01T01:22:16.597214+00:00",
       "content": {
         "ko": {},
         "en": {}
