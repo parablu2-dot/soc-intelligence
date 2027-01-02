@@ -1,89 +1,75 @@
 {
   "axis": "cpo_optics",
   "sector": "CPO/광통신",
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T01:22:27.661965+00:00",
-  "item_count": 5,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T01:14:22.034419+00:00",
+  "item_count": 3,
   "content": {
     "ko": {
-      "executive_summary": "AI 데이터센터 수요 증가에 따라 광통신 모듈 및 광학 부품에 대한 투자가 가속화되고 있다. Corning은 데이터센터 거래를 통해 성장 모멘텀을 확보하고 있으며, 1.6T 광학 모듈의 유리 기판 대체 및 MEMS 광스위치 수요 증가도 시장 변화의 핵심 요소로 부각되고 있다.",
+      "executive_summary": "CPO adoption is being driven by hyperscale data centers implementing high-density polarization-maintaining fiber interconnects and silicon photonics solutions to address AI's thermal and cooling demands. Materials science emerges as a critical bottleneck in co-packaged optics commercialization, requiring focused innovation beyond optical and semiconductor design.",
       "key_facts": [
-        "Corning (GLW) - AI 데이터센터 거래를 통한 성장 스토리",
-        "1.6T 광학 모듈 - 유리 기판 제거(Glass-Free) 기술 검토",
-        "MEMS 광스위치 - 데이터센터 인터커넥트 성장 수요 2035년까지 지속",
-        "Kopin - Fabric.AI 협력을 통한 AI 데이터센터 타겟팅"
+        "Co-packaged optics identified as fundamentally a materials problem",
+        "Silicon photonics deployed to mitigate AI data center heat and water consumption",
+        "Hyperscale data centers advancing high-density polarization-maintaining fiber interconnect technology"
       ],
       "implications": [
         {
-          "keyword": "광학 모듈 재설계",
-          "text": "1.6T 모듈의 소재 혁신(Glass-Free 구조)은 열 특성, 신뢰성, 제조 비용에 미치는 영향 평가 필요"
+          "keyword": "Materials Innovation",
+          "text": "CPO vendors must prioritize materials engineering (thermal management, substrate compatibility, hermetic sealing) alongside optoelectronic integration to achieve production scale and reliability targets."
         },
         {
-          "keyword": "광스위칭 인프라 확대",
-          "text": "MEMS 광스위치 수요 증가는 CPO 및 광 인터커넥트 칩 설계 로드맵에 직접 영향"
+          "keyword": "Thermal Efficiency",
+          "text": "Silicon photonics is becoming a competitive differentiator for hyperscale operators seeking to reduce energy and water consumption in high-density AI deployment environments."
         },
         {
-          "keyword": "공급망 포지셔닝",
-          "text": "Corning, Kopin 등 주요 벤더들의 AI 데이터센터 집중은 광통신 인프라 병목 현상 완화 및 차세대 모듈 수용성 강화를 목표"
+          "keyword": "Fiber Infrastructure",
+          "text": "Demand for polarization-maintaining fiber interconnects at scale is accelerating, signaling long-term architectural shift toward integrated optical I/O in data center switching and compute fabric."
         }
       ],
-      "counterpoint": "1.6T 모듈의 Glass-Free 전환 타당성 및 MEMS 광스위치의 실제 칩 적용 시점에 대한 구체적 로드맵 부재."
+      "counterpoint": "Hyperscale adoption momentum does not guarantee material cost reduction or mainstream enterprise/carrier CPO deployment timelines."
     },
     "en": {
-      "executive_summary": "As AI data center demand increases, investment in optical communication modules and optical components is accelerating. Corning is securing growth momentum through data center transactions, and glass substrate replacement in 1.6T optical modules and increased demand for MEMS optical switches are emerging as key factors in market changes.",
+      "executive_summary": "CPO adoption is being driven by hyperscale data centers implementing high-density polarization-maintaining fiber interconnects and silicon photonics solutions to address AI's thermal and cooling demands. Materials science emerges as a critical bottleneck in co-packaged optics commercialization, requiring focused innovation beyond optical and semiconductor design.",
       "key_facts": [
-        "Corning (GLW) - Growth narrative through AI data center transactions",
-        "1.6T optical module - Glass-Free substrate technology under review",
-        "MEMS optical switch - Data center interconnect growth demand sustained through 2035",
-        "Kopin - Targeting AI data centers through Fabric.AI partnership"
+        "Co-packaged optics identified as fundamentally a materials problem",
+        "Silicon photonics deployed to mitigate AI data center heat and water consumption",
+        "Hyperscale data centers advancing high-density polarization-maintaining fiber interconnect technology"
       ],
       "implications": [
         {
-          "keyword": "Optical module redesign",
-          "text": "Material innovation in 1.6T modules (Glass-Free structure) requires assessment of impact on thermal characteristics, reliability, and manufacturing cost"
+          "keyword": "Materials Innovation",
+          "text": "CPO vendors must prioritize materials engineering (thermal management, substrate compatibility, hermetic sealing) alongside optoelectronic integration to achieve production scale and reliability targets."
         },
         {
-          "keyword": "Optical switching infrastructure expansion",
-          "text": "Increased MEMS optical switch demand directly impacts CPO and optical interconnect chip design roadmap"
+          "keyword": "Thermal Efficiency",
+          "text": "Silicon photonics is becoming a competitive differentiator for hyperscale operators seeking to reduce energy and water consumption in high-density AI deployment environments."
         },
         {
-          "keyword": "Supply chain positioning",
-          "text": "Focus by major vendors including Corning and Kopin on AI data centers aims to mitigate optical communication infrastructure bottlenecks and strengthen accommodation of next-generation modules"
+          "keyword": "Fiber Infrastructure",
+          "text": "Demand for polarization-maintaining fiber interconnects at scale is accelerating, signaling long-term architectural shift toward integrated optical I/O in data center switching and compute fabric."
         }
       ],
-      "counterpoint": "Absence of concrete roadmap regarding Glass-Free transition feasibility for 1.6T modules and actual chip application timing for MEMS optical switches."
+      "counterpoint": "Hyperscale adoption momentum does not guarantee material cost reduction or mainstream enterprise/carrier CPO deployment timelines."
     }
   },
   "links": [
     {
-      "headline": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjZxelJhUTVxSkZfZFFQOTJ3WW5hc1pNOVZMdVhUbUtVRElheXpEb1JCS3E4dWN2WXdBVThwZlJyNE05emRBalNOTnFXclVYLUxiN2YwNTBkMFhnMnh2VzJ6YkdOUThJNGFPMHFqc1JRMzRGRk5KZkdHU011LUZpSEZ3V1VqaC15S29uVlFRWENvM2RiUnJPYkN1cHk?oc=5",
+      "headline": "Co-Packaged Optics Is a Materials Problem | Features | Jan 2027 - Photonics Spectra",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDl4VHJ3SjRZeVZMSGJoaG9DQ1FaMXMxZGhJUDk1TnBPaEhBUjc3VVFVMlYzckliOXJtQjQ5NVpKb2RUYVNmdXZWTjhjcE5BbWh3RzNGa2U5Y0dIYXk0QUM5ZDdQR0g3d0JuQ1VEeFhlc3hTLWF6YlRUekpJM3ZhbmYxSjFvdFdyZGQzMUZuQQ?oc=5",
       "source": "Google News",
-      "published_date": "2026-12-31"
+      "published_date": "2027-01-01"
     },
     {
-      "headline": "Why 1.6T Optical Modules May Need to Go Glass-Free? - semivision",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85bTBTUVJHaDloTXBvdVZ5bGthQlZyQWdIVnpjcXJ3ZGxHUzVBVjB5RXFUVGU0cnpjVHozN2ZkaFpzNlVSUGZ1TFB1bGJJbDdmNzAyRG8yYWE0SDdCbTMxTWdvbzNUMnd5eko4VlhGSk4xNWctNmYwbFFHMnIyUQ?oc=5",
+      "headline": "How Silicon Photonics Helps Stop AI’s Heat and Water Crisis - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzMnJ6cEw0V3BLUzkyWVIzQ2ZLOUJmMUh3aHMtU1hjbzFWRW5GWE9OQ3pkcWlGVTNVS1dB?oc=5",
       "source": "Google News",
-      "published_date": "2026-12-31"
+      "published_date": "2027-01-01"
     },
     {
-      "headline": "Chip Industry Two Weeks In Review - Semiconductor Engineering",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZOVJQekdVMHI3LUxLZHdEZHk3Yk1Cc1Q4NVFQUmlVcEVFODV2WEppTUZINTJITWkySC15Zk43ZXFNYXhxWkRZYkdjdGI1alZBVl9mb2tZMFJmN2lvbGtpSnVTS2w0RXI2dzdRQ3l1Yw?oc=5",
+      "headline": "Hyperscale Data Centers Drive Advancements in High-Density Polarization-Maintaining Fiber Interconnects - Photonics Spectra",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONngwZ0FHM2Zjcmw5V3diN3lSYld2NnJLc2lyOVRvbWx0NzkxSGtoSld2bC1rNnU3dkRxZ0djcURsNXhWeHBYbWZsNWFhbjhHSnFWUTcwVDdQRERidm1lQWxibFlSMHFyaEJyWWJtNno1Q2xmcXB2YVBKWG5vX1ZrbjdfZWU4RE1oQjlhc2RBMVoxcVRL?oc=5",
       "source": "Google News",
-      "published_date": "2026-12-31"
-    },
-    {
-      "headline": "MEMS Optical Switches Market Demand Rises on Data Center Interconnect Growth by 2035 - IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUduRk01TWNjeHRNeHJ4cTN4YW5DSi1odWZ4YmtsUDI4c3N5bWJ4TFRNdDJHRUJ3Y055YjdOSU5LR0g3WXFlbWRUbVFCaUFQVS1qY1Z4ZWpUeGRSN3hrRnpjVGROekFzQXhzZzRzZ3JzcXVORGVEX0RCREdGZmNZRERxUGdzNXZjZ2ZNV2pkQ2lhbTNJX0NxZHpOMHUxbE5PdmJJa0xvN1VpWnZ5Ym5ET1lzYWw?oc=5",
-      "source": "Google News",
-      "published_date": "2026-12-31"
-    },
-    {
-      "headline": "Kopin stock targets AI data centers with Fabric.AI collaboration - AD HOC NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGQweHJOU25kNXAyTGlNX3BaOUNweVdHdkdsOXRjdXAwaHl2RG5IQ1hPZzRjM25GN1phUC1kMktaVkp6VlBwMG9aS1BIWkx1U2s2WkpQVWkwakZXT1lBbnFmWUpxRU9jcDZ2ZzRwQjlHMjBRRVlWcmN0N0ozc1Q0Yy1rMTd3RDhmNHV4a0hVSlcyOFdZQk5saEVObUF1YUI0X1hqNWNDMy1ESWJGS3pieHRod0h2OTZpekk0YzNicHE?oc=5",
-      "source": "Google News",
-      "published_date": "2026-12-31"
+      "published_date": "2027-01-01"
     }
   ]
 }
